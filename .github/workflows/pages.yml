@@ -1,26 +1,55 @@
-name: Deploy pages
+name: Publish NBrowser Pages
 on:
   push:
     branches: [main]
+  schedule:
+    # 07:17 Korea Standard Time (22:17 UTC on the previous day).
+    - cron: '17 22 * * *'
   workflow_dispatch:
 permissions:
   contents: read
-  pages: write
-  id-token: write
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Refresh the public feed
+        if: github.event_name != 'push'
+        run: |
+          python3 scripts/publish_feed.py
+          git add feeds/v1/latest.json
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' \
+                -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+                commit -m 'Publish daily discovery links'
+            git push origin HEAD:main
+          fi
+      - name: Prepare public files
+        run: |
+          mkdir public
+          cp index.html privacy.html chrome-privacy.html support.html public/
+          cp -R discover feeds public/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
   deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: .
       - id: deployment
         uses: actions/deploy-pages@v4
