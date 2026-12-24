@@ -5,7 +5,7 @@
   line-height: 1.6;
 }
 
-body { max-width: 44rem; padding: 0 1.25rem; margin: 0 auto; }
+body { max-width: 58rem; padding: 0 1.25rem; margin: 0 auto; }
 a { color: #0b6543; text-underline-offset: .18em; }
 header, footer { padding: 1rem 0; display: flex; justify-content: space-between; }
 header { border-bottom: 1px solid #d7e5dd; }
@@ -20,9 +20,66 @@ label span { display: block; cursor: pointer; padding: .42rem .85rem; border: 1p
 label input:checked + span { background: #176448; border-color: #176448; color: white; }
 label input:focus-visible + span { outline: 2px solid #176448; outline-offset: 3px; }
 #feed-status, small { color: #486358; }
-ul { margin: 0; padding: 0; list-style: none; }
-li { border-top: 1px solid #d7e5dd; }
-li a { display: block; padding: .85rem .25rem; color: inherit; text-decoration: none; }
+#feed {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+#feed li { min-width: 0; }
+#feed li a {
+  display: block;
+  height: 100%;
+  box-sizing: border-box;
+  border: 1px solid #d7e5dd;
+  border-radius: .85rem;
+  background: #fff;
+  color: inherit;
+  text-decoration: none;
+  overflow: hidden;
+}
+#feed .has-preview {
+  display: grid;
+  grid-template-columns: clamp(5.25rem, 10vw, 7rem) minmax(0, 1fr);
+  align-items: center;
+  padding: .6rem;
+}
+.article-preview {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  background: #e8f1eb;
+  border-radius: .45rem;
+}
+.article-copy { padding: .45rem .75rem; overflow-wrap: anywhere; }
+.article-topic {
+  display: block;
+  margin-bottom: .2rem;
+  color: #0b6543;
+  font-size: .78rem;
+  font-weight: 650;
+}
+strong { line-height: 1.38; }
+small { margin-top: .3rem; }
+#feed .featured { grid-column: 1 / -1; }
+#feed .featured .has-preview {
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr);
+  padding: 0;
+}
+.featured .article-preview { border-radius: 0; }
+.featured .article-copy { padding: clamp(1rem, 3vw, 2rem); }
+.featured strong { font-size: clamp(1.25rem, 3vw, 1.8rem); }
+li a:focus-visible { outline: 2px solid #176448; outline-offset: 2px; }
 li a:hover strong, li a:focus-visible strong { text-decoration: underline; }
 strong, small { display: block; overflow-wrap: anywhere; }
 footer { border-top: 1px solid #d7e5dd; }
+
+@media (max-width: 42rem) {
+  #feed { grid-template-columns: 1fr; }
+  #feed .featured .has-preview { grid-template-columns: 1fr; }
+  .featured .article-preview { aspect-ratio: 16 / 9; }
+}
