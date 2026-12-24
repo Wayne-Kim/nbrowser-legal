@@ -8,7 +8,6 @@ from email.utils import parsedate_to_datetime
 from html import unescape
 from http.client import HTTPException
 from pathlib import Path
-from urllib.error import URLError
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree
@@ -16,6 +15,7 @@ from xml.etree import ElementTree
 FEED_PATH = Path(__file__).resolve().parents[1] / 'feeds/v1/latest.json'
 TOPIC_LIMIT = 12
 MAX_RSS_BYTES = 2 * 1024 * 1024
+KOREA = timezone(timedelta(hours=9))
 SOURCES = (
     ('technology', '삼성전자 뉴스룸', 'https://news.samsung.com/kr/feed',
      {'news.samsung.com'}),
@@ -84,7 +84,7 @@ def read_source(source, now):
             })
         if not items:
             raise ValueError('no valid entries')
-    except (URLError, OSError, HTTPException, ValueError, ElementTree.ParseError) as error:
+    except (OSError, HTTPException, ValueError, ElementTree.ParseError) as error:
         print(f'{name}: {error}', file=sys.stderr)
         return []
     print(f'{name}: {len(items)} entries')
@@ -118,16 +118,25 @@ def main():
     items = select_recent(items)
     if not previous and {item['topic'] for item in items} != TOPICS:
         raise SystemExit('The first publication must contain each topic.')
-    if previous and items == previous['items']:
-        print('The public feed is up to date.')
-        return
-
-    feed = {'version': 1, 'updatedAt': timestamp(now), 'items': items}
+    checked_at = timestamp(now)
+    content_changed = not previous or items != previous['items']
+    if not content_changed:
+        last_check = previous.get('checkedAt')
+        today = now.astimezone(KOREA).date()
+        if last_check and datetime.fromisoformat(last_check).astimezone(KOREA).date() == today:
+            print('The public feed is up to date.')
+            return
+    feed = {
+        'version': 1,
+        'updatedAt': checked_at if content_changed else previous['updatedAt'],
+        'checkedAt': checked_at,
+        'items': items,
+    }
     FEED_PATH.parent.mkdir(parents=True, exist_ok=True)
     temporary = FEED_PATH.with_suffix('.tmp')
     temporary.write_text(json.dumps(feed, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     temporary.replace(FEED_PATH)
-    print(f'Ready to publish {len(items)} links.')
+    print(f'Ready to publish {len(items)} links.' if content_changed else 'Recorded the daily source check.')
 
 
 if __name__ == '__main__':
