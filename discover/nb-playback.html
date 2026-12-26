@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Background media playback · NBrowser for Android</title>
+<link rel="icon" href="nb-icon.png">
+<style>
+*{box-sizing:border-box}
+body{background:#f9f7f2;color:#263632;font:17px/1.55 system-ui,sans-serif;max-width:1030px;margin:0 auto;padding:3vw max(18px,3vw)}
+main{display:grid;grid-template-columns:38% minmax(0,1fr);gap:7%;align-items:center}
+video{width:100%;display:block;border-radius:1.2rem;box-shadow:0 12px 60px #3332;background:#121417;aspect-ratio:9/16}
+h1{line-height:1.15;letter-spacing:-.04em;font-size:clamp(1.9rem,4vw,3rem);margin:.4em 0}
+a{color:#125c51;text-underline-offset:3px}
+b{color:#125c51;font-size:.85rem}ol{padding-left:1.2em}li{margin-top:.65em}li::marker{font-weight:600;color:#125c51}
+small{color:#4b5853}
+@media(max-width:720px){main{display:flex;flex-direction:column;gap:26px}video{max-width:300px;max-height:75vh;object-fit:contain}section{max-width:480px}}
+</style>
+<main>
+<video controls playsinline preload="metadata" aria-label="NBrowser background playback demonstration">
+<source src="nb-playback.mp4" type="video/mp4">
+<track default kind="captions" src="nb-playback.vtt" srclang="en" label="English">
+</video>
+<section>
+<b>NBrowser for Android · 5.2 closed test</b>
+<h1>Background media playback</h1>
+<p>NBrowser uses Android’s media playback foreground service so that you can leave a webpage while its audio keeps playing. Android’s media controls let you pause it without reopening the browser.</p>
+<ol>
+<li>At 0:03 the user taps Play on a sample webpage.</li>
+<li>At 0:08 the user goes to the Android home screen. The media keeps playing.</li>
+<li>At 0:17 the user taps Pause in the system media controls.</li>
+<li>At 0:23 the browser shows the player paused at 12 seconds.</li>
+</ol>
+<p><a href="nb-playback.mp4">Open video directly</a> · <a href="../support.html?lang=en">Support</a></p>
+<small>Silent screen recording on an Android emulator. The audio player uses a local test file. Captions describe the steps.</small>
+</section>
+</main>
+</html>

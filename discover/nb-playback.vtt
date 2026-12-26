@@ -1,0 +1,24 @@
+WEBVTT
+
+00:00:00.200 --> 00:00:02.800
+NBrowser • Android closed test
+No media is playing yet.
+
+00:00:03.000 --> 00:00:07.400
+The user taps Play on a webpage.
+The timer starts.
+
+00:00:07.900 --> 00:00:10.300
+The user returns to Android Home.
+
+00:00:10.500 --> 00:00:16.800
+Playback continues. Android shows
+the title and the Pause control.
+
+00:00:17.000 --> 00:00:21.100
+The user taps Pause in Android.
+The control changes to Play.
+
+00:00:22.600 --> 00:00:27.700
+Back in NBrowser, the webpage
+shows playback paused at 12 seconds.
