@@ -13,6 +13,7 @@ from urllib.request import Request, urlopen
 from xml.etree import ElementTree
 
 FEED_PATH = Path(__file__).resolve().parents[1] / 'feeds/v1/latest.json'
+FEED_LIMIT = 120
 TOPIC_LIMIT = 12
 MAX_RSS_BYTES = 2 * 1024 * 1024
 KOREA = timezone(timedelta(hours=9))
@@ -33,6 +34,18 @@ SOURCES = (
      {'blog.playstation.com'}),
     ('games', 'Xbox Wire', 'https://news.xbox.com/en-us/feed/',
      {'news.xbox.com'}),
+    ('travel', 'The Guardian (영문)', 'https://www.theguardian.com/travel/rss',
+     {'www.theguardian.com'}),
+    ('food', 'Smitten Kitchen (영문)', 'https://smittenkitchen.com/feed/',
+     {'smittenkitchen.com'}),
+    ('culture', '연합뉴스', 'https://www.yna.co.kr/rss/culture.xml',
+     {'www.yna.co.kr'}),
+    ('books', 'Literary Hub (영문)', 'https://lithub.com/feed/',
+     {'lithub.com'}),
+    ('sports', '연합뉴스', 'https://www.yna.co.kr/rss/sports.xml',
+     {'www.yna.co.kr'}),
+    ('nature', 'Mongabay (영문)', 'https://news.mongabay.com/feed/',
+     {'news.mongabay.com'}),
 )
 TOPICS = set(source[0] for source in SOURCES)
 
@@ -101,6 +114,8 @@ def select_recent(items):
             seen.add(url)
             counts[topic] += 1
             selected.append(item)
+            if len(selected) == FEED_LIMIT:
+                break
     return selected
 
 
