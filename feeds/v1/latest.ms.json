@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "ms",
-  "updatedAt": "2026-12-26T11:40:15Z",
+  "updatedAt": "2026-12-26T12:18:17Z",
   "checkedAt": "2026-12-26T11:40:15Z",
   "items": [
     {
@@ -64,7 +64,11 @@
       "title": "Resepi Ayam Masak Merah Ala Kenduri, Kuah Pekat & Ayam Tak Kering",
       "source": "Saji",
       "url": "https://saji.my/resepi-ayam-masak-merah/",
-      "publishedAt": "2026-12-08T17:30:00Z"
+      "publishedAt": "2026-12-08T17:30:00Z",
+      "preview": {
+        "file": "963a0341cb04a699db6f01e1.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "technology",

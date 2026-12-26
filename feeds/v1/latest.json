@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "ko",
-  "updatedAt": "2026-12-26T10:41:28Z",
+  "updatedAt": "2026-12-26T12:18:16Z",
   "checkedAt": "2026-12-26T10:41:28Z",
   "items": [
     {
@@ -819,7 +819,11 @@
       "title": "[후기] 사육곰, 무엇이든 물어보세요!-온라인 집담회에서 오간 질문과 답변",
       "source": "녹색연합",
       "url": "https://www.greenkorea.org/notice/121734/",
-      "publishedAt": "2026-12-20T00:28:34Z"
+      "publishedAt": "2026-12-20T00:28:34Z",
+      "preview": {
+        "file": "db1573cc341be87bb8abfcd3.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "nature",
@@ -1086,7 +1090,11 @@
       "title": "대전시와 함께하는 스페이스 아카데미 개최",
       "source": "한국천문연구원",
       "url": "https://www.kasi.re.kr/kor/publication/post/newsMaterial/32498",
-      "publishedAt": "2026-11-16T15:00:00Z"
+      "publishedAt": "2026-11-16T15:00:00Z",
+      "preview": {
+        "file": "9484c9269dab453aa2d4c26c.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "travel",

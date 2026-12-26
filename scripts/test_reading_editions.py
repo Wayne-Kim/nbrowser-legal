@@ -25,6 +25,8 @@ def read(path):
 class PublishedPreviewTests(unittest.TestCase):
     def test_every_reading_links_to_the_selected_edition_and_script(self):
         credits = read(FEEDS / 'credits.json')
+        illustrations = read(article_previews.ILLUSTRATIONS)
+        self.assertEqual(len(set(illustrations.values())), len(illustrations))
         used = set()
         languages = set()
         for file in FEEDS.glob('latest*.json'):
@@ -61,6 +63,8 @@ class PublishedPreviewTests(unittest.TestCase):
                         self.assertTrue(publish_feed.belongs_to(item, language))
                         if 'preview' in item:
                             self.assertIn(item['preview']['source'], {'og', 'article', 'generated'})
+                            if item['preview']['source'] == 'generated':
+                                self.assertEqual(illustrations.get(item['url']), item['preview']['file'])
                         continue
                     reading_topics.add(item['topic'])
                     url = urlsplit(item['url'])
@@ -89,6 +93,8 @@ class PublishedPreviewTests(unittest.TestCase):
         labels = read(ROOT / 'discover/languages.json')
         self.assertTrue(labels.keys() <= languages)
         for language, words in labels.items():
+            self.assertEqual(len({words[k].strip() for k in publish_feed.TOPICS}),
+                             len(publish_feed.TOPICS), language)
             for key in publish_feed.TOPICS | {'name', 'language', 'all', 'support', 'privacy', 'aiArt'}:
                 self.assertTrue(words[key].strip(), (language, key))
         for file, entry in credits.items():
