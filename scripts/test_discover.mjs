@@ -87,3 +87,16 @@ test('a stale mixed edition on Pages is replaced by the Korean edition on main',
   });
   assert.ok(elements['#feed'].children.length);
 });
+
+test('a browser with partial month data uses a numeric date instead of M12', async () => {
+  const {context} = await run(async url => Response.json(url === 'languages.json' ? labels : ko));
+  for (const page of Object.values(labels)) {
+    const value = context.dateFormatter(page.locale).format(new Date(2026, 11, 26));
+    assert.doesNotMatch(value, /\bM12\b/);
+  }
+  class LimitedDates extends Intl.DateTimeFormat {
+    formatToParts() { return [{type: 'month', value: 'M12'}]; }
+  }
+  context.Intl = { DateTimeFormat: LimitedDates };
+  assert.equal(context.dateFormatter('az').resolvedOptions().month, '2-digit');
+});

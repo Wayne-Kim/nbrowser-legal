@@ -17,8 +17,21 @@ function mixTopics(items) {
   return rounds.flat();
 }
 
+function dateFormatter(locale) {
+  const numeric = { year: 'numeric', month: '2-digit', day: '2-digit' };
+  // Browsers built with a smaller locale database can emit CLDR placeholders
+  // such as "M12" instead of a month name. Avoid switching the reader's language.
+  if (!Intl.DateTimeFormat.supportedLocalesOf(locale).length)
+    return new Intl.DateTimeFormat('en-CA', numeric);
+  const medium = new Intl.DateTimeFormat(locale, { dateStyle: 'medium' });
+  const parts = medium.formatToParts(new Date(2026, 11, 26));
+  return parts.some(p => p.type === 'month' && /^M\d{1,2}$/.test(p.value))
+    ? new Intl.DateTimeFormat(locale, numeric)
+    : medium;
+}
+
 function render(feed, labels) {
-  const formatDate = new Intl.DateTimeFormat(labels.locale, { dateStyle: 'medium' });
+  const formatDate = dateFormatter(labels.locale);
   const topic = topics.querySelector(':checked').value;
   const items = topic === 'all' ? mixTopics(feed.items) : feed.items.filter(item => item.topic === topic);
   const rows = items.map((item, index) => {
