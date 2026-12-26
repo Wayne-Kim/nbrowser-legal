@@ -3,6 +3,7 @@ const status = document.querySelector('#feed-status');
 const topics = document.querySelector('fieldset');
 const edition = document.querySelector('#edition');
 const languages = new URLSearchParams(location.search).get('lang');
+const backup = 'https://raw.githubusercontent.com/Wayne-Kim/nbrowser-public/main/';
 
 // Show every selected topic once before adding the next story from a wire.
 function mixTopics(items) {
@@ -37,11 +38,15 @@ function render(feed, labels) {
         ['og', 'article', 'generated'].includes(item.preview.source)) {
       const preview = document.createElement('img');
       preview.className = 'article-preview';
+      preview.referrerPolicy = 'no-referrer';
       preview.addEventListener('error', () => {
-        preview.remove();
-        metadata.textContent = details;
-        row.classList.remove('featured');
-        link.classList.remove('has-preview');
+        preview.addEventListener('error', () => {
+          preview.remove();
+          metadata.textContent = details;
+          row.classList.remove('featured');
+          link.classList.remove('has-preview');
+        }, { once: true });
+        preview.src = backup + 'feeds/v1/previews/' + file;
       }, { once: true });
       preview.alt = '';
       preview.width = 768;
@@ -73,10 +78,30 @@ function render(feed, labels) {
     : labels.noArticles;
 }
 
-async function readJSON(url) {
-  const response = await fetch(url, { credentials: 'omit' });
-  if (!response.ok) throw new Error('Download failed');
-  return response.json();
+async function readJSON(url, language) {
+  // Retry the exact edition on main, including during a Pages deployment.
+  for (const path of [url, new URL(url, backup + 'discover/').href]) {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 6000);
+    try {
+      const response = await fetch(path, {
+        credentials: 'omit', referrerPolicy: 'no-referrer', signal: controller.signal,
+      });
+      if (!response.ok) continue;
+      const data = await response.json();
+      if (!language) {
+        if (data?.ko && data?.en) return data;
+      } else if (data?.version === 1 && data.language === language &&
+                 Array.isArray(data.items) && data.items.length) {
+        return data;
+      }
+    } catch {
+      // A proxy can return HTML instead of the feed.
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+  throw new Error('Download failed');
 }
 
 // Keep the browser's ordered language preferences and writing systems in sync
@@ -140,8 +165,7 @@ async function start() {
   });
   try {
     const path = language === 'ko' ? 'latest.json' : 'latest.' + language + '.json';
-    const feed = await readJSON('../feeds/v1/' + path);
-    if (feed.version !== 1 || feed.language !== language || !Array.isArray(feed.items)) throw new Error('Invalid feed');
+    const feed = await readJSON('../feeds/v1/' + path, language);
     const categories = new Set([...topics.querySelectorAll('input')].map(input => input.value));
     categories.delete('all');
     feed.items = feed.items.filter(item => {

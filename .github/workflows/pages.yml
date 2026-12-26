@@ -28,6 +28,7 @@ jobs:
         run: |
           python3 -m pip install -r scripts/requirements.txt
           python3 -m unittest discover -s scripts
+          node --test scripts/test_discover.mjs
       - name: Refresh the public feed
         if: github.event_name != 'push'
         run: |
