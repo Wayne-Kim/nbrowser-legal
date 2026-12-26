@@ -6,6 +6,12 @@ const topicLabels = new Map([
   ['technology', '기술'],
   ['science', '과학·우주'],
   ['games', '게임'],
+  ['travel', '여행'],
+  ['food', '요리'],
+  ['culture', '문화·예술'],
+  ['books', '책'],
+  ['sports', '스포츠'],
+  ['nature', '자연·환경'],
 ]);
 
 function render(feed) {
