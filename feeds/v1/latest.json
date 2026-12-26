@@ -1,8 +1,15 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T23:28:42Z",
-  "checkedAt": "2026-12-24T23:33:17Z",
+  "updatedAt": "2026-12-26T02:20:33Z",
+  "checkedAt": "2026-12-26T02:20:33Z",
   "items": [
+    {
+      "topic": "science",
+      "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+      "publishedAt": "2026-12-25T05:05:00Z"
+    },
     {
       "topic": "games",
       "title": "Mysterious Mages Join Starward and Nanoha EXGV Collaboration Begins Today",
@@ -107,13 +114,6 @@
       "source": "Ars Technica",
       "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
       "publishedAt": "2026-12-23T12:00:55Z"
-    },
-    {
-      "topic": "science",
-      "title": "Latest updates: BepiColombo's arrival at Mercury",
-      "source": "ESA",
-      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
-      "publishedAt": "2026-12-23T09:00:00Z"
     },
     {
       "topic": "technology",
