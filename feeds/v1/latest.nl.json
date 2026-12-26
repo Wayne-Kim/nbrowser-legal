@@ -1,8 +1,108 @@
 {
   "version": 1,
   "language": "nl",
-  "updatedAt": "2026-12-26T11:25:17Z",
+  "updatedAt": "2026-12-26T11:40:50Z",
+  "checkedAt": "2026-12-26T11:40:50Z",
   "items": [
+    {
+      "topic": "science",
+      "title": "Van plastic afval naar een eiwitreep: wetenschappers krijgen het voor elkaar",
+      "source": "Scientias",
+      "url": "https://scientias.nl/van-plastic-afval-naar-een-eiwitreep-wetenschappers-krijgen-het-voor-elkaar/",
+      "publishedAt": "2026-12-26T10:00:30Z",
+      "preview": {
+        "file": "c3ec9c7c751f295c486963c9.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "De camera van je Samsung Galaxy wordt veel beter als je dit doet",
+      "source": "WANT",
+      "url": "https://www.want.nl/camera-samsung-galaxy-beter/",
+      "publishedAt": "2026-12-26T09:57:00Z",
+      "preview": {
+        "file": "32a0c73dc1e2e00143e054b2.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Hoe klinkt een gelukkig dier?",
+      "source": "Scientias",
+      "url": "https://scientias.nl/hoe-klinkt-een-gelukkig-dier/",
+      "publishedAt": "2026-12-26T07:30:14Z",
+      "preview": {
+        "file": "ce1003cd822d40e93ad60607.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Deze 5 populaire LEGO-sets kosten nog maar de helft van de prijs",
+      "source": "WANT",
+      "url": "https://www.want.nl/deze-5-populaire-lego-sets-kosten-nog-maar-de-helft-van-de-prijs/",
+      "publishedAt": "2026-12-26T07:15:18Z",
+      "preview": {
+        "file": "77a41e2b6a15c6af4920a3a4.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "Nog van alles over van de feestdagen? Met dit weekmenu maak je er elke dag iets lekkers van",
+      "source": "Foodies",
+      "url": "https://www.foodiesmagazine.nl/trends/weekmenu-oud-en-nieuw/",
+      "publishedAt": "2026-12-26T07:00:00Z",
+      "preview": {
+        "file": "58741c2ebc334d443e3f56a0.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Suikerwater na The Shining: muizen verklappen hoe snel de hersenschors kan leren",
+      "source": "Scientias",
+      "url": "https://scientias.nl/suikerwater-na-the-shining-muizen-verklappen-hoe-snel-de-hersenschors-kan-leren/",
+      "publishedAt": "2026-12-25T18:00:29Z",
+      "preview": {
+        "file": "cacbac57c5c5cdcd23be8514.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Netflix kijken tijdens de kerstvakantie? Hier vind je alle geheime genres en codes",
+      "source": "WANT",
+      "url": "https://www.want.nl/netflix-kijken-geheime-genres-codes/",
+      "publishedAt": "2026-12-25T14:49:00Z",
+      "preview": {
+        "file": "bcdb28e8e95c2249def3da2c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "Proef de Friese Wouden: van woudboontjes tot fine dining",
+      "source": "Foodies",
+      "url": "https://www.foodiesmagazine.nl/travel/friese-wouden/",
+      "publishedAt": "2026-12-24T16:00:00Z",
+      "preview": {
+        "file": "bc7772379705153085aa6f0b.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "Geroosterde patrijs met cannellinibonen uit één pan",
+      "source": "Foodies",
+      "url": "https://www.foodiesmagazine.nl/recepten/geroosterde-patrijs-met-cannellinibonen-uit-een-pan/",
+      "publishedAt": "2026-12-24T11:40:42Z",
+      "preview": {
+        "file": "49d6afbeb8b690e731448a34.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "technology",
       "source": "Wikipedia",

@@ -1,8 +1,53 @@
 {
   "version": 1,
   "language": "ca",
-  "updatedAt": "2026-12-26T11:25:17Z",
+  "updatedAt": "2026-12-26T11:36:38Z",
+  "checkedAt": "2026-12-26T11:36:38Z",
   "items": [
+    {
+      "topic": "culture",
+      "title": "[VÍDEO] Alguer Miquel reapareix públicament amb un llibre de poesia i envoltat de cares conegudes",
+      "source": "VilaWeb",
+      "url": "https://www.vilaweb.cat/noticies/video-alguer-miquel-reapareix-publicament-llibre-poesia-acompanyat-moltes-cares-conegudes/",
+      "publishedAt": "2026-12-26T08:12:33Z",
+      "preview": {
+        "file": "cf99f44190c7108968ad646a.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "El consum de vi per persona cau d’un 18,5% a Catalunya mentre el de cervesa ultrapassa els 15 litres anuals",
+      "source": "VilaWeb",
+      "url": "https://www.vilaweb.cat/noticies/consum-vi-persona-cau-185-catalunya-cervesa-ultrapassa-15-litres-anuals/",
+      "publishedAt": "2026-12-26T07:49:19Z",
+      "preview": {
+        "file": "0774fec60e5242eac31b04a7.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Els veïns de Vallcarca es conjuren per comprar un celler de tota la vida i evitar-ne la desaparició",
+      "source": "VilaWeb",
+      "url": "https://www.vilaweb.cat/noticies/el-prestec-solidari-perque-la-bodega-la-riera-continui-al-barri/",
+      "publishedAt": "2026-12-25T20:40:37Z",
+      "preview": {
+        "file": "69f0cf916e8c0578c92aacf7.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Divendres 18/12/26: presentació del «Recull d’insults» i el «Diccionari eròtic i sexual» a l’Ateneu Barcelonès",
+      "source": "Softcatalà",
+      "url": "https://www.softcatala.org/noticies/joan-vinyoles-i-softcatala-publiquen-en-linia-el-recull-dinsults/",
+      "publishedAt": "2026-12-09T10:00:58Z",
+      "preview": {
+        "file": "920a10ad5c0b6d1e5d8985cb.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "technology",
       "source": "Viquipèdia",

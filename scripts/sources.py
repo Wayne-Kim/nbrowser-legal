@@ -161,8 +161,141 @@ SUPPLEMENTS = {
         source('travel', 'Tuổi Trẻ', 'https://tuoitre.vn/rss/du-lich.rss'),
         source('culture', 'Tuổi Trẻ', 'https://tuoitre.vn/rss/van-hoa.rss'),
     ),
-    'hi': (source('nature', 'मोंगाबे', 'https://hindi.mongabay.com/feed/'),),
+    'hi': (
+        source('nature', 'मोंगाबे', 'https://hindi.mongabay.com/feed/'),
+        source('technology', 'TV9 भारतवर्ष', 'https://www.tv9hindi.com/technology/feed'),
+        source('sports', 'TV9 भारतवर्ष', 'https://www.tv9hindi.com/sports/feed'),
+    ),
     'id': (source('nature', 'Mongabay Indonesia', 'https://mongabay.co.id/feed/'),),
+    'bn': (
+        source('science', 'বিজ্ঞান ব্লগ', 'https://bigganblog.org/feed/'),
+        source('sports', 'সংবাদ প্রতিদিন', 'https://www.sangbadpratidin.in/category/sports/feed/'),
+        source('technology', 'সংবাদ প্রতিদিন', 'https://www.sangbadpratidin.in/category/lifestyle/tech/feed/'),
+    ),
+    'ca': (
+        source('culture', 'VilaWeb', 'https://www.vilaweb.cat/categoria/cultura/feed/'),
+        source('technology', 'Softcatalà', 'https://www.softcatala.org/feed/'),
+    ),
+    'cs': (
+        source('technology', 'Root.cz', 'https://www.root.cz/rss/clanky/'),
+        source('sports', 'Sport.cz', 'https://www.sport.cz/rss'),
+        source('technology', 'Svět Androida', 'https://www.svetandroida.cz/feed/'),
+    ),
+    'da': (
+        source('sports', 'DR', 'https://www.dr.dk/nyheder/service/feeds/sporten'),
+        source('culture', 'DR', 'https://www.dr.dk/nyheder/service/feeds/kultur'),
+        source('science', 'Videnskab.dk', 'https://videnskab.dk/feed/'),
+        source('technology', 'Version2', 'https://www.version2.dk/rss'),
+    ),
+    'el': (
+        source('technology', 'Techblog', 'https://techblog.gr/feed/'),
+        source('technology', 'Techgear', 'https://www.techgear.gr/feed'),
+        source('food', 'Γαστρονόμος', 'https://www.gastronomos.gr/feed/'),
+    ),
+    'fi': (
+        source('technology', 'io-tech', 'https://www.io-tech.fi/feed/'),
+        source('sports', 'Yle Urheilu', 'https://feeds.yle.fi/uutiset/v1/majorHeadlines/YLE_URHEILU.rss', 'yle.fi'),
+        source('food', 'Ilta-Sanomat', 'https://www.is.fi/rss/ruokala.xml'),
+    ),
+    'gu': (
+        source('technology', 'TV9 ગુજરાતી', 'https://tv9gujarati.com/technology/feed'),
+        source('sports', 'TV9 ગુજરાતી', 'https://tv9gujarati.com/sports/feed'),
+        source('food', 'TV9 ગુજરાતી', 'https://tv9gujarati.com/lifestyle/food/feed'),
+    ),
+    'hr': (
+        source('sports', 'Index.hr', 'https://www.index.hr/rss/sport'),
+        source('technology', 'Bug', 'https://www.bug.hr/rss'),
+        source('technology', 'Netokracija', 'https://www.netokracija.com/feed'),
+    ),
+    'hu': (
+        source('science', 'HVG', 'https://hvg.hu/rss/tudomany'),
+        source('culture', 'HVG', 'https://hvg.hu/rss/kultura'),
+        source('sports', 'HVG', 'https://hvg.hu/rss/sport'),
+    ),
+    'kn': (
+        source('technology', 'TV9 ಕನ್ನಡ', 'https://tv9kannada.com/technology/feed'),
+        source('sports', 'TV9 ಕನ್ನಡ', 'https://tv9kannada.com/sports/feed'),
+        source('technology', 'ಗಿಜ್\u200cಬಾಟ್', 'https://kannada.gizbot.com/rss/gizbot-kannada-fb.xml'),
+    ),
+    'ml': (
+        source('technology', 'ഏഷ്യാനെറ്റ് ന്യൂസ്', 'https://www.asianetnews.com/rss/technology'),
+        source('sports', 'ഏഷ്യാനെറ്റ് ന്യൂസ്', 'https://www.asianetnews.com/rss/sports'),
+    ),
+    'mr': (
+        source('technology', 'TV9 मराठी', 'https://www.tv9marathi.com/technology/feed'),
+        source('sports', 'TV9 मराठी', 'https://www.tv9marathi.com/sports/feed'),
+    ),
+    'ms': (
+        source('technology', 'Wiser', 'https://wiser.my/feed'),
+        source('food', 'Azie Kitchen', 'https://www.aziekitchen.com/feeds/posts/default?alt=rss'),
+        source('food', 'Saji', 'https://saji.my/feed/'),
+    ),
+    'nb': (
+        source('sports', 'NRK', 'https://www.nrk.no/sport/toppsaker.rss'),
+        source('culture', 'NRK', 'https://www.nrk.no/kultur/toppsaker.rss'),
+        source('science', 'NRK', 'https://www.nrk.no/viten/toppsaker.rss'),
+        source('technology', 'Digi.no', 'https://www.digi.no/rss'),
+    ),
+    'nl': (
+        source('technology', 'WANT', 'https://www.want.nl/feed/'),
+        source('food', 'Foodies', 'https://www.foodiesmagazine.nl/feed/'),
+        source('science', 'Scientias', 'https://www.scientias.nl/feed/', 'scientias.nl'),
+        source('science', 'Wetenschap.nu', 'https://wetenschap.nu/feed/'),
+    ),
+    'or': (
+        source('sports', 'ଓଡ଼ିଶା ରିପୋର୍ଟର', 'https://odishareporter.in/sports/feed'),
+    ),
+    'pa': (
+        source('sports', 'ਏਬੀਪੀ ਸਾਂਝਾ', 'https://punjabi.abplive.com/sports/feed'),
+        source('technology', 'ਏਬੀਪੀ ਸਾਂਝਾ', 'https://punjabi.abplive.com/technology/feed'),
+    ),
+    'pl': (
+        source('technology', 'CHIP', 'https://www.chip.pl/feed'),
+        source('technology', 'Spider’s Web', 'https://spidersweb.pl/feed'),
+        source('sports', 'Sport.pl', 'https://www.sport.pl/pub/rss/sport.xml'),
+    ),
+    'ro': (
+        source('sports', 'G4Media', 'https://www.g4media.ro/category/sport/feed'),
+        source('science', 'Descoperă', 'https://www.descopera.ro/feed'),
+        source('food', 'JamilaCuisine', 'https://www.jamilacuisine.ro/feed/', 'jamilacuisine.ro'),
+    ),
+    'sk': (
+        source('technology', 'TECHBOX', 'https://www.techbox.sk/feed'),
+    ),
+    'sl': (
+        source('technology', 'Monitor', 'https://www.monitor.si/rss/'),
+        source('sports', 'Sportklub', 'https://sportklub.n1info.si/feed/', 'sportklub.si'),
+        source('culture', 'MMC RTV Slovenija', 'https://www.rtvslo.si/feeds/06.xml'),
+    ),
+    'sv': (
+        source('sports', 'SVT', 'https://www.svt.se/sport/rss.xml'),
+        source('culture', 'SVT', 'https://www.svt.se/kultur/rss.xml'),
+        source('science', 'SVT', 'https://www.svt.se/nyheter/vetenskap/rss.xml'),
+        source('technology', 'SweClockers', 'https://www.sweclockers.com/feeds/artiklar'),
+        source('games', 'FZ', 'https://www.fz.se/feeds/nyheter'),
+    ),
+    'ta': (
+        source('technology', 'கிஸ்பாட்', 'https://tamil.gizbot.com/rss/gizbot-tamil-fb.xml'),
+    ),
+    'te': (
+        source('technology', 'TV9 తెలుగు', 'https://tv9telugu.com/technology/feed'),
+        source('sports', 'TV9 తెలుగు', 'https://tv9telugu.com/sports/feed'),
+        source('food', 'TV9 తెలుగు', 'https://tv9telugu.com/lifestyle/food/feed'),
+        source('technology', 'గిజ్\u200cబాట్', 'https://telugu.gizbot.com/rss/gizbot-telugu-fb.xml'),
+    ),
+    'uk': (
+        source('sports', 'Укрінформ', 'https://www.ukrinform.ua/rss/rubric-sports'),
+        source('culture', 'Укрінформ', 'https://www.ukrinform.ua/rss/rubric-culture'),
+    ),
+    'fa': (
+        source('technology', 'زومیت', 'https://www.zoomit.ir/feed/'),
+        source('technology', 'دیجیاتو', 'https://digiato.com/feed'),
+        source('games', 'گیمفا', 'https://gamefa.com/feed/'),
+        source('travel', 'کجارو', 'https://www.kojaro.com/feed/'),
+    ),
+    'ur': (
+        source('sports', 'ہم نیوز', 'https://www.humnews.pk/category/sports/feed/'),
+    ),
 }
 PUBLISHERS = CATALOGS | SUPPLEMENTS
 SOURCE_LANGUAGE = {s[2]: language for language, sources in PUBLISHERS.items() for s in sources}
@@ -236,7 +369,12 @@ def matches_language(title, language):
         return bool(re.search('[ぁ-んァ-ヶ]', title))
     if language in {'zh-Hans', 'zh-Hant'}:
         return bool(re.search('[一-鿿]', title)) and not re.search('[ぁ-んァ-ヶ]', title)
-    scripts = {'hi': '[ऀ-ॿ]', 'ar': '[ء-ي]', 'he': '[א-ת]', 'ru': '[А-Яа-яёЁ]', 'th': '[ก-๛]'}
+    scripts = {
+        'ar': '[ء-ي]', 'fa': '[ء-ی]', 'ur': '[ء-ۓ]', 'he': '[א-ת]', 'th': '[ก-๛]', 'ru': '[А-Яа-яёЁ]',
+        'uk': '[А-Яа-яіІїЇєЄґҐ]', 'el': '[Α-ωά-ώ]', 'hi': '[ऀ-ॿ]', 'mr': '[ऀ-ॿ]',
+        'bn': '[ঀ-৿]', 'pa': '[਀-੿]', 'gu': '[઀-૿]', 'or': '[଀-୿]',
+        'ta': '[஀-௿]', 'te': '[ఀ-౿]', 'kn': '[ಀ-೿]', 'ml': '[ഀ-ൿ]',
+    }
     if language in scripts:
         return len(re.findall(scripts[language], title)) >= 2
     return language in PUBLISHERS and bool(re.search('[a-zA-ZÀ-ž]', title))

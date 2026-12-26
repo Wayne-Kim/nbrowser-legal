@@ -1,8 +1,75 @@
 {
   "version": 1,
   "language": "cs",
-  "updatedAt": "2026-12-26T11:25:17Z",
+  "updatedAt": "2026-12-26T11:36:42Z",
+  "checkedAt": "2026-12-26T11:36:42Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "Pogačar vyhlášen nejlepším sportovcem Evropy",
+      "source": "Sport.cz",
+      "url": "https://www.sport.cz/clanek/cyklistika-pogacar-vyhlasen-nejlepsim-sportovcem-evropy-5601078",
+      "publishedAt": "2026-12-26T11:19:29Z",
+      "preview": {
+        "file": "13f128e78041b1607b7f9149.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Důležitý vstup pro české mladíky. Na úvod vyzvou outsidera skupiny",
+      "source": "Sport.cz",
+      "url": "https://www.sport.cz/clanek/hokej-u20-ms-2027-cesko-norsko-online-5601070",
+      "publishedAt": "2026-12-26T11:00:00Z",
+      "preview": {
+        "file": "cb62565b12c0b0147bcead74.jpg",
+        "source": "article"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Malá powerbanka Xiaomi nevzplane ani po propíchnutí hřebíkem. Má vysouvací kabel, displej a 55 W",
+      "source": "Svět Androida",
+      "url": "https://www.svetandroida.cz/xiaomi-power-bank-10000-55w-vysuvny-kabel-global/",
+      "publishedAt": "2026-12-26T11:00:00Z",
+      "preview": {
+        "file": "5a405da68d1eda9b3f98c6a8.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Dvacítka odhalila kapitána i asistenty. Céčko dostal loňský kat Kanady",
+      "source": "Sport.cz",
+      "url": "https://www.sport.cz/clanek/hokej-u20-ms-dvacitka-odhalila-kapitana-i-asistenty-cecko-dostal-lonsky-kat-kanady-5601068",
+      "publishedAt": "2026-12-26T10:23:20Z",
+      "preview": {
+        "file": "a5a0dd54322a17deea039ffc.jpg",
+        "source": "article"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Bluetooth 7.0 už přenese i video. Sluchátkům navíc slibuje bezztrátový zvuk",
+      "source": "Svět Androida",
+      "url": "https://www.svetandroida.cz/bluetooth-7-hdt-video-bezztratovy-zvuk/",
+      "publishedAt": "2026-12-26T07:00:00Z",
+      "preview": {
+        "file": "a86947f4442ad7f275c64608.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Softwarová sklizeň (23. 12. 2026): linuxový desktop inspirovaný prostředím BeOS",
+      "source": "Root.cz",
+      "url": "https://www.root.cz/clanky/softwarova-sklizen-23-12-2026-linuxovy-desktop-inspirovany-prostredim-beos/",
+      "publishedAt": "2026-12-22T23:00:10Z",
+      "preview": {
+        "file": "e1b926c1fdafa04ab0ccc0f8.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "technology",
       "source": "Wikipedie",

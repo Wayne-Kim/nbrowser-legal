@@ -84,7 +84,7 @@ async function readJSON(url) {
 function chooseLanguage(catalog) {
   const aliases = { no: 'nb', tl: 'fil', iw: 'he', in: 'id', ji: 'yi', cmn: 'zh', jw: 'jv' };
   const scripts = {
-    pa: 'guru', sr: 'cyrl', uz: 'latn', sd: 'arab', az: 'latn', mn: 'cyrl',
+    pa: 'guru', uz: 'latn', sd: 'arab', az: 'latn', mn: 'cyrl',
     ku: 'latn', ha: 'latn', ug: 'arab', kk: 'cyrl', tg: 'cyrl',
   };
   for (const tag of [languages, ...(navigator.languages || [navigator.language])]) {
@@ -99,6 +99,9 @@ function chooseLanguage(catalog) {
       const traditional = script === 'hant' || (script !== 'hans' &&
         (code === 'yue' || ['tw','hk','mo'].includes(region)));
       code = traditional ? 'zh-Hant' : 'zh-Hans';
+    } else if (code === 'sr') {
+      if (script && !['latn','cyrl'].includes(script)) continue;
+      if (script === 'latn' || (!script && region === 'me')) code = 'sr-Latn';
     }
     if (Object.hasOwn(catalog, code)) return code;
   }
@@ -147,7 +150,12 @@ async function start() {
       if (language === 'en' && (/[가-힣]/.test(item.title) || !/[a-z]/i.test(item.title))) return false;
       try {
         const url = new URL(item.url);
-        return url.protocol === 'https:' && !url.username && !url.password;
+        if (url.protocol !== 'https:' || url.username || url.password) return false;
+        if (item.publishedAt !== null) return true;
+        if (language === 'ko' || language === 'en') return false;
+        const wiki = {nb: 'no', fil: 'tl'}[language] || language.split('-')[0];
+        const section = {'zh-Hans': 'zh-hans', 'zh-Hant': 'zh-hant', sr: 'sr-ec', 'sr-Latn': 'sr-el'}[language] || 'wiki';
+        return url.host === wiki + '.wikipedia.org' && url.pathname.startsWith('/' + section + '/');
       } catch {
         return false;
       }

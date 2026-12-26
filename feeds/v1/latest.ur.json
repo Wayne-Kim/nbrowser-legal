@@ -1,8 +1,42 @@
 {
   "version": 1,
   "language": "ur",
-  "updatedAt": "2026-12-26T11:25:17Z",
+  "updatedAt": "2026-12-26T11:46:48Z",
+  "checkedAt": "2026-12-26T11:46:48Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "بھارتی کرکٹر سمیر رضوی نے ایک اننگز میں زیادہ چھکوں کا ریکارڈ توڑ دیا",
+      "source": "ہم نیوز",
+      "url": "https://www.humnews.pk/news/1001040/",
+      "publishedAt": "2026-12-25T18:44:59Z",
+      "preview": {
+        "file": "6cb46f6a2e3847b1dae564f1.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "اے پی ایل میں انگلش کرکٹرز کی شرکت پر پابندی برقرار، افغان بورڈ کا ردعمل بھی آ گیا",
+      "source": "ہم نیوز",
+      "url": "https://www.humnews.pk/news/1001037/",
+      "publishedAt": "2026-12-25T16:01:01Z",
+      "preview": {
+        "file": "7988d4d7c0d3d88cd6a3ceeb.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "نیوزی لینڈ کے خلاف ٹیسٹ سیریز برابر کرنے کا مشن، آسٹریلوی کپتان پیٹ کمنز کی ٹیم میں واپسی",
+      "source": "ہم نیوز",
+      "url": "https://www.humnews.pk/news/1001024/",
+      "publishedAt": "2026-12-25T07:46:33Z",
+      "preview": {
+        "file": "961c86ff5bb359f6f530b48d.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "technology",
       "source": "ویکیپیڈیا",

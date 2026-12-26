@@ -1,8 +1,108 @@
 {
   "version": 1,
   "language": "te",
-  "updatedAt": "2026-12-26T11:25:17Z",
+  "updatedAt": "2026-12-26T11:39:12Z",
+  "checkedAt": "2026-12-26T11:39:12Z",
   "items": [
+    {
+      "topic": "food",
+      "title": "అచ్చులు అవసరం లేదు.. ఇక ఇడ్లీ పాత్రలోనే కరకరలాడే నువ్వుల చిక్కి! ఇన్నాళ్లు తెగ కష్టపడ్డాం..",
+      "source": "TV9 తెలుగు",
+      "url": "https://tv9telugu.com/lifestyle/how-to-make-crispy-sesame-chikki-in-an-idli-plate-without-jaggery-syrup-1988239.html",
+      "publishedAt": "2026-12-26T11:30:57Z",
+      "preview": {
+        "file": "87662d40455794b11c2463fa.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "ఉసిరికాయ బెల్లం జామ్.. రోజూ రెండు స్పూన్ తింటే పుష్టిగా ఉంచి, యవ్వనశక్తిని పెంచుతుంది",
+      "source": "TV9 తెలుగు",
+      "url": "https://tv9telugu.com/photo-gallery/amla-jaggery-jam-benefits-why-eating-usirikaya-jam-may-support-healthy-aging-skin-health-and-immunity-1988474.html",
+      "publishedAt": "2026-12-26T11:29:06Z",
+      "preview": {
+        "file": "b3ef2f59f7f427957b42f8e2.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "ఈ సండే మటన్ కర్రీ ఇలా చేసి చూడండి.. ఇంట్లో అందరూ ఫిదా అవ్వకపోతే చూడండి..",
+      "source": "TV9 తెలుగు",
+      "url": "https://tv9telugu.com/lifestyle/food/traditional-mutton-curry-recipe-old-fashioned-delicious-for-guests-1988475.html",
+      "publishedAt": "2026-12-26T11:13:36Z",
+      "preview": {
+        "file": "cccdc95aaa43b0b6f9725655.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "SRH: సన్‌రైజర్స్‌ హైదరాబాద్ భారీ స్కెచ్.. మరో టీంపై కన్నేసిన కావ్య మారన్..!",
+      "source": "TV9 తెలుగు",
+      "url": "https://tv9telugu.com/sports/cricket-news/sunrisers-hyderabad-sun-group-melbourne-renegades-bbl-franchise-acquisition-1988470.html",
+      "publishedAt": "2026-12-26T11:09:09Z",
+      "preview": {
+        "file": "a4c3c6bbca9481226f2a06ee.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "IND vs ZIM: ఆ చిచ్చరపిడుగు దెబ్బకు శ్రీలంకే తట్టుకోలేకపోయింది.. ఇక జింబాబ్వే పరిస్థితి ఆలోచిస్తేనే..!",
+      "source": "TV9 తెలుగు",
+      "url": "https://tv9telugu.com/sports/cricket-news/ishan-kishan-vice-captain-opening-with-rohit-sharma-india-vs-zimbabwe-odi-series-1988424.html",
+      "publishedAt": "2026-12-26T10:50:04Z",
+      "preview": {
+        "file": "deef450cae8aab8b5df0123d.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "నథింగ్ ఫోన్ (4c) లాంచ్: ₹25,000 బడ్జెట్‌లో వస్తుందా? కొనే ముందు ఈ 48 గంటల చెక్‌లిస్ట్ తప్పనిసరి!",
+      "source": "గిజ్‌బాట్",
+      "url": "https://telugu.gizbot.com/mobile/nothing-phone-4c-india-launch-price-specs-buying-guide-2026-011-51671.html",
+      "publishedAt": "2026-12-26T10:32:19Z",
+      "preview": {
+        "file": "b60e680aa674ab8f3735f56c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "జియో వినియోగదారులకు షాక్: రూ.198, రూ.199 ప్లాన్లు మాయం.. తక్కువ ధరలో బెస్ట్ ప్లాన్ ఇదే!",
+      "source": "గిజ్‌బాట్",
+      "url": "https://telugu.gizbot.com/mobile/jio-removes-rs-198-and-rs-199-recharge-plans-best-alternatives-2026-011-51669.html",
+      "publishedAt": "2026-12-26T10:12:19Z",
+      "preview": {
+        "file": "57fa619c2e561f431df1ca8f.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "IND vs SL: మొన్న తప్పించుకుంటే ఏం లాభం.. రేపు ఆ ముగ్గుర్ని ఆపడం మీ తరం కాదు..: మలింగ",
+      "source": "TV9 తెలుగు",
+      "url": "https://tv9telugu.com/sports/cricket-news/ind-vs-sl-3rd-t20i-lasith-malinga-warning-abhishek-sharma-vaibhav-sooryavanshi-ishan-kishan-1988395.html",
+      "publishedAt": "2026-12-26T09:49:45Z",
+      "preview": {
+        "file": "8f9585026c64f6b064bb73c6.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Norton Manx R First Edition.. ఈ బైక్​ ధరతో రెండు మూడు లగ్జరీ కార్లే కొనేయొచ్చా?",
+      "source": "TV9 తెలుగు",
+      "url": "https://tv9telugu.com/technology/norton-manx-r-first-edition-launched-1200cc-v4-engine-206bhp-power-carbon-fibre-design-weight-and-price-1988100.html",
+      "publishedAt": "2026-12-26T02:45:02Z",
+      "preview": {
+        "file": "e1eec47fa1671b68cae1fcc1.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "technology",
       "source": "వికీపీడియా",

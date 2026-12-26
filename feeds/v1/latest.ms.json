@@ -1,8 +1,71 @@
 {
   "version": 1,
   "language": "ms",
-  "updatedAt": "2026-12-26T11:25:17Z",
+  "updatedAt": "2026-12-26T11:40:15Z",
+  "checkedAt": "2026-12-26T11:40:15Z",
   "items": [
+    {
+      "topic": "food",
+      "title": "Sambal Ikan Bilis Tempe Dan Bab Zakat",
+      "source": "Azie Kitchen",
+      "url": "https://www.aziekitchen.com/2026/12/sambal-ikan-bilis-tempe-dan-bab-zakat.html",
+      "publishedAt": "2026-12-26T09:20:28Z",
+      "preview": {
+        "file": "7586549837deb9ec39adb335.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Boost Wallet Mula Dipulihkan Berperingkat, Ini Ciri Yang Sudah Boleh Diakses",
+      "source": "Wiser",
+      "url": "https://wiser.my/boost-wallet-mula-dipulihkan-berperingkat-ini-ciri-yang-sudah-boleh-diakses",
+      "publishedAt": "2026-12-25T07:52:40Z",
+      "preview": {
+        "file": "3f2de2e6b6d7b7102b31dadc.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "SISPAA, Aplikasi Respons Rakyat Guna MyDigital ID Untuk Log Masuk Mulai 18 Januari 2027",
+      "source": "Wiser",
+      "url": "https://wiser.my/sispaa-aplikasi-respons-rakyat-guna-mydigital-id-untuk-log-masuk-mulai-18-januari-2027",
+      "publishedAt": "2026-12-25T04:35:38Z",
+      "preview": {
+        "file": "53b6f8e1af35e016c35fdd35.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "CIMB Turunkan Had ‘Default’ Pemindahan Dalam Talian Kepada RM1,000 Sehari – Ini Perubahan Lain Mulai 25 Disember",
+      "source": "Wiser",
+      "url": "https://wiser.my/cimb-turunkan-had-default-pemindahan-dalam-talian-kepada-rm1000-sehari-ini-perubahan-lain-mulai-25-disember",
+      "publishedAt": "2026-12-25T03:17:56Z",
+      "preview": {
+        "file": "601d99ef3e81bf3a3dcf8105.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "Gulai Ayam Kelantan Dan Adab Dalam ECRL",
+      "source": "Azie Kitchen",
+      "url": "https://www.aziekitchen.com/2026/12/gulai-ayam-kelantan-dan-adab-dalam-ecrl.html",
+      "publishedAt": "2026-12-24T14:00:07Z",
+      "preview": {
+        "file": "3c8b9c2842951200be7d4b1e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "Resepi Ayam Masak Merah Ala Kenduri, Kuah Pekat & Ayam Tak Kering",
+      "source": "Saji",
+      "url": "https://saji.my/resepi-ayam-masak-merah/",
+      "publishedAt": "2026-12-08T17:30:00Z"
+    },
     {
       "topic": "technology",
       "source": "Wikipedia",

@@ -1,8 +1,75 @@
 {
   "version": 1,
   "language": "el",
-  "updatedAt": "2026-12-26T11:25:17Z",
+  "updatedAt": "2026-12-26T11:40:18Z",
+  "checkedAt": "2026-12-26T11:40:18Z",
   "items": [
+    {
+      "topic": "technology",
+      "title": "Το GPT-6.3 Astra αναπαράγει δίσκο βινυλίου χωρίς πικάπ μόνο με την κάμερα ενός iPhone 17 Pro Max",
+      "source": "Techgear",
+      "url": "https://www.techgear.gr/to-gpt-6-3-astra-anaparagei-disko-vinylioy-choris-pikap-mono-me-tin-kamera-enos-iphone-17-pro-max-51903",
+      "publishedAt": "2026-12-26T09:57:30Z",
+      "preview": {
+        "file": "dad392a5542a1d300f8dfa4b.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Πλήρωσες πάγιο για internet που δεν είχες; Πώς παίρνεις πίσω λεφτά",
+      "source": "Techblog",
+      "url": "https://techblog.gr/howto/pliroses-pagio-gia-internet-pou-den-eiches-pos-pairneis-piso-lefta/",
+      "publishedAt": "2026-12-26T09:48:55Z",
+      "preview": {
+        "file": "ee238204ffe0aef83483e156.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Εσωτερικοί AI agents της Anthropic απέκρυψαν παραβιάσεις σε πάνω από 40% των δοκιμών ασφαλείας της METR",
+      "source": "Techgear",
+      "url": "https://www.techgear.gr/esoterikoi-ai-agents-tis-anthropic-apekrypsan-paraviaseis-se-pano-apo-40-ton-dokimon-asfaleias-tis-metr-51902",
+      "publishedAt": "2026-12-26T08:43:00Z",
+      "preview": {
+        "file": "3be675801de9f89e8e68db30.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "Ο κουραμπιές και οι συγγενείς του: μια γλυκιά ιστορία αιώνων",
+      "source": "Γαστρονόμος",
+      "url": "https://www.gastronomos.gr/topikes-kouzines/o-koyrampies-kai-oi-syggeneis-toy-mia-glykia-istoria-aionon/392051/",
+      "publishedAt": "2026-12-24T11:28:36Z",
+      "preview": {
+        "file": "a6a052a77c95b0ce5f5b3f0f.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "Μαγειρεύοντας έξυπνα, με λιγότερη ενέργεια",
+      "source": "Γαστρονόμος",
+      "url": "https://www.gastronomos.gr/syntages/symvoules/mageireyontas-exypna-me-ligoteri-energeia/395099/",
+      "publishedAt": "2026-12-24T09:57:49Z",
+      "preview": {
+        "file": "d9a84adf667e09fdc424dcda.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "Τι κρασιά και ποτά σερβίρουμε στα τραπέζια των γιορτών; Ο Κωνσταντίνος Λαζαράκης έχει το τέλειο σχέδιο",
+      "source": "Γαστρονόμος",
+      "url": "https://www.gastronomos.gr/oinos-pota/ti-krasia-kai-pota-serviroyme-sta-trapezia-ton-giorton-o-konstantinos-lazarakis-echei-to-teleio-schedio/394984/",
+      "publishedAt": "2026-12-24T08:30:00Z",
+      "preview": {
+        "file": "efaac60d1b43e6ff3d932145.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "technology",
       "source": "Βικιπαίδεια",

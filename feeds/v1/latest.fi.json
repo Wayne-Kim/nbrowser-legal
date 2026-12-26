@@ -1,8 +1,104 @@
 {
   "version": 1,
   "language": "fi",
-  "updatedAt": "2026-12-26T11:25:17Z",
+  "updatedAt": "2026-12-26T11:37:48Z",
+  "checkedAt": "2026-12-26T11:37:48Z",
   "items": [
+    {
+      "topic": "food",
+      "title": "Tunnistatko hedelmät pelkän muodon perusteella? Testaa – 12/12 on huippu­tulos",
+      "source": "Ilta-Sanomat",
+      "url": "https://www.is.fi/ruokala/art-2000012481800.html",
+      "publishedAt": "2026-12-26T11:00:00Z"
+    },
+    {
+      "topic": "sports",
+      "title": "Akseli Keskisen ja Katariina Roihun valmentaja puhuu jopa mitalista – näin Nacra-purjehduksen olympiaprojekti etenee",
+      "source": "Yle Urheilu",
+      "url": "https://yle.fi/a/74-20253044?origin=rss",
+      "publishedAt": "2026-12-26T10:49:02Z",
+      "preview": {
+        "file": "e98014d008936632f818e380.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Slovakian Lukas Tomkalle viiden ottelun pelikielto törkytaklauksesta – sivuun nuorten MM-ottelusta Suomea vastaan",
+      "source": "Yle Urheilu",
+      "url": "https://yle.fi/a/74-20264030?origin=rss",
+      "publishedAt": "2026-12-26T06:12:52Z",
+      "preview": {
+        "file": "1f9fa0a8cb81e17808242f35.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Maailmankartta paljastaa: näissä maissa nuoret kertovat liikkuvansa kaikkein vähiten",
+      "source": "Yle Urheilu",
+      "url": "https://yle.fi/a/74-20262202?origin=rss",
+      "publishedAt": "2026-12-26T06:00:35Z",
+      "preview": {
+        "file": "245c9563ebbdc2a9917ecf85.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "Paras torttutäyte on nyt valittu – täysin selvä voittaja",
+      "source": "Ilta-Sanomat",
+      "url": "https://www.is.fi/ruokala/art-2000012480049.html",
+      "publishedAt": "2026-12-25T14:30:00Z",
+      "preview": {
+        "file": "63a26afaed0beb4a8f7ccfe0.jpg",
+        "source": "article"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "io-tech toivottaa leppoisaa joulua 2026!",
+      "source": "io-tech",
+      "url": "https://www.io-tech.fi/uutinen/io-tech-toivottaa-leppoisaa-joulua-2026/",
+      "publishedAt": "2026-12-24T10:14:21Z",
+      "preview": {
+        "file": "bcca5ddf67d0dd225d177efd.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "Turhin joulu­ruoka on valittu – murskatulos",
+      "source": "Ilta-Sanomat",
+      "url": "https://www.is.fi/ruokala/art-2000012480044.html",
+      "publishedAt": "2026-12-24T09:00:00Z",
+      "preview": {
+        "file": "7ab437308b4aab1fcc6797be.jpg",
+        "source": "article"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Asus esitteli CES-messujen alla läjän uusia OLED-pelinäyttöjä – mukana kolmoisresoluutiotuki ja RGB-stripe-alipikselit",
+      "source": "io-tech",
+      "url": "https://www.io-tech.fi/uutinen/asus-esitteli-ces-messujen-alla-lajan-uusia-oled-pelinayttoja-mukana-kolmoisresoluutiotuki/",
+      "publishedAt": "2026-12-23T15:36:34Z",
+      "preview": {
+        "file": "5cb79424baf5a7207e623914.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Samsung julkaisi uuden sukupolven 10-ytimisen Exynos 2700 -järjestelmäpiirin",
+      "source": "io-tech",
+      "url": "https://www.io-tech.fi/uutinen/samsung-julkaisi-10-ytimisen-uuden-sukupolven-exynos-2700-jarjestelmapiirin/",
+      "publishedAt": "2026-12-23T02:24:16Z",
+      "preview": {
+        "file": "a0fbe43d4aa4e935b5a0e016.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "technology",
       "source": "Wikipedia",

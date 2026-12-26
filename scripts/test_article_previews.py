@@ -173,6 +173,27 @@ class PreviewTests(unittest.TestCase):
         self.assertEqual(inside, [('og', full), ('og', small)])
         self.assertEqual(outside, [('og', small)])
 
+    def test_wordpress_fallback_is_the_same_og_photo_on_the_same_publisher(self):
+        host = 'bigganblog.org'
+        page = 'https://' + host + '/science'
+        path = '/wp-content/uploads/2026/12/photo.jpg'
+        image = 'https://i0.wp.com/' + host + path + '?resize=1200%2C600'
+        def choices(src):
+            html = f'<meta property="og:image" content="{src}"><article><img src="/body.png"></article>'
+            return list(previews.candidates(html, page, {host, 'i0.wp.com'}))
+
+        self.assertEqual(choices(image), [('og', image), ('og', 'https://' + host + path),
+                                         ('article', 'https://' + host + '/body.png')])
+        other = image.replace(host, 'other.example')
+        self.assertEqual(choices(other), [('og', other), ('article', 'https://' + host + '/body.png')])
+
+    def test_publication_name_in_thumbnails_does_not_enable_reporter_avatars(self):
+        base = 'https://img-cdn.publive.online/fit-in/1200x675/odisha-reporter/media/'
+        hero, author = base + 'media_files/2026/sports.jpg', base + 'media_files/reporter/avatar.png'
+        html = f'<meta property="og:image" content="{hero}"><article><img src="{author}"></article>'
+        self.assertEqual(list(previews.candidates(html, 'https://odishareporter.in/sport',
+                                                  previews.CDNS)), [('og', hero)])
+
     def test_shared_og_and_byte_identical_photos_fall_through(self):
         self.responses.update({SITE + '/one': picture(), SITE + '/two': picture(),
                                SITE + '/other': picture('navy')})

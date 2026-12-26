@@ -1,8 +1,75 @@
 {
   "version": 1,
   "language": "hr",
-  "updatedAt": "2026-12-26T11:25:17Z",
+  "updatedAt": "2026-12-26T11:38:01Z",
+  "checkedAt": "2026-12-26T11:38:01Z",
   "items": [
+    {
+      "topic": "technology",
+      "title": "Ništa im nije sveto: Microsoft naplaćuje 20 dolara za Solitaire bez oglasa",
+      "source": "Bug",
+      "url": "https://www.bug.hr/igre/nista-im-nije-sveto-microsoft-naplacuje-20-dolara-za-solitaire-bez-oglasa-65459",
+      "publishedAt": "2026-12-26T11:00:00Z",
+      "preview": {
+        "file": "094c25dead92f8d3340bd38e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Hrgović: Usik ne može rasprodati ni dnevni boravak. Što kažu brojke?",
+      "source": "Index.hr",
+      "url": "https://www.index.hr/sport/clanak/hrgovic-usik-ne-moze-rasprodati-ni-dnevni-boravak-sto-kazu-brojke/2872805.aspx",
+      "publishedAt": "2026-12-26T10:49:00Z",
+      "preview": {
+        "file": "fb3a39672fe3c8546866e621.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "OD 16:00 Ludnica Boxing Daya, Vuškovićev Brighton lovi drugo mjesto. Evo gdje gledati",
+      "source": "Index.hr",
+      "url": "https://www.index.hr/sport/clanak/od-1600-ludnica-boxing-daya-vuskovicev-brighton-lovi-drugo-mjesto-evo-gdje-gledati/2872803.aspx",
+      "publishedAt": "2026-12-26T10:48:00Z",
+      "preview": {
+        "file": "eaa090c12c7cffd554f20a63.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Od početka 2027. godine još stroža pravila za prijenosne baterije u zrakoplovima",
+      "source": "Bug",
+      "url": "https://www.bug.hr/propisi/od-pocetka-2027-godine-jos-stroza-pravila-za-prijenosne-baterije-u-zrakoplovima-65460",
+      "publishedAt": "2026-12-26T10:23:00Z",
+      "preview": {
+        "file": "3544f575684a1401e14abd45.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Hajduk prati 539 igrača, 29 ih je u užem izboru. Evo što planira ove zime",
+      "source": "Index.hr",
+      "url": "https://www.index.hr/sport/clanak/hajduk-prati-539-igraca-29-ih-je-u-uzem-izboru-evo-sto-planira-ove-zime/2872794.aspx",
+      "publishedAt": "2026-12-26T10:16:00Z",
+      "preview": {
+        "file": "d36f8051cb37f0e219fdbda1.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Kako sam zbog promjena u zakonu obrisao 1000 linija koda",
+      "source": "Netokracija",
+      "url": "https://www.netokracija.com/kako-sam-zbog-promjena-u-zakonu-obrisao-1000-linija-koda-250295",
+      "publishedAt": "2026-12-24T07:56:27Z",
+      "preview": {
+        "file": "122a46cd45f89d2a59205ff9.jpg",
+        "source": "article"
+      }
+    },
     {
       "topic": "technology",
       "source": "Wikipedija",

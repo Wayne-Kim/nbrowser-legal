@@ -1,8 +1,108 @@
 {
   "version": 1,
   "language": "bn",
-  "updatedAt": "2026-12-26T11:25:17Z",
+  "updatedAt": "2026-12-26T11:41:48Z",
+  "checkedAt": "2026-12-26T11:41:48Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "‘একটা নামই মনে আসে…’, মাধুরীর জন্য আজও পাগল আক্রম, বললেন, ‘ওর সবটা আমার প্রিয়’",
+      "source": "সংবাদ প্রতিদিন",
+      "url": "https://www.sangbadpratidin.in/sports/cricket/wasim-akram-names-his-favorite-indian-actress-is-madhuri-dixit/pid/1491435/",
+      "publishedAt": "2026-12-26T11:30:48Z",
+      "preview": {
+        "file": "704d713aaf692a9ce423d45c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "আমি অন্ধভক্ত! ধোনিকে ‘তুচ্ছ’ করে গম্ভীরকে সেরা অধিনায়ক বাছলেন বিশ্বজয়ী স্পিনার",
+      "source": "সংবাদ প্রতিদিন",
+      "url": "https://www.sangbadpratidin.in/sports/cricket/world-cup-winning-star-says-gautam-gambhir-better-captain-than-ms-dhoni/pid/1491283/",
+      "publishedAt": "2026-12-26T11:03:38Z",
+      "preview": {
+        "file": "7b9e97e4960dc4443830e420.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "ইসলাম ত্যাগ করছেন সালাহ! বড়দিন সেলিব্রেট করতেই ধেয়ে এল কটাক্ষ, বিতর্কে সতীর্থ বললেন…",
+      "source": "সংবাদ প্রতিদিন",
+      "url": "https://www.sangbadpratidin.in/sports/football/mohamed-salah-faced-attack-after-celebrating-christmas/pid/1491148/",
+      "publishedAt": "2026-12-26T09:40:43Z",
+      "preview": {
+        "file": "d5432b26afb6ca87e65367ce.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "সাইবার হানায় বিপর্যস্ত হতে পারে ই-ব্যাঙ্কিং পরিষেবা, হাতে নগদ রাখার বার্তা বিশেষজ্ঞদের! বিশ্বজুড়ে বাড়ছে উদ্বেগ",
+      "source": "সংবাদ প্রতিদিন",
+      "url": "https://www.sangbadpratidin.in/lifestyle/tech/e-banking-services-suspended-due-to-cyberattack-experts-advise-keeping-cash-on-hand/pid/1490816/",
+      "publishedAt": "2026-12-26T05:12:38Z",
+      "preview": {
+        "file": "f59bd7f5cc6f8cecb390cc3c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "অসফল ইউপিআই লেনদেনে এবার দৈনিক ১০০ টাকা ক্ষতিপূরণ! নয়া নির্দেশ আরবিআইয়ের",
+      "source": "সংবাদ প্রতিদিন",
+      "url": "https://www.sangbadpratidin.in/lifestyle/tech/rbi-mandates-%e2%82%b9100-per-day-compensation-for-delayed/pid/1490367/",
+      "publishedAt": "2026-12-25T13:11:42Z",
+      "preview": {
+        "file": "5809204c99c87d65b525b551.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "যুগটা কৃত্রিম বুদ্ধিমত্তার, তবু ডাইনি ও জ্যোতিষীদের শরণাপন্ন হচ্ছে সিলিকন ভ্যালি! কিন্তু কেন?",
+      "source": "সংবাদ প্রতিদিন",
+      "url": "https://www.sangbadpratidin.in/lifestyle/tech/silicon-valleys-ai-industry-now-wants-cosmic-help/pid/1490096/",
+      "publishedAt": "2026-12-25T11:28:10Z",
+      "preview": {
+        "file": "715e9188b51faa3c8ec6d671.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "জ্বালানিবিহীন ইঞ্জিনের গণিত: পর্ব ৩ (শেষ পর্ব)",
+      "source": "বিজ্ঞান ব্লগ",
+      "url": "https://bigganblog.org/2026/12/%e0%a6%9c%e0%a7%8d%e0%a6%ac%e0%a6%be%e0%a6%b2%e0%a6%be%e0%a6%a8%e0%a6%bf%e0%a6%ac%e0%a6%bf%e0%a6%b9%e0%a7%80%e0%a6%a8-%e0%a6%87%e0%a6%9e%e0%a7%8d%e0%a6%9c%e0%a6%bf%e0%a6%a8-%e0%a7%a9/",
+      "publishedAt": "2026-12-24T03:28:25Z",
+      "preview": {
+        "file": "22544712272c382c66cffaa0.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "জ্বালানিবিহীন ইঞ্জিনের গণিত: পর্ব ২",
+      "source": "বিজ্ঞান ব্লগ",
+      "url": "https://bigganblog.org/2026/12/%e0%a6%9c%e0%a7%8d%e0%a6%ac%e0%a6%be%e0%a6%b2%e0%a6%be%e0%a6%a8%e0%a6%bf%e0%a6%ac%e0%a6%bf%e0%a6%b9%e0%a7%80%e0%a6%a8-%e0%a6%87%e0%a6%9e%e0%a7%8d%e0%a6%9c%e0%a6%bf%e0%a6%a8-%e0%a7%a8/",
+      "publishedAt": "2026-12-24T03:26:38Z",
+      "preview": {
+        "file": "2c51cbd2981e5ad57ea53bb8.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "শূন্য থেকে সংখ্যাজগৎ পর্ব-৫ (শেষ পর্ব): জটিল সমতলের অলৌকিক ক্ষমতা ও 1 + 2 + 3 + … = -1/12 এর আসল রহস্য",
+      "source": "বিজ্ঞান ব্লগ",
+      "url": "https://bigganblog.org/2026/12/%e0%a6%b6%e0%a7%82%e0%a6%a8%e0%a7%8d%e0%a6%af-%e0%a6%a5%e0%a7%87%e0%a6%95%e0%a7%87-%e0%a6%b8%e0%a6%82%e0%a6%96%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%9c%e0%a6%97%e0%a7%8e-%e0%a6%aa%e0%a6%b0%e0%a7%8d-5/",
+      "publishedAt": "2026-12-23T03:20:28Z",
+      "preview": {
+        "file": "39e8c372d45f668d15d22b97.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "technology",
       "source": "উইকিপিডিয়া",

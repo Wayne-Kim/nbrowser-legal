@@ -1,8 +1,108 @@
 {
   "version": 1,
   "language": "ro",
-  "updatedAt": "2026-12-26T11:25:17Z",
+  "updatedAt": "2026-12-26T11:38:49Z",
+  "checkedAt": "2026-12-26T11:38:49Z",
   "items": [
+    {
+      "topic": "science",
+      "title": "Oamenii de știință tocmai au descoperit cum pot descompune substanțele chimice eterne",
+      "source": "Descoperă",
+      "url": "https://www.descopera.ro/stiinta/21174550-oamenii-de-stiinta-tocmai-au-descoperit-cum-pot-descompune-substantele-chimice-eterne",
+      "publishedAt": "2026-12-26T11:00:42Z",
+      "preview": {
+        "file": "f40e7175dbd9584a761901e7.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Câinele tău ar putea fi mai asemănător cu tine decât ai fi crezut, indică un studiu ADN",
+      "source": "Descoperă",
+      "url": "https://www.descopera.ro/stiinta/21174878-cainele-tau-ar-putea-fi-mai-asemanator-cu-tine-decat-ai-fi-crezut-indica-un-studiu-adn",
+      "publishedAt": "2026-12-26T10:00:08Z",
+      "preview": {
+        "file": "15e4b660fa0c238d087288be.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Constantin Anghel, omul care duce mai departe meșteșugul măștilor tradiționale din Brănești",
+      "source": "Descoperă",
+      "url": "https://www.descopera.ro/cultura/21176130-constantin-anghel-omul-care-duce-mai-departe-mestesugul-mastilor-traditionale-din-branesti",
+      "publishedAt": "2026-12-26T09:39:38Z",
+      "preview": {
+        "file": "5bff4eaea679e6a799f7a899.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "LeBron James, meci istoric în NBA: și-a învins fiul în duelul contra fostei sale echipe, Los Angeles Lakers",
+      "source": "G4Media",
+      "url": "https://www.g4media.ro/lebron-james-meci-istoric-in-nba-a-castigat-in-fata-fostei-sale-echipe-si-si-a-invins-fiu.html",
+      "publishedAt": "2026-12-26T09:34:28Z",
+      "preview": {
+        "file": "c7c7d4befe9969861e9924af.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Sabalenka, în finala „The Six” după o victorie în trei seturi cu Rybakina",
+      "source": "G4Media",
+      "url": "https://www.g4media.ro/sabalenka-in-finala-the-six-dupa-o-victorie-in-trei-seturi-cu-rybakina.html",
+      "publishedAt": "2026-12-26T08:44:23Z",
+      "preview": {
+        "file": "abf03a501bbc14f5799f7e1b.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "De ce se joacă o etapă din Premier League în a doua zi de Crăciun: povestea Boxing Day / Ce meciuri sunt programate astăzi",
+      "source": "G4Media",
+      "url": "https://www.g4media.ro/de-ce-se-joaca-o-etapa-din-premier-league-in-a-doua-zi-de-craciun-totul-despre-boxing-day-ce-meciuri-sunt-programate-astazi.html",
+      "publishedAt": "2026-12-26T08:19:09Z",
+      "preview": {
+        "file": "143032f1ec65efe2519cccd1.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "Piftie de vita bine inchegata fara gelatina | Reteta Video",
+      "source": "JamilaCuisine",
+      "url": "https://jamilacuisine.ro/piftie-de-vita-bine-inchegata-fara-gelatina-reteta-video/",
+      "publishedAt": "2026-12-24T11:32:44Z",
+      "preview": {
+        "file": "43551bf58642dc12917fc8de.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "Tort fara coacere cu caramel si frisca | Reteta Video",
+      "source": "JamilaCuisine",
+      "url": "https://jamilacuisine.ro/tort-fara-coacere-cu-caramel-si-frisca-reteta-video/",
+      "publishedAt": "2026-12-21T19:45:00Z",
+      "preview": {
+        "file": "6fbba51bb6648dbedbb3a063.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "Crema de caramel groasa pentru torturi si prajituri | Reteta Video",
+      "source": "JamilaCuisine",
+      "url": "https://jamilacuisine.ro/crema-de-caramel-groasa-pentru-torturi-si-prajituri-reteta-video/",
+      "publishedAt": "2026-12-17T22:44:24Z",
+      "preview": {
+        "file": "980e5e4dfc1a1a6047003f30.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "technology",
       "source": "Wikipedia",

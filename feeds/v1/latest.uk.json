@@ -1,8 +1,75 @@
 {
   "version": 1,
   "language": "uk",
-  "updatedAt": "2026-12-26T11:25:17Z",
+  "updatedAt": "2026-12-26T11:39:14Z",
+  "checkedAt": "2026-12-26T11:39:14Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "ФК «Епіцентр» визначився із суперниками на зборі у Туреччині",
+      "source": "Укрінформ",
+      "url": "https://www.ukrinform.ua/rubric-sports/4199111-fk-epicentr-viznacivsa-iz-supernikami-na-zbori-u-tureccini.html",
+      "publishedAt": "2026-12-26T11:17:09Z",
+      "preview": {
+        "file": "145663f5976bfa37e4c67911.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Netflix оголосив дату прем’єри п’ятого сезону «Бріджертонів»",
+      "source": "Укрінформ",
+      "url": "https://www.ukrinform.ua/rubric-culture/4199102-netflix-ogolosiv-datu-premeri-patogo-sezonu-bridzertoniv.html",
+      "publishedAt": "2026-12-26T10:27:00Z",
+      "preview": {
+        "file": "f55f9cb5d5fa5095baaf2f09.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Світоліна та Сачко - найкращі тенісистка і тенісист року від BTU Awards",
+      "source": "Укрінформ",
+      "url": "https://www.ukrinform.ua/rubric-sports/4199093-svitolina-ta-sacko-najkrasi-tenisistka-i-tenisist-roku-vid-btu-awards.html",
+      "publishedAt": "2026-12-26T09:37:00Z",
+      "preview": {
+        "file": "3213cf9a6862e4c289650b4c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Відомо, де українські футзалісти гратимуть матчі відбору ЧС-2028",
+      "source": "Укрінформ",
+      "url": "https://www.ukrinform.ua/rubric-sports/4199080-vidomo-de-ukrainski-futzalisti-gratimut-matci-vidboru-cs2028.html",
+      "publishedAt": "2026-12-26T09:18:17Z",
+      "preview": {
+        "file": "c9781ce4a860fc0f2f71f930.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "У харківському метро відкрили виставку «Трансформація досвіду війни у силу життя»",
+      "source": "Укрінформ",
+      "url": "https://www.ukrinform.ua/rubric-culture/4199059-u-harkivskomu-metro-prezentuvali-vistavku-transformacia-dosvidu-vijni-u-silu-zitta.html",
+      "publishedAt": "2026-12-26T07:58:00Z",
+      "preview": {
+        "file": "259a91595b2bac59e665185e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Облрада просить уряд надати харківському театру «Березіль» статус національного",
+      "source": "Укрінформ",
+      "url": "https://www.ukrinform.ua/rubric-culture/4198881-oblrada-prosit-urad-nadati-harkivskomu-teatru-berezil-status-nacionalnogo.html",
+      "publishedAt": "2026-12-25T12:21:00Z",
+      "preview": {
+        "file": "0d65b011482eae5210f94b4a.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "technology",
       "source": "Вікіпедія",

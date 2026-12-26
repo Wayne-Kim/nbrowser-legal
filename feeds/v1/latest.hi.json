@@ -1,9 +1,75 @@
 {
   "version": 1,
   "language": "hi",
-  "updatedAt": "2026-12-26T11:25:17Z",
-  "checkedAt": "2026-12-26T10:51:18Z",
+  "updatedAt": "2026-12-26T11:37:58Z",
+  "checkedAt": "2026-12-26T11:37:58Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "BBL मैच में मचा हड़कंप, साथी खिलाड़ी से टकराकर लहूलुहान हुए जाफर चौहान, एम्बुलेंस बुलानी पड़ी",
+      "source": "TV9 भारतवर्ष",
+      "url": "https://www.tv9hindi.com/sports/cricket-news/bbl-2026-27-jafer-chohan-serious-injury-scary-collision-with-lachlan-shaw-ambulance-called-4004156.html",
+      "publishedAt": "2026-12-26T11:26:51Z",
+      "preview": {
+        "file": "455d26ea9ae8199bef8b0b0e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "UPI या ATM ट्रांजैक्शन हुआ फेल तो बैंक देगा ₹100 रोजाना! जानिए RBI का नया नियम",
+      "source": "TV9 भारतवर्ष",
+      "url": "https://www.tv9hindi.com/technology/failed-upi-transactions-to-earn-customers-rs100-per-day-rbi-makes-automatic-compensation-mandatory-4004095.html",
+      "publishedAt": "2026-12-26T10:46:02Z",
+      "preview": {
+        "file": "c537f6e03e7f778d3a9341e1.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "BBL में IPL बनाम PSL की टक्कर, इस टीम को खरीदने के करीब काव्या मारन, लेकिन रोड़ा बना ये पाकिस्तानी",
+      "source": "TV9 भारतवर्ष",
+      "url": "https://www.tv9hindi.com/sports/cricket-news/srh-vs-psl-hyderabad-kingsmen-race-to-buy-bbl-team-melbourne-renegades-4004098.html",
+      "publishedAt": "2026-12-26T10:15:51Z",
+      "preview": {
+        "file": "23c53a2f61553ca22fe545e6.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "VIDEO: गौतम गंभीर ने की गणपति की पूजा, पंडित ने पढ़े मंत्र, श्रीलंका के खिलाफ पुणे T20 से पहले दिखा ऐसा नजारा",
+      "source": "TV9 भारतवर्ष",
+      "url": "https://www.tv9hindi.com/sports/cricket-news/gautam-gambhir-performing-ganpati-puja-in-pune-ahead-of-ind-vs-sl-3rd-t20i-video-4004034.html",
+      "publishedAt": "2026-12-26T09:15:27Z",
+      "preview": {
+        "file": "b5fded70b6258d9fba1e36f3.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "हर महीने सस्ता रिचार्ज कराने वालों को झटका, Jio ने हटाया ₹199 प्लान, जानिए अब सस्ते ऑप्शन",
+      "source": "TV9 भारतवर्ष",
+      "url": "https://www.tv9hindi.com/technology/jio-discontinues-rs199-plan-what-are-the-cheapest-alternatives-for-users-4003932.html",
+      "publishedAt": "2026-12-26T08:43:59Z",
+      "preview": {
+        "file": "d92d73560b268578e1d523d5.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "इलेक्ट्रिक ब्लैंकेट खरीदने से पहले जान लें ये जरूरी बातें, जरा सी लापरवाही पड़ सकती है भारी!",
+      "source": "TV9 भारतवर्ष",
+      "url": "https://www.tv9hindi.com/technology/electric-blanket-buying-guide-safety-features-types-know-all-details-here-4003890.html",
+      "publishedAt": "2026-12-26T07:12:24Z",
+      "preview": {
+        "file": "0eae4685a465e3bcacd4b7ab.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "nature",
       "title": "रणथंभौर के बीहड़ों में दुर्लभ जंगली बिल्ली कैराकल के संरक्षण की उम्मीद",
@@ -12,6 +78,28 @@
       "publishedAt": "2026-12-24T11:07:31Z",
       "preview": {
         "file": "2961e5d7e568df78e3ba9516.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "nature",
+      "title": "संरक्षित क्षेत्रों के बाहर स्थित हैं मगरमच्छों के मुख्य आवास",
+      "source": "मोंगाबे",
+      "url": "https://hindi.mongabay.com/2026/12/23/mugger-key-habitats-are-outside-protected-areas/",
+      "publishedAt": "2026-12-23T12:53:35Z",
+      "preview": {
+        "file": "f91d6b0b87da36ef211b7f78.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "nature",
+      "title": "बिना ग्रामसभा की अनुमति, आदिवासियों के विरोध के बीच शुरू हुआ छत्तीसगढ़ के नंदराज पहाड़ पर खनन",
+      "source": "मोंगाबे",
+      "url": "https://hindi.mongabay.com/2026/12/22/chhattisgarh-nandraj-hill-mining-without-gram-sabha-consent-amid-tribal-protests/",
+      "publishedAt": "2026-12-22T11:34:42Z",
+      "preview": {
+        "file": "9f89808b0155faddfefb8eee.jpg",
         "source": "og"
       }
     },

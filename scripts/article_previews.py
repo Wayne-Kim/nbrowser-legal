@@ -36,6 +36,15 @@ CDNS = {
     'trthaberstatic.cdn.wp.trt.com.tr', 'i.nefisyemektarifleri.com',
     'media.ixbt.com', 'images.stopgame.ru', 'newcdn.igromania.ru',
     'ynet-pic1.yit.co.il', 'ynet-pic2.yit.co.il',
+    'asset.dr.dk', 'bi.im-g.pl', 'bilder.nrk.no', 'blogger.googleusercontent.com',
+    'cdn-sw.spidersweb.pl', 'd16-a.sdn.cz', 'feeds.abplive.com', 'gfx.nrk.no', 'i.iinfo.cz',
+    'image.digi.no', 'images.gizbot.com', 'images.sanoma-sndp.fi', 'images.tv9gujarati.com',
+    'images.tv9hindi.com', 'images.tv9kannada.com', 'images.tv9marathi.com',
+    'images.tv9telugu.com', 'imatges.vilaweb.cat', 'img-cdn.publive.online', 'img.hvg.hu',
+    'img.img-cdn.yle.fi', 'img.rtvcdn.si', 'ip.index.hr', 'konto.chip.pl',
+    'static.asianetnews.com', 'static.ukrinform.com',
+    'wiserspace.sgp1.cdn.digitaloceanspaces.com', 'www.svtstatic.se',
+    'api2.kojaro.com', 'api2.zoomit.ir', 'i.humnews.pk', 'static.digiato.com',
     *(f'img{n}.yna.co.kr' for n in range(10)),
 }
 MAX_HTML = 2 * 1024 * 1024
@@ -143,6 +152,14 @@ def candidates(html, page, hosts):
             if large != value and root.find('img', src=large):
                 originals.append(large)
         originals.append(value)
+        # WordPress Photon exposes the original host and upload path. If the
+        # resized OG image fails, try that same photo directly on this publisher.
+        if urlsplit(page).hostname == 'bigganblog.org' and value:
+            original = re.fullmatch(
+                r'https://i[0-2]\.wp\.com/bigganblog\.org(/wp-content/uploads/[0-9]{4}/[0-9]{2}/[\w-]+\.(?:png|jpe?g|webp))(?:\?.*)?',
+                value, re.I)
+            if original:
+                originals.append('https://bigganblog.org' + original[1])
     seen = set()
     for kind, values, limit in [('og', originals, 3), ('article', body_sources(root) if root else (), 5)]:
         count = 0
@@ -154,6 +171,10 @@ def candidates(html, page, hosts):
                 path = unquote(urlsplit(url).path)
             except ValueError:
                 continue
+            # Odisha Reporter's publication name is part of its CDN path.
+            # Keep rejecting author pictures and other reporter directories.
+            if urlsplit(url).hostname == 'img-cdn.publive.online':
+                path = path.replace('/odisha-reporter/media/media_files/', '/media_files/')
             if kind == 'og' and urlsplit(url).hostname == 'media.esa.int':
                 path = path.replace('__social_share/', '/')
             if kind == 'og' and urlsplit(url).hostname == 'www.ign.com.cn':

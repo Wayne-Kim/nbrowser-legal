@@ -1,8 +1,75 @@
 {
   "version": 1,
   "language": "pl",
-  "updatedAt": "2026-12-26T11:25:17Z",
+  "updatedAt": "2026-12-26T11:38:43Z",
+  "checkedAt": "2026-12-26T11:38:43Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "Dramat Świątek w półfinale! Prowadziła już 3:0",
+      "source": "Sport.pl",
+      "url": "https://www.sport.pl/tenis/7,64987,33194310,dramat-swiatek-w-polfinale-prowadzila-juz-3-0.html",
+      "publishedAt": "2026-12-26T11:18:00Z",
+      "preview": {
+        "file": "4904fa9e028873706de9baf0.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "200 milionów kopców i 10 miliardów metrów sześciennych ziemi. Niewielkie termity w Brazylii zrealizowały największy projekt inżynieryjny w świecie zwierząt",
+      "source": "CHIP",
+      "url": "https://www.chip.pl/2026/12/200-milionow-kopcow-i-10-miliardow-metrow-szesciennych-ziemi-niewielkie-termity-w-brazylii-zrealizowaly-najwiekszy-projekt-inzynieryjny-w-swiecie-zwierzat",
+      "publishedAt": "2026-12-26T11:02:00Z",
+      "preview": {
+        "file": "093ff92547d1582b0e613b91.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Chwalińska zagrała w parze z Rosjaninem. Tak sobie poradzili",
+      "source": "Sport.pl",
+      "url": "https://www.sport.pl/tenis/7,64987,33194348,chwalinska-zagrala-w-parze-z-rosjaninem-tak-sobie-poradzili.html",
+      "publishedAt": "2026-12-26T11:01:00Z",
+      "preview": {
+        "file": "a315777ae40d94e8f614a22f.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "\"Lewandowski liczy na powrót do Europy. Bayern pozostaje opcją\"",
+      "source": "Sport.pl",
+      "url": "https://www.sport.pl/pilka/7,64946,33194305,lewandowski-liczy-na-powrot-do-europy-bayern-pozostaje-opcja.html",
+      "publishedAt": "2026-12-26T10:07:00Z",
+      "preview": {
+        "file": "5ab6d770d3550b7d79e8deba.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "To są jakieś jaja. Tesla sprzeda ci taksówkę, ale zabroni ci na niej zarabiać",
+      "source": "CHIP",
+      "url": "https://www.chip.pl/2026/12/tesla-cybercab-zakaz-zarabiania",
+      "publishedAt": "2026-12-26T10:06:00Z",
+      "preview": {
+        "file": "aa1af6a19d414180437f3600.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Lampa za 400 zł, bez której przeżyjesz. Ale jak zaczniesz, trudno będzie ją porzucić",
+      "source": "Spider’s Web",
+      "url": "https://spidersweb.pl/2026/12/godox-sr20r-test.html",
+      "publishedAt": "2026-12-26T09:00:00Z",
+      "preview": {
+        "file": "f9116d0e308785ed879215ff.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "technology",
       "source": "Wikipedia",

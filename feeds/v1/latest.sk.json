@@ -1,8 +1,42 @@
 {
   "version": 1,
   "language": "sk",
-  "updatedAt": "2026-12-26T11:25:17Z",
+  "updatedAt": "2026-12-26T11:38:55Z",
+  "checkedAt": "2026-12-26T11:38:55Z",
   "items": [
+    {
+      "topic": "technology",
+      "title": "Dostali ste nový fotoaparát? Vypnite automatiku a skúste tieto triky",
+      "source": "TECHBOX",
+      "url": "https://www.techbox.sk/dostali-ste-novy-fotoaparat-vypnite-automatiku-a-skuste-tieto-triky",
+      "publishedAt": "2026-12-26T11:04:00Z",
+      "preview": {
+        "file": "c6fce4851310a21b9555a615.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Dostali ste nový notebook? Tieto nastavenia vám ušetria množstvo starostí",
+      "source": "TECHBOX",
+      "url": "https://www.techbox.sk/dostali-ste-novy-notebook-tieto-nastavenia-vam-usetria-mnozstvo-starosti",
+      "publishedAt": "2026-12-26T09:04:00Z",
+      "preview": {
+        "file": "b10e77df7b6f7a0ee5c02ec0.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Nové bezdrôtové slúchadlá? Možno ani netušíte, čo všetko dokážu",
+      "source": "TECHBOX",
+      "url": "https://www.techbox.sk/ako-nastavit-bezdrotove-sluchadla",
+      "publishedAt": "2026-12-26T08:00:00Z",
+      "preview": {
+        "file": "ae04f10e6be4473f5072d646.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "technology",
       "source": "Wikipédia",

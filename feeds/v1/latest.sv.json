@@ -1,8 +1,174 @@
 {
   "version": 1,
   "language": "sv",
-  "updatedAt": "2026-12-26T11:25:17Z",
+  "updatedAt": "2026-12-26T11:39:02Z",
+  "checkedAt": "2026-12-26T11:39:02Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "Lutade tornet i Pisa fick uppleva bisarr tävling: ”Hade varit förbryllat”",
+      "source": "SVT",
+      "url": "https://www.svt.se/sport/friidrott/lutade-tornet-i-pisa-fick-uppleva-bisarr-tavling-hade-varit-forbryllat",
+      "publishedAt": "2026-12-26T10:38:49Z",
+      "preview": {
+        "file": "f833d29be86823e8269c7d09.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "Diskutera – Vad ska du spela under julledigheten?",
+      "source": "FZ",
+      "url": "https://www.fz.se/artikel/303906-diskutera-vad-ska-du-spela-under-julledigheten",
+      "publishedAt": "2026-12-26T10:00:00Z",
+      "preview": {
+        "file": "bbc1e0a2a88c4dcbbebc239b.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Sant eller falskt med Björn Ferry",
+      "source": "SVT",
+      "url": "https://www.svt.se/sport/skidskytte/sant-eller-falskt-med-bjorn-ferry",
+      "publishedAt": "2026-12-26T09:20:38Z",
+      "preview": {
+        "file": "9d95e9ec2e1210042e218f96.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Se Sveriges matcher i junior-VM i ishockey – SVT sänder",
+      "source": "SVT",
+      "url": "https://www.svt.se/sport/ishockey/se-sveriges-matcher-i-junior-vm-i-ishockey-svt-sander",
+      "publishedAt": "2026-12-26T08:01:00Z",
+      "preview": {
+        "file": "a0de92d6fcd6d369f5c2390a.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Filmredaktören listar – årets elva bästa filmer",
+      "source": "SVT",
+      "url": "https://www.svt.se/kultur/filmredaktoren-listar-arets-elva-basta-filmer",
+      "publishedAt": "2026-12-26T04:30:04Z",
+      "preview": {
+        "file": "4f9fdddade18fe0a929328ee.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "Fina betyg för Path of Exile 2",
+      "source": "FZ",
+      "url": "https://www.fz.se/nyhet/303905-fina-betyg-for-path-of-exile-2",
+      "publishedAt": "2026-12-25T16:01:00Z",
+      "preview": {
+        "file": "83174547ce58c58f4ea9b8a9.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "CIG snackar om nysläppta 5.0-uppdateringen till Star Citizen",
+      "source": "FZ",
+      "url": "https://www.fz.se/nyhet/303904-cig-snackar-om-nyslappta-5-0-uppdateringen-till-star-citizen",
+      "publishedAt": "2026-12-25T15:03:00Z",
+      "preview": {
+        "file": "d078cb6d8889d0c4a8388ca3.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Kulturnyheterna träffar de nya Harry Potter-skådespelarna",
+      "source": "SVT",
+      "url": "https://www.svt.se/kultur/kulturnyheterna-traffar-de-nya-harry-potter-skadespelarna",
+      "publishedAt": "2026-12-25T04:30:03Z",
+      "preview": {
+        "file": "ab07d1ecafa6eda49b3b48d8.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Quiz: Vad kan du om film och teknik i juletid?",
+      "source": "SweClockers",
+      "url": "https://www.sweclockers.com/artikel/43605-quiz-vad-kan-du-om-film-och-teknik-i-juletid",
+      "publishedAt": "2026-12-24T13:00:00Z",
+      "preview": {
+        "file": "c93656d62dde61f4169ef6eb.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Lucka 24: Lös monsterrebusen och vinn komponenter till julbygget",
+      "source": "SweClockers",
+      "url": "https://www.sweclockers.com/artikel/43558-lucka-24-los-monsterrebusen-och-vinn-komponenter-till-julbygget",
+      "publishedAt": "2026-12-24T11:00:00Z",
+      "preview": {
+        "file": "4ec7ef9ed552e9009d0a0ed0.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Recension av ”Tunna blå linjen: julspecial”",
+      "source": "SVT",
+      "url": "https://www.svt.se/kultur/recension-tunna-bla-linjen-julspecial",
+      "publishedAt": "2026-12-24T04:30:02Z",
+      "preview": {
+        "file": "efc6e156648e6e324349a057.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Omstart 2027: Windows-programmen att installera först",
+      "source": "SweClockers",
+      "url": "https://www.sweclockers.com/artikel/40174-omstart-2027-windows-programmen-att-installera-forst",
+      "publishedAt": "2026-12-23T18:00:00Z",
+      "preview": {
+        "file": "a3fc82d3c987dbaba1e50b75.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Läs chatten om huden",
+      "source": "SVT",
+      "url": "https://www.svt.se/nyheter/vetenskap/chatta-om-huden-grn9ic",
+      "publishedAt": "2026-12-09T16:46:20Z",
+      "preview": {
+        "file": "53a9e130f13a5c2cadc091dc.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Senaste nytt om Nobel 2026",
+      "source": "SVT",
+      "url": "https://www.svt.se/nyheter/vetenskap/nobeldagen-2026",
+      "publishedAt": "2026-12-07T12:57:42Z",
+      "preview": {
+        "file": "25c84433efea150189c2c519.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Läs chatten om virus och vaccin",
+      "source": "SVT",
+      "url": "https://www.svt.se/nyheter/vetenskap/chatta-om-virus-och-vaccin",
+      "publishedAt": "2026-12-01T14:47:01Z",
+      "preview": {
+        "file": "1b4559f778eb7c5f7374f4db.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "technology",
       "source": "Wikipedia",

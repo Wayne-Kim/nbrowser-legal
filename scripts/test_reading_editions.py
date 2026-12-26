@@ -36,7 +36,8 @@ class PublishedPreviewTests(unittest.TestCase):
             if language in publish_feed.CATALOGS:
                 continue
             code = {'nb': 'no', 'fil': 'tl'}.get(language, language.split('-')[0])
-            section = language.lower() if code == 'zh' else 'wiki'
+            section = {'zh-Hans': 'zh-hans', 'zh-Hant': 'zh-hant', 'sr': 'sr-ec',
+                       'sr-Latn': 'sr-el'}.get(language, 'wiki')
             with self.subTest(edition=language):
                 self.assertEqual(feed['version'], 1)
                 items = feed['items']
@@ -74,6 +75,15 @@ class PublishedPreviewTests(unittest.TestCase):
                     photos.add(preview['file'])
                 self.assertEqual(reading_topics, publish_feed.TOPICS)
                 used.update(photos)
+        if 'sr-Latn' in languages:
+            left = read(FEEDS / 'latest.sr.json')['items']
+            right = read(FEEDS / 'latest.sr-Latn.json')['items']
+            def links(items):
+                return {(urlsplit(i['url']).path.split('/', 2)[-1], i.get('preview', {}).get('file'))
+                        for i in items if i['publishedAt'] is None}
+            self.assertEqual(links(left), links(right))
+            for entry in right:
+                self.assertNotRegex(entry['title'], '[А-Яа-яЂђЉљЊњЋћЈј]')
         self.assertTrue(used)
         self.assertEqual(used, credits.keys())
         labels = read(ROOT / 'discover/languages.json')

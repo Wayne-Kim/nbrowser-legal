@@ -1,8 +1,108 @@
 {
   "version": 1,
   "language": "fa",
-  "updatedAt": "2026-12-26T11:25:17Z",
+  "updatedAt": "2026-12-26T11:46:40Z",
+  "checkedAt": "2026-12-26T11:46:40Z",
   "items": [
+    {
+      "topic": "technology",
+      "title": "جزئیات افزایش ۳ میلیون تومانی حقوق اعلام شد/ احتمال بسته شدن بودجه‌ ۱۴۰۶ بدون نفت",
+      "source": "زومیت",
+      "url": "https://www.zoomit.ir/iran-news/473844-iran-salary-increase-oil-free-budget/",
+      "publishedAt": "2026-12-26T11:30:00Z",
+      "preview": {
+        "file": "7050bed73a21cb3dafd11775.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "تاریخ عرضه بازی بتل رویال سایبرپانکی Off The Grid مشخص شد",
+      "source": "گیمفا",
+      "url": "https://gamefa.com/1649814/off-the-grid-coming-to-android-ios/",
+      "publishedAt": "2026-12-26T11:29:57Z",
+      "preview": {
+        "file": "cce16dc1ace1848c8dd84845.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "شاهکار ۲۰۰ میلیون تپه‌ای موریانه‌ها در برزیل؛ بزرگ‌ترین پروژه مهندسی جانوران زمینی",
+      "source": "زومیت",
+      "url": "https://www.zoomit.ir/biology/473662-brazil-termite-mounds-ancient-ecosystem/",
+      "publishedAt": "2026-12-26T11:20:00Z",
+      "preview": {
+        "file": "1062de659e4f6ccd4d046f11.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "تصاویر جدیدی از لباس و تجهیزات سربازان آزکورپ در فیلم Avengers: Doomsday منتشر شد",
+      "source": "گیمفا",
+      "url": "https://gamefa.com/1649850/doomsday-reveals-best-look-oscorp-soldiers/",
+      "publishedAt": "2026-12-26T11:15:33Z",
+      "preview": {
+        "file": "9b264728f9de17b84dabce4e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "travel",
+      "title": "۱۸ گنجینه باستانی در راه تهران",
+      "source": "کجارو",
+      "url": "https://www.kojaro.com/news/312126-turkey-returns-iranian-ancient-artifacts/",
+      "publishedAt": "2026-12-26T11:00:00Z",
+      "preview": {
+        "file": "8f3fbc0ee67fdac1d7772b34.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "مدیرعامل اپل برای تصمیم‌گیری‌های مهم به دوچرخه‌سواری پناه می‌برد",
+      "source": "دیجیاتو",
+      "url": "https://digiato.com/business/john-ternus-reveals-how-cycling-helps-him-make-decisions",
+      "publishedAt": "2026-12-26T10:55:00Z",
+      "preview": {
+        "file": "45aef716076549a4df308d9c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "travel",
+      "title": "خروج شبانه شاهکارهای هنری به مقصد لوور",
+      "source": "کجارو",
+      "url": "https://www.kojaro.com/news/312127-ukraine-evacuates-museum-treasures-europe/",
+      "publishedAt": "2026-12-26T10:40:10Z",
+      "preview": {
+        "file": "b0d31b1f536b8abf0fb75cf1.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "خالق Resident Evil عرضه نخستین بازی استودیوی جدیدش را در سال ۲۰۲۷ تأیید کرد",
+      "source": "گیمفا",
+      "url": "https://gamefa.com/1649842/shinji-mikami-unbound-debut-game-2027/",
+      "publishedAt": "2026-12-26T10:16:06Z",
+      "preview": {
+        "file": "8c1cbddf9e8920158a0b3200.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "travel",
+      "title": "هاگوارتز جدید با بیش از ۲۰۰ دکور ساخته شد؛ جزئیات شگفت‌انگیز دنیای سریال هری پاتر",
+      "source": "کجارو",
+      "url": "https://www.kojaro.com/news/312121-harry-potter-series-hogwarts-sets/",
+      "publishedAt": "2026-12-26T09:30:00Z",
+      "preview": {
+        "file": "1c981d3e549f569afa40de1a.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "technology",
       "source": "ویکی‌پدیا",

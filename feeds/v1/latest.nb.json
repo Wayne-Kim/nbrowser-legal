@@ -1,8 +1,141 @@
 {
   "version": 1,
   "language": "nb",
-  "updatedAt": "2026-12-26T11:25:17Z",
+  "updatedAt": "2026-12-26T11:38:19Z",
+  "checkedAt": "2026-12-26T11:38:19Z",
   "items": [
+    {
+      "topic": "technology",
+      "title": "– Vi forstår godt at dette kan skape bekymring hos pasientene",
+      "source": "Digi.no",
+      "url": "https://www.digi.no/sikkerhet/dataangrep-hos-leverandor-av-sms-tjenester-for-pasienter/7197969",
+      "publishedAt": "2026-12-26T06:40:00Z",
+      "preview": {
+        "file": "716912f78436b487c664659d.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "KI-agentene skulle hacke, men ble opptatt med retrospill",
+      "source": "Digi.no",
+      "url": "https://www.digi.no/kunstig-intelligens/ki-agentene-skulle-hacke-men-ble-opptatt-med-retrospill/7195596",
+      "publishedAt": "2026-12-26T04:00:00Z",
+      "preview": {
+        "file": "d1310031237495ffab5f6421.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "CC – to bokstaver som skapte en global delingskultur",
+      "source": "Digi.no",
+      "url": "https://www.digi.no/debatt/cc-to-bokstaver-som-skapte-en-global-delingskultur/7195546",
+      "publishedAt": "2026-12-25T13:30:00Z",
+      "preview": {
+        "file": "a1274fa8187df884f9b3986d.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Amanda (28) trosser advarslene – vil erstatte blodstikk med denne brikken",
+      "source": "NRK",
+      "url": "https://www.nrk.no/sport/trening_-amanda-froynes-_28_-trosser-advarslene-_-vil-erstatte-blodstikk-med-denne-brikken-1.18088911",
+      "publishedAt": "2026-12-23T04:29:21Z",
+      "preview": {
+        "file": "234da31b8badb2bb521c18e7.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Slik skal ME behandles",
+      "source": "NRK",
+      "url": "https://www.nrk.no/trondelag/xl/kampen-om-me_-nye-retningslinjer-avgjor-hvordan-behandle-postinfeksios-utmattelse-og-me_cfs-1.18031348",
+      "publishedAt": "2026-12-15T06:00:00Z",
+      "preview": {
+        "file": "c3cb0ba5191ff72da20e09eb.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "De norske stjernene reagerer: – Alt annet enn optimalt",
+      "source": "NRK",
+      "url": "https://www.nrk.no/artikkel/de-norske-stjernene-reagerer-alt-annet-enn-optimalt-1536006",
+      "publishedAt": "2026-12-15T05:13:16Z",
+      "preview": {
+        "file": "ef133742b6681fe8858c98ac.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Avtalen som endret smaksløkene dine uten at du vet det",
+      "source": "NRK",
+      "url": "https://www.nrk.no/artikkel/noe-har-forsvunnet-1534936",
+      "publishedAt": "2026-12-14T10:08:03Z",
+      "preview": {
+        "file": "e62f22c36b129f26fcbb0454.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Solbergs Anaheim med seier i Canada",
+      "source": "NRK",
+      "url": "https://www.nrk.no/sport/solbergs-anaheim-med-seier-i-canada-1.18096633",
+      "publishedAt": "2026-12-14T05:14:43Z",
+      "preview": {
+        "file": "859eefd2c8543d8095dd7a79.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Endelig kan jeg delta i skumle rollespill!",
+      "source": "NRK",
+      "url": "https://www.nrk.no/bokbrevet/bokbrevet-_78-_dungeon-crawler-carl_-viser-at-litrpg-kan-bli-bestselgere-1.18093158",
+      "publishedAt": "2026-12-12T06:53:47Z",
+      "preview": {
+        "file": "847be973340f4bf8ea9c124c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Dette er de beste låtene på «GTA VI»-lydsporet",
+      "source": "NRK",
+      "url": "https://www.nrk.no/artikkel/dette-er-de-beste-latene-pa-gta-vi-lydsporet-1535127",
+      "publishedAt": "2026-12-10T15:23:19Z",
+      "preview": {
+        "file": "d2b5215716a6f76419654c64.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Studenter om prestasjon: Dette mener de hemmer dem mest",
+      "source": "NRK",
+      "url": "https://www.nrk.no/trondelag/prokrastinering-er-det-studenter-mener-pavirker-dem-og-resultatene-mest-negativt-1.18087074",
+      "publishedAt": "2026-12-09T11:46:52Z",
+      "preview": {
+        "file": "64d58ef17b825f3a81c294e6.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "«Alle» vet om 5 om dagen – men vi spiser bare 3",
+      "source": "NRK",
+      "url": "https://www.nrk.no/trondelag/_alle_-vet-om-5-om-dagen-_-men-vi-spiser-bare-3-1.18083556",
+      "publishedAt": "2026-11-24T19:04:16Z",
+      "preview": {
+        "file": "da986cc9d0d139081594773b.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "technology",
       "source": "Wikipedia",

@@ -76,7 +76,11 @@ class PublishFeedTests(unittest.TestCase):
         self.assertFalse(sources.matches_language('Visit Japan', 'zh-Hans'))
         self.assertFalse(sources.matches_language('Latest news', 'hi'))
         self.assertTrue(sources.matches_language('समाचार', 'hi'))
-        for lang, title in [('he', 'מדע'), ('ru', 'Наука'), ('ar', 'علوم'), ('th', 'วิทยาศาสตร์')]:
+        for lang, title in [('he', 'מדע'), ('ru', 'Наука'), ('ar', 'علوم'), ('th', 'วิทยาศาสตร์'),
+                            ('fa', 'دانش'), ('ur', 'کھیل'), ('uk', 'Наука'), ('el', 'Επιστήμη'),
+                            ('mr', 'विज्ञान'), ('or', 'ବିଜ୍ଞାନ'),
+                            ('kn', 'ವಿಜ್ಞಾನ'), ('pa', 'ਵਿਗਿਆਨ'), ('bn', 'বিজ্ঞান'), ('ml', 'ശാസ്ത്രം'),
+                            ('gu', 'વિજ્ઞાન'), ('ta', 'அறிவியல்'), ('te', 'విజ్ఞానం')]:
             with self.subTest(language=lang):
                 self.assertTrue(sources.matches_language(title, lang))
                 self.assertFalse(sources.matches_language('Science news', lang))

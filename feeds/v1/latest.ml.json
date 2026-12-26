@@ -1,8 +1,75 @@
 {
   "version": 1,
   "language": "ml",
-  "updatedAt": "2026-12-26T11:25:17Z",
+  "updatedAt": "2026-12-26T11:38:13Z",
+  "checkedAt": "2026-12-26T11:38:13Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "മുഹമ്മദ് സിറാജിന് ഒരവസരമെങ്കിലും ലഭിക്കുമോ?; ശ്രീലങ്കയ്ക്കെതിരായ മൂന്നാം ടി20ക്കുള്ള ഇന്ത്യയുടെ സാധ്യതാ ഇലവൻ",
+      "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
+      "url": "https://www.asianetnews.com/cricket-sports/siraj-or-prabhsimran-in-the-mix-indias-probable-xi-for-3rd-t20i-against-sri-lanka-articleshow-k52ayf9",
+      "publishedAt": "2026-12-26T11:29:07Z",
+      "preview": {
+        "file": "8280044b96a46d57b3236bd0.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "വിജയ് ഹസാരയില്‍ തുടരെ സെഞ്ചുറികള്‍! ജയ്സ്വാളിനെ ബിസിസിഐ ഇനിയും തഴയുമോ?",
+      "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
+      "url": "https://www.asianetnews.com/sports-special/yashasvi-jaiswal-scores-three-tons-in-vht-will-bcci-ignore-him-explained-articleshow-gigwzix",
+      "publishedAt": "2026-12-26T08:31:40Z",
+      "preview": {
+        "file": "599123db56050a76e786ef7f.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "വീണുപോകില്ല! രോഹിതും ഹർമനും, ഇന്ത്യൻ ക്രിക്കറ്റിലെ രണ്ട് യാത്രകൾ, ഒരേ പോരാട്ടം",
+      "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
+      "url": "https://www.asianetnews.com/sports-special/rohit-sharma-and-harmanpreet-kaur-different-journeys-but-the-same-fight-articleshow-7r4eakz",
+      "publishedAt": "2026-12-26T08:26:06Z",
+      "preview": {
+        "file": "296d70310ae7e8ba542a4aa8.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "ഐഫോൺ ഉപഭോക്താക്കൾക്ക് മുന്നറിയിപ്പുമായി കേന്ദ്ര ആഭ്യന്തര മന്ത്രാലയം",
+      "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
+      "url": "https://www.asianetnews.com/india-news/urgent-security-warnings-over-actively-tracked-iphone-vulnerabilities-in-apple-and-cert-articleshow-6vl55oo",
+      "publishedAt": "2026-12-24T06:51:45Z",
+      "preview": {
+        "file": "19b70e77d4e569d13f1643a0.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "ഐഎംഡി വെബ്‌സൈറ്റിൽ സൈബർ ആക്രമണം; സംഭവിച്ചതെന്ത്?",
+      "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
+      "url": "https://www.asianetnews.com/web-technology/imd-website-cyber-attack-articleshow-eyl80v8",
+      "publishedAt": "2026-12-23T07:02:49Z",
+      "preview": {
+        "file": "4b6177c7acfe9766fbf87b18.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "2026-ൽ വിപണി പിടിച്ച മികച്ച അഞ്ച് സ്‍മാർട്ട്ഫോണുകൾ",
+      "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
+      "url": "https://www.asianetnews.com/web-technology/best-smartphones-in-2026-articleshow-spegs3w",
+      "publishedAt": "2026-12-22T18:09:41Z",
+      "preview": {
+        "file": "d6db930fcb16cc5bc8123815.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "technology",
       "source": "വിക്കിപീഡിയ",

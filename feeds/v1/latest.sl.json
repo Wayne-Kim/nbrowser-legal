@@ -1,8 +1,108 @@
 {
   "version": 1,
   "language": "sl",
-  "updatedAt": "2026-12-26T11:25:17Z",
+  "updatedAt": "2026-12-26T11:39:57Z",
+  "checkedAt": "2026-12-26T11:39:57Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "Nov zgodovinski dosežek Tadeja Pogačarja",
+      "source": "Sportklub",
+      "url": "https://sportklub.si/kolesarstvo/nov-zgodovinski-dosezek-tadeja-pogacarja/",
+      "publishedAt": "2026-12-26T11:27:31Z",
+      "preview": {
+        "file": "0b4ad7a66d132f19620d752e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Dedek Mraz bo v pravljičnem spremstvu obiskal otroke v Ljubljani",
+      "source": "MMC RTV Slovenija",
+      "url": "https://www.rtvslo.si/zabava-in-slog/dedek-mraz-bo-v-pravljicnem-spremstvu-obiskal-otroke-v-ljubljani/804398",
+      "publishedAt": "2026-12-26T11:12:35Z",
+      "preview": {
+        "file": "9b8d69de8fd1b2f08db6323f.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Na Francoza se je usul plaz kritik",
+      "source": "Sportklub",
+      "url": "https://sportklub.si/kosarka/na-francoza-se-je-usul-plaz-kritik/",
+      "publishedAt": "2026-12-26T11:02:16Z",
+      "preview": {
+        "file": "3a4b4494e085cdb2f5ce1f2a.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "“Nad to sezono sem razočaran”",
+      "source": "Sportklub",
+      "url": "https://sportklub.si/kolesarstvo/nad-to-sezono-sem-razocaran/",
+      "publishedAt": "2026-12-26T10:24:41Z",
+      "preview": {
+        "file": "b5afb29e752899974dc16896.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Sacher: Hotel kot iz kičaste pravljice in dolge vrste za torto, za katero se je bila vojna",
+      "source": "MMC RTV Slovenija",
+      "url": "https://www.rtvslo.si/zabava-in-slog/sacher-hotel-kot-iz-kicaste-pravljice-in-dolge-vrste-za-torto-za-katero-se-je-bila-vojna/804057",
+      "publishedAt": "2026-12-26T10:04:18Z",
+      "preview": {
+        "file": "3ec5ba9b005cc0de48db948d.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Hilary Swank povila tretjega otroka",
+      "source": "MMC RTV Slovenija",
+      "url": "https://www.rtvslo.si/zabava-in-slog/hilary-swank-povila-tretjega-otroka/804394",
+      "publishedAt": "2026-12-26T09:20:41Z",
+      "preview": {
+        "file": "96e44df9a0783aaa553f03c2.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Plišasta igrača za odrasle z radarjem in naročnino",
+      "source": "Monitor",
+      "url": "https://www.monitor.si/novica/plisasta-igraca-za-odrasle-z-radarjem-in-narocnino/254886/",
+      "publishedAt": "2026-12-25T14:00:00Z",
+      "preview": {
+        "file": "82ae700b337dd05c2be748c0.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Elektromotor, ki ne potrebuje kitajskih redkih zemelj",
+      "source": "Monitor",
+      "url": "https://www.monitor.si/novica/elektromotor-ki-ne-potrebuje-kitajskih-redkih-zemelj/254885/",
+      "publishedAt": "2026-12-25T12:00:00Z",
+      "preview": {
+        "file": "133efc1202178d0450aa0eb8.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Na Nizozemskem prepovedali prodajo Metinih pametnih očal",
+      "source": "Monitor",
+      "url": "https://www.monitor.si/novica/na-nizozemskem-prepovedali-prodajo-metinih-pametnih-ocal/254883/",
+      "publishedAt": "2026-12-25T11:00:00Z",
+      "preview": {
+        "file": "f25e4d370fee2a2df28d4eb5.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "technology",
       "source": "Wikipedija",

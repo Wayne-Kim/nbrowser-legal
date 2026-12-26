@@ -1,8 +1,108 @@
 {
   "version": 1,
   "language": "hu",
-  "updatedAt": "2026-12-26T11:25:17Z",
+  "updatedAt": "2026-12-26T11:38:06Z",
+  "checkedAt": "2026-12-26T11:38:06Z",
   "items": [
+    {
+      "topic": "science",
+      "title": "Robot otthonra: Beni, a fürge házi operatőr",
+      "source": "HVG",
+      "url": "https://hvg.hu/tudomany/20261226_beni-fotozo-terepjaro-robot",
+      "publishedAt": "2026-12-26T11:03:00Z",
+      "preview": {
+        "file": "fd9d651de9519e78289fe433.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Egyre több helyen bontogatják az Apple digitális kerítését",
+      "source": "HVG",
+      "url": "https://hvg.hu/tudomany/20261226_japan-szabalyozas-iphone-es-harmadik-fel-okosorainak-kapcsolatarol",
+      "publishedAt": "2026-12-26T09:03:00Z",
+      "preview": {
+        "file": "09f3617642d7b3ebd02838e6.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Itt a rendszer, ami kivonja a légkörből a szén-dioxidot",
+      "source": "HVG",
+      "url": "https://hvg.hu/tudomany/20261226_szen-dioxid-kivonasa-a-legkorbol-energia-globalis-felmelegedes",
+      "publishedAt": "2026-12-26T07:03:00Z",
+      "preview": {
+        "file": "d7600927b49273a0625f533a.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "A Liverpool edzője elárulta, miért különösen értékes számára Szoboszlai",
+      "source": "HVG",
+      "url": "https://hvg.hu/sport/20261225_a-liverpool-edzoje-elarulta-miert-kulonosen-ertekes-szamara-szoboszlai",
+      "publishedAt": "2026-12-25T16:13:43Z",
+      "preview": {
+        "file": "9d4c0bd4dba6ca0a5926a8e8.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Meghalt Demeter György rockzenész",
+      "source": "HVG",
+      "url": "https://hvg.hu/kultura/20261225_meghalt-demeter-gyorgy-rockzenesz",
+      "publishedAt": "2026-12-25T14:30:00Z",
+      "preview": {
+        "file": "20d94b9d1f5914c0a074adfa.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Elhunyt Riccardo Pizzuti, a Bud Spencer-filmek jól ismert epizodistája",
+      "source": "HVG",
+      "url": "https://hvg.hu/elet/20261225_elhunyt-ricardo-pizzutti-bud-spencer-terence-hill-filmek",
+      "publishedAt": "2026-12-25T10:13:30Z",
+      "preview": {
+        "file": "24689701d8f73a39c20cb7a6.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "II. Ulászló nem volt együgyű, a Jagelló-kor pedig nem volt hanyatlás – a Nemzeti Múzeum segít eloszlatni a tévhiteket",
+      "source": "HVG",
+      "url": "https://hvg.hu/360/20261224_hvg-jagellodinasztia-ii-ulaszlo-ii-lajos-matyas-mohacs-nemzeti-muzeum-kiallitas",
+      "publishedAt": "2026-12-24T15:00:00Z",
+      "preview": {
+        "file": "e1b666887be195578b80cf66.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Tagadja az UEFA, hogy negyedik európai klubsorozat elindítására készülne",
+      "source": "HVG",
+      "url": "https://hvg.hu/sport/20261224_tagadja-az-uefa-hogy-negyedik-europai-klubsorozat-elinditasara-keszulne",
+      "publishedAt": "2026-12-24T14:03:04Z",
+      "preview": {
+        "file": "7fb1c472e69fbab545f0c587.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Las Vegas-i csapat csatlakozik az NBA-hez",
+      "source": "HVG",
+      "url": "https://hvg.hu/sport/20261223_kosarlabda-egyesult-allamok-nba-las-vegas-uj-csapat",
+      "publishedAt": "2026-12-23T15:42:16Z",
+      "preview": {
+        "file": "e28a1cac1a0f0c928e482d1f.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "technology",
       "source": "Wikipédia",
