@@ -1,8 +1,174 @@
 {
   "version": 1,
   "language": "tr",
-  "updatedAt": "2026-12-26T10:30:59Z",
+  "updatedAt": "2026-12-26T11:25:17Z",
+  "checkedAt": "2026-12-26T11:09:26Z",
   "items": [
+    {
+      "topic": "technology",
+      "title": "iPhone için ücretsiz GlassCamera, 61 farklı filmin etkisini çekimden önce gösteriyor",
+      "source": "Teknoblog",
+      "url": "https://www.teknoblog.com/glasscamera-iphone-a-61-film-secenegi-getiriyor/",
+      "publishedAt": "2026-12-26T11:01:00Z",
+      "preview": {
+        "file": "e618ab7d20f3bb1a4abae27a.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Firefox 162.0.2 boş sayfa ve geçmişi silerken kapanma sorunlarını gideriyor",
+      "source": "Teknoblog",
+      "url": "https://www.teknoblog.com/firefox-162-0-2-bos-sayfa-hatasini-duzeltti/",
+      "publishedAt": "2026-12-26T10:44:00Z",
+      "preview": {
+        "file": "844ffeb6e988c4ae7659ed31.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "YouTube’da bazı kullanıcılar hızlı bağlantıda bile 240p’nin üstüne çıkamadıklarını söylüyor",
+      "source": "Teknoblog",
+      "url": "https://www.teknoblog.com/youtube-videolari-bazi-hesaplarda-240p-ye-dustu/",
+      "publishedAt": "2026-12-26T10:29:00Z",
+      "preview": {
+        "file": "a62c4fca31ab131b37a29416.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "TÜRKSAT'ın yerli dijital altyapısı, kamunun verilerini güvence altına aldı",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/bilim-teknoloji/turksatin-yerli-dijital-altyapisi-kamunun-verilerini-guvence-altina-aldi-967971.html",
+      "publishedAt": "2026-12-26T09:31:00Z",
+      "preview": {
+        "file": "1d6dc28a1de5a8c3c0950897.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Teknolojiye ilgi duyan çocuklar için DENEYAP Kış Okulu başvuruları başladı",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/bilim-teknoloji/teknolojiye-ilgi-duyan-cocuklar-icin-deneyap-kis-okulu-basvurulari-basladi-967926.html",
+      "publishedAt": "2026-12-25T19:18:00Z",
+      "preview": {
+        "file": "605b7f4dbb1faf3fd24a24ab.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Milli sporculardan 2026'da 6 bin 801 madalya",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/spor/milli-sporculardan-2026da-6-bin-801-madalya-967863.html",
+      "publishedAt": "2026-12-25T08:49:00Z",
+      "preview": {
+        "file": "e4ef2cbba008c495b95fc3ca.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "BİLGE'den yeni yapay zeka modelleri doğacak",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/bilim-teknoloji/bilgeden-yeni-yapay-zeka-modelleri-dogacak-967855.html",
+      "publishedAt": "2026-12-25T08:18:00Z",
+      "preview": {
+        "file": "457a0001b133710814f4542f.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Sinema salonları yeniden canlandı: 2026, gişede son on yılın en iyi yılı oldu",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/kultur-sanat/sinema-salonlari-yeniden-canlandi-2026-gisede-son-on-yilin-en-iyi-yili-oldu-967835.html",
+      "publishedAt": "2026-12-25T04:48:00Z",
+      "preview": {
+        "file": "2a117f0d6d3f65435ecfef73.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Eski İstanbul sokaklarına dijital yolculuk",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/kultur-sanat/eski-istanbul-sokaklarina-dijital-yolculuk-967744.html",
+      "publishedAt": "2026-12-24T08:00:00Z",
+      "preview": {
+        "file": "57591649115e71c5a102d38e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "ABD'de müzayedeye çıkarılan İznik çinileri ana vatanına dönüyor",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/kultur-sanat/abdde-muzayedeye-cikarilan-iznik-cinileri-ana-vatanina-donuyor-967628.html",
+      "publishedAt": "2026-12-23T10:47:00Z",
+      "preview": {
+        "file": "997e3ffb22c6ca1abbfcce74.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "TFF'de 19 Haziran'da Genel Kurul yapılacak",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/spor/tffde-19-haziranda-genel-kurul-yapilacak-967487.html",
+      "publishedAt": "2026-12-22T12:14:00Z",
+      "preview": {
+        "file": "a0ee0d87bbcf171f3cb9d87e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Trabzonspor'da puan kayıpları sürdü",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/spor/trabzonsporda-puan-kayiplari-surdu-967385.html",
+      "publishedAt": "2026-12-21T23:29:00Z",
+      "preview": {
+        "file": "9c2f2666f42f85a104f99c34.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "Bisküvili Kakao Topları",
+      "source": "Nefis Yemek Tarifleri",
+      "url": "https://www.nefisyemektarifleri.com/biskuvili-kakao-toplari-12675442/",
+      "publishedAt": "2026-12-02T11:24:02Z",
+      "preview": {
+        "file": "a927d7cfbb72b7c2e6be2293.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "Tavuklu Çanak",
+      "source": "Nefis Yemek Tarifleri",
+      "url": "https://www.nefisyemektarifleri.com/tavuklu-canak/",
+      "publishedAt": "2026-11-22T18:11:25Z",
+      "preview": {
+        "file": "40180fb705d617e549f0973c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "Milföyden Börek",
+      "source": "Nefis Yemek Tarifleri",
+      "url": "https://www.nefisyemektarifleri.com/milfoyden-borek-12665199/",
+      "publishedAt": "2026-11-20T21:05:14Z",
+      "preview": {
+        "file": "c4065a0f7e0f282a65285a73.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "technology",
       "source": "Vikipedi",
@@ -83,9 +249,13 @@
     {
       "topic": "technology",
       "source": "Vikipedi",
-      "title": "İnternet",
-      "url": "https://tr.wikipedia.org/wiki/%C4%B0nternet",
-      "publishedAt": null
+      "title": "Bilgisayar",
+      "url": "https://tr.wikipedia.org/wiki/Bilgisayar",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "283a3ae041d17c3b053d366c.jpg"
+      }
     },
     {
       "topic": "science",
@@ -645,6 +815,17 @@
     {
       "topic": "sports",
       "source": "Vikipedi",
+      "title": "Beyzbol",
+      "url": "https://tr.wikipedia.org/wiki/Beyzbol",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "85b520fc1f2ba1264be84598.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Vikipedi",
       "title": "Futbol",
       "url": "https://tr.wikipedia.org/wiki/Futbol",
       "publishedAt": null
@@ -654,13 +835,6 @@
       "source": "Vikipedi",
       "title": "Olimpiyat Oyunları",
       "url": "https://tr.wikipedia.org/wiki/Olimpiyat_Oyunlar%C4%B1",
-      "publishedAt": null
-    },
-    {
-      "topic": "sports",
-      "source": "Vikipedi",
-      "title": "Voleybol",
-      "url": "https://tr.wikipedia.org/wiki/Voleybol",
       "publishedAt": null
     },
     {

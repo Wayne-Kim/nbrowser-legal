@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "az",
-  "updatedAt": "2026-12-26T10:30:59Z",
+  "updatedAt": "2026-12-26T11:25:17Z",
   "items": [
     {
       "topic": "technology",
@@ -50,6 +50,28 @@
     {
       "topic": "technology",
       "source": "Vikipediya",
+      "title": "Teleskop",
+      "url": "https://az.wikipedia.org/wiki/Teleskop",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "d72b045f0ff4550ae28e9015.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Vikipediya",
+      "title": "Mikroskop",
+      "url": "https://az.wikipedia.org/wiki/Mikroskop",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "62e4237e3b38b92eb2dddf41.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Vikipediya",
       "title": "Kompüter",
       "url": "https://az.wikipedia.org/wiki/Komp%C3%BCter",
       "publishedAt": null
@@ -59,20 +81,6 @@
       "source": "Vikipediya",
       "title": "İnternet",
       "url": "https://az.wikipedia.org/wiki/%C4%B0nternet",
-      "publishedAt": null
-    },
-    {
-      "topic": "technology",
-      "source": "Vikipediya",
-      "title": "Teleskop",
-      "url": "https://az.wikipedia.org/wiki/Teleskop",
-      "publishedAt": null
-    },
-    {
-      "topic": "technology",
-      "source": "Vikipediya",
-      "title": "Velosiped",
-      "url": "https://az.wikipedia.org/wiki/Velosiped",
       "publishedAt": null
     },
     {
@@ -206,6 +214,28 @@
     {
       "topic": "games",
       "source": "Vikipediya",
+      "title": "Oyun kartları",
+      "url": "https://az.wikipedia.org/wiki/Oyun_kartlar%C4%B1",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "d2398e0f4cef765d0426ed01.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Vikipediya",
+      "title": "Gizlənpaç",
+      "url": "https://az.wikipedia.org/wiki/Gizl%C9%99npa%C3%A7",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b133255eb1ee5b4072c5e68a.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Vikipediya",
       "title": "Oyuncaq",
       "url": "https://az.wikipedia.org/wiki/Oyuncaq",
       "publishedAt": null
@@ -215,20 +245,6 @@
       "source": "Vikipediya",
       "title": "Qo",
       "url": "https://az.wikipedia.org/wiki/Qo",
-      "publishedAt": null
-    },
-    {
-      "topic": "games",
-      "source": "Vikipediya",
-      "title": "Videooyun",
-      "url": "https://az.wikipedia.org/wiki/Videooyun",
-      "publishedAt": null
-    },
-    {
-      "topic": "games",
-      "source": "Vikipediya",
-      "title": "Oyun kartları",
-      "url": "https://az.wikipedia.org/wiki/Oyun_kartlar%C4%B1",
       "publishedAt": null
     },
     {
@@ -435,6 +451,17 @@
     {
       "topic": "culture",
       "source": "Vikipediya",
+      "title": "Xəttatlıq",
+      "url": "https://az.wikipedia.org/wiki/X%C9%99ttatl%C4%B1q",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "af18a1aa590c6cad614243d5.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Vikipediya",
       "title": "Dulusçuluq",
       "url": "https://az.wikipedia.org/wiki/Dulus%C3%A7uluq",
       "publishedAt": null
@@ -458,13 +485,6 @@
       "source": "Vikipediya",
       "title": "Gitara",
       "url": "https://az.wikipedia.org/wiki/Gitara",
-      "publishedAt": null
-    },
-    {
-      "topic": "culture",
-      "source": "Vikipediya",
-      "title": "Xəttatlıq",
-      "url": "https://az.wikipedia.org/wiki/X%C9%99ttatl%C4%B1q",
       "publishedAt": null
     },
     {
@@ -591,15 +611,30 @@
     {
       "topic": "sports",
       "source": "Vikipediya",
-      "title": "Voleybol",
-      "url": "https://az.wikipedia.org/wiki/Voleybol",
-      "publishedAt": null
+      "title": "Olimpiya oyunları",
+      "url": "https://az.wikipedia.org/wiki/Olimpiya_oyunlar%C4%B1",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "0e71b6cd6631dafeace76e9b.jpg"
+      }
     },
     {
       "topic": "sports",
       "source": "Vikipediya",
-      "title": "Olimpiya oyunları",
-      "url": "https://az.wikipedia.org/wiki/Olimpiya_oyunlar%C4%B1",
+      "title": "Gimnastika",
+      "url": "https://az.wikipedia.org/wiki/Gimnastika",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "73949126295fce349c61a46b.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Vikipediya",
+      "title": "Voleybol",
+      "url": "https://az.wikipedia.org/wiki/Voleybol",
       "publishedAt": null
     },
     {
@@ -614,13 +649,6 @@
       "source": "Vikipediya",
       "title": "Basketbol",
       "url": "https://az.wikipedia.org/wiki/Basketbol",
-      "publishedAt": null
-    },
-    {
-      "topic": "sports",
-      "source": "Vikipediya",
-      "title": "Boks",
-      "url": "https://az.wikipedia.org/wiki/Boks",
       "publishedAt": null
     },
     {
@@ -692,15 +720,19 @@
     {
       "topic": "nature",
       "source": "Vikipediya",
-      "title": "Səhləbkimilər",
-      "url": "https://az.wikipedia.org/wiki/S%C9%99hl%C9%99bkimil%C9%99r",
-      "publishedAt": null
+      "title": "Fil",
+      "url": "https://az.wikipedia.org/wiki/Fil",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "37a5a231d124e049400e17a2.jpg"
+      }
     },
     {
       "topic": "nature",
       "source": "Vikipediya",
-      "title": "İrbis",
-      "url": "https://az.wikipedia.org/wiki/%C4%B0rbis",
+      "title": "Səhləbkimilər",
+      "url": "https://az.wikipedia.org/wiki/S%C9%99hl%C9%99bkimil%C9%99r",
       "publishedAt": null
     }
   ]

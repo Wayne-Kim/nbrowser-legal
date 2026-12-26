@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "sl",
-  "updatedAt": "2026-12-26T10:30:59Z",
+  "updatedAt": "2026-12-26T11:25:17Z",
   "items": [
     {
       "topic": "technology",
@@ -188,13 +188,6 @@
     {
       "topic": "games",
       "source": "Wikipedija",
-      "title": "Igra na deski",
-      "url": "https://sl.wikipedia.org/wiki/Igra_na_deski",
-      "publishedAt": null
-    },
-    {
-      "topic": "games",
-      "source": "Wikipedija",
       "title": "Igrača",
       "url": "https://sl.wikipedia.org/wiki/Igra%C4%8Da",
       "publishedAt": null,
@@ -202,6 +195,24 @@
         "source": "article",
         "file": "59c05e6f49749aa330b04ac0.jpg"
       }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedija",
+      "title": "Backgammon",
+      "url": "https://sl.wikipedia.org/wiki/Backgammon",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f7fd3a18a9b7cc6a0099f8d7.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedija",
+      "title": "Igra na deski",
+      "url": "https://sl.wikipedia.org/wiki/Igra_na_deski",
+      "publishedAt": null
     },
     {
       "topic": "games",
@@ -215,13 +226,6 @@
       "source": "Wikipedija",
       "title": "Go (strateška igra)",
       "url": "https://sl.wikipedia.org/wiki/Go_(strate%C5%A1ka_igra)",
-      "publishedAt": null
-    },
-    {
-      "topic": "games",
-      "source": "Wikipedija",
-      "title": "Backgammon",
-      "url": "https://sl.wikipedia.org/wiki/Backgammon",
       "publishedAt": null
     },
     {
@@ -575,7 +579,33 @@
       "source": "Wikipedija",
       "title": "Košarka",
       "url": "https://sl.wikipedia.org/wiki/Ko%C5%A1arka",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "5a3b66b31291f6b56c16d1c2.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedija",
+      "title": "Tenis",
+      "url": "https://sl.wikipedia.org/wiki/Tenis",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a687e22407cc1f4595315c80.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedija",
+      "title": "Badminton",
+      "url": "https://sl.wikipedia.org/wiki/Badminton",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "eb4d82a40a0dec3e4e0ff15a.jpg"
+      }
     },
     {
       "topic": "sports",
@@ -594,22 +624,8 @@
     {
       "topic": "sports",
       "source": "Wikipedija",
-      "title": "Tenis",
-      "url": "https://sl.wikipedia.org/wiki/Tenis",
-      "publishedAt": null
-    },
-    {
-      "topic": "sports",
-      "source": "Wikipedija",
       "title": "Nogomet",
       "url": "https://sl.wikipedia.org/wiki/Nogomet",
-      "publishedAt": null
-    },
-    {
-      "topic": "sports",
-      "source": "Wikipedija",
-      "title": "Badminton",
-      "url": "https://sl.wikipedia.org/wiki/Badminton",
       "publishedAt": null
     },
     {
@@ -677,6 +693,17 @@
     {
       "topic": "nature",
       "source": "Wikipedija",
+      "title": "Severni medved",
+      "url": "https://sl.wikipedia.org/wiki/Severni_medved",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "137f4994f6d474831f31d36a.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedija",
       "title": "Koralni greben",
       "url": "https://sl.wikipedia.org/wiki/Koralni_greben",
       "publishedAt": null
@@ -686,13 +713,6 @@
       "source": "Wikipedija",
       "title": "Žirafa",
       "url": "https://sl.wikipedia.org/wiki/%C5%BDirafa",
-      "publishedAt": null
-    },
-    {
-      "topic": "nature",
-      "source": "Wikipedija",
-      "title": "Deževni gozd",
-      "url": "https://sl.wikipedia.org/wiki/De%C5%BEevni_gozd",
       "publishedAt": null
     }
   ]

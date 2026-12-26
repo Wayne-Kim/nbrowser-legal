@@ -1,8 +1,75 @@
 {
   "version": 1,
   "language": "ru",
-  "updatedAt": "2026-12-26T10:30:59Z",
+  "updatedAt": "2026-12-26T11:25:17Z",
+  "checkedAt": "2026-12-26T11:09:20Z",
   "items": [
+    {
+      "topic": "games",
+      "title": "Студия Liquid Swords прекратила своё существование",
+      "source": "StopGame",
+      "url": "https://stopgame.ru/newsdata/74022/studiya_liquid_swords_prekratila_svoe_suschestvovanie",
+      "publishedAt": "2026-12-26T10:39:16Z",
+      "preview": {
+        "file": "2df1d262ef33dbf34b31621c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "Стоящая за Samson — боевиком «в духе GTA 4» соавтора Just Cause и Mad Max — студия закрыла двери",
+      "source": "Игромания",
+      "url": "https://www.igromania.ru/news/171005/stoyaschaya-za-samson-boevikom-v-duhe-gta-4-soavtora-just-cause-i-mad-max-studiya-zakryila-dveri/",
+      "publishedAt": "2026-12-26T10:22:39Z",
+      "preview": {
+        "file": "dad782354639aae369e10914.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "FromSoftware показала атмосферную локацию из The Duskbloods",
+      "source": "StopGame",
+      "url": "https://stopgame.ru/newsdata/74021/fromsoftware_pokazala_atmosfernuyu_lokaciyu_iz_the_duskbloods",
+      "publishedAt": "2026-12-26T09:31:56Z",
+      "preview": {
+        "file": "53f15a3ae20f1c9edfe746a7.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Гигантский 52-метровый дата-центр возводят прямо под окнами квартир: жители Японии пошли в суд против стройки",
+      "source": "iXBT",
+      "url": "https://www.ixbt.com/news/2026/12/26/gigantskii-52-metrovyi-data-centr-vozvodiat-priamo-pod-oknami-kvartir-ziteli-iaponii-posli-v-sud-protiv-stroiki.html",
+      "publishedAt": "2026-12-26T07:54:00Z",
+      "preview": {
+        "file": "68501aff1ca42e015373fa0d.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Надолго ли? VK Видео вернулось на iPhone под видом соцсети для рыбаков WatchFlow",
+      "source": "iXBT",
+      "url": "https://www.ixbt.com/news/2026/12/26/nadolgo-li-vk-video-vernulos-na-iphone-pod-vidom-socseti-dlia-rybakov-watchflow.html",
+      "publishedAt": "2026-12-26T07:36:00Z",
+      "preview": {
+        "file": "3b71ae08bfdaaf1170c3ffe7.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Прощай, статус «народного» бренда: цены на смартфоны Redmi в 2027 году достигнут $1200",
+      "source": "iXBT",
+      "url": "https://www.ixbt.com/news/2026/12/26/proshhai-status-narodnogo-brenda-ceny-na-smartfony-redmi-v-2027-godu-dostignut-1200.html",
+      "publishedAt": "2026-12-26T07:23:00Z",
+      "preview": {
+        "file": "d733345474ba5876ed67ad0a.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "technology",
       "source": "Википедия",
@@ -23,6 +90,28 @@
       "preview": {
         "source": "article",
         "file": "3323abc915cdbc7936332faa.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Википедия",
+      "title": "Телефон",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c2eb5bf7a2c910cfa3d3fc2d.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Википедия",
+      "title": "Фотоэлемент",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A4%D0%BE%D1%82%D0%BE%D1%8D%D0%BB%D0%B5%D0%BC%D0%B5%D0%BD%D1%82",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "85b14fda55a74b2ccb0365b9.jpg"
       }
     },
     {
@@ -51,20 +140,6 @@
       "source": "Википедия",
       "title": "Робот",
       "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%BE%D0%B1%D0%BE%D1%82",
-      "publishedAt": null
-    },
-    {
-      "topic": "technology",
-      "source": "Википедия",
-      "title": "Смартфон",
-      "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BC%D0%B0%D1%80%D1%82%D1%84%D0%BE%D0%BD",
-      "publishedAt": null
-    },
-    {
-      "topic": "technology",
-      "source": "Википедия",
-      "title": "Компьютер",
-      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BC%D0%BF%D1%8C%D1%8E%D1%82%D0%B5%D1%80",
       "publishedAt": null
     },
     {
@@ -183,6 +258,28 @@
     {
       "topic": "games",
       "source": "Википедия",
+      "title": "Воздушный змей",
+      "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%BE%D0%B7%D0%B4%D1%83%D1%88%D0%BD%D1%8B%D0%B9_%D0%B7%D0%BC%D0%B5%D0%B9",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "703baf5a34a7834979086b95.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Википедия",
+      "title": "Игральные карты",
+      "url": "https://ru.wikipedia.org/wiki/%D0%98%D0%B3%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5_%D0%BA%D0%B0%D1%80%D1%82%D1%8B",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "d2398e0f4cef765d0426ed01.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Википедия",
       "title": "Го",
       "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%BE",
       "publishedAt": null
@@ -199,20 +296,6 @@
       "source": "Википедия",
       "title": "Домино",
       "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%BE%D0%BC%D0%B8%D0%BD%D0%BE",
-      "publishedAt": null
-    },
-    {
-      "topic": "games",
-      "source": "Википедия",
-      "title": "Компьютерная игра",
-      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BC%D0%BF%D1%8C%D1%8E%D1%82%D0%B5%D1%80%D0%BD%D0%B0%D1%8F_%D0%B8%D0%B3%D1%80%D0%B0",
-      "publishedAt": null
-    },
-    {
-      "topic": "games",
-      "source": "Википедия",
-      "title": "Короткие нарды",
-      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D1%80%D0%BE%D1%82%D0%BA%D0%B8%D0%B5_%D0%BD%D0%B0%D1%80%D0%B4%D1%8B",
       "publishedAt": null
     },
     {
@@ -445,6 +528,17 @@
     {
       "topic": "culture",
       "source": "Википедия",
+      "title": "Живопись",
+      "url": "https://ru.wikipedia.org/wiki/%D0%96%D0%B8%D0%B2%D0%BE%D0%BF%D0%B8%D1%81%D1%8C",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "0752efe7e148f14c4602183f.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Википедия",
       "title": "Скульптура",
       "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BA%D1%83%D0%BB%D1%8C%D0%BF%D1%82%D1%83%D1%80%D0%B0",
       "publishedAt": null
@@ -454,13 +548,6 @@
       "source": "Википедия",
       "title": "Искусство",
       "url": "https://ru.wikipedia.org/wiki/%D0%98%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%BE",
-      "publishedAt": null
-    },
-    {
-      "topic": "culture",
-      "source": "Википедия",
-      "title": "Архитектура",
-      "url": "https://ru.wikipedia.org/wiki/%D0%90%D1%80%D1%85%D0%B8%D1%82%D0%B5%D0%BA%D1%82%D1%83%D1%80%D0%B0",
       "publishedAt": null
     },
     {
@@ -620,15 +707,19 @@
     {
       "topic": "sports",
       "source": "Википедия",
-      "title": "Бокс",
-      "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%BE%D0%BA%D1%81",
-      "publishedAt": null
+      "title": "Теннис",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D0%BD%D0%BD%D0%B8%D1%81",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "95a9f2775ceaa5deacf077c5.jpg"
+      }
     },
     {
       "topic": "sports",
       "source": "Википедия",
-      "title": "Олимпийские игры",
-      "url": "https://ru.wikipedia.org/wiki/%D0%9E%D0%BB%D0%B8%D0%BC%D0%BF%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B5_%D0%B8%D0%B3%D1%80%D1%8B",
+      "title": "Бокс",
+      "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%BE%D0%BA%D1%81",
       "publishedAt": null
     },
     {

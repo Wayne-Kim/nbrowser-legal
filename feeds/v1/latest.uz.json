@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "uz",
-  "updatedAt": "2026-12-26T10:30:59Z",
+  "updatedAt": "2026-12-26T11:25:17Z",
   "items": [
     {
       "topic": "technology",
@@ -12,6 +12,39 @@
       "preview": {
         "source": "article",
         "file": "bf2e3d41e095f1077e32c076.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Vikipediya",
+      "title": "Temir yoʻl transporti",
+      "url": "https://uz.wikipedia.org/wiki/Temir_yo%CA%BBl_transporti",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "541faffaec422ed962228210.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Vikipediya",
+      "title": "Kosmik apparat",
+      "url": "https://uz.wikipedia.org/wiki/Kosmik_apparat",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "0c39d932089322e2206bc8d8.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Vikipediya",
+      "title": "Smartfon",
+      "url": "https://uz.wikipedia.org/wiki/Smartfon",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "478b16cb0e4e6862655ee349.jpg"
       }
     },
     {
@@ -31,13 +64,6 @@
     {
       "topic": "technology",
       "source": "Vikipediya",
-      "title": "Temir yoʻl transporti",
-      "url": "https://uz.wikipedia.org/wiki/Temir_yo%CA%BBl_transporti",
-      "publishedAt": null
-    },
-    {
-      "topic": "technology",
-      "source": "Vikipediya",
       "title": "Kompyuter",
       "url": "https://uz.wikipedia.org/wiki/Kompyuter",
       "publishedAt": null
@@ -47,20 +73,6 @@
       "source": "Vikipediya",
       "title": "Elektr dvigatel",
       "url": "https://uz.wikipedia.org/wiki/Elektr_dvigatel",
-      "publishedAt": null
-    },
-    {
-      "topic": "technology",
-      "source": "Vikipediya",
-      "title": "Mikroskop",
-      "url": "https://uz.wikipedia.org/wiki/Mikroskop",
-      "publishedAt": null
-    },
-    {
-      "topic": "technology",
-      "source": "Vikipediya",
-      "title": "Fotoelement",
-      "url": "https://uz.wikipedia.org/wiki/Fotoelement",
       "publishedAt": null
     },
     {
@@ -372,15 +384,19 @@
     {
       "topic": "food",
       "source": "Vikipediya",
-      "title": "Karri",
-      "url": "https://uz.wikipedia.org/wiki/Karri",
-      "publishedAt": null
+      "title": "Choy",
+      "url": "https://uz.wikipedia.org/wiki/Choy",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "65c199985da0c24795bc26d0.jpg"
+      }
     },
     {
       "topic": "food",
       "source": "Vikipediya",
-      "title": "Pitsa",
-      "url": "https://uz.wikipedia.org/wiki/Pitsa",
+      "title": "Karri",
+      "url": "https://uz.wikipedia.org/wiki/Karri",
       "publishedAt": null
     },
     {
@@ -564,15 +580,30 @@
     {
       "topic": "sports",
       "source": "Vikipediya",
-      "title": "Olimpiya oʻyinlari",
-      "url": "https://uz.wikipedia.org/wiki/Olimpiya_o%CA%BByinlari",
-      "publishedAt": null
+      "title": "Gimnastika",
+      "url": "https://uz.wikipedia.org/wiki/Gimnastika",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "fb7f52fd1ae2faa1a89b1718.jpg"
+      }
     },
     {
       "topic": "sports",
       "source": "Vikipediya",
-      "title": "Gimnastika",
-      "url": "https://uz.wikipedia.org/wiki/Gimnastika",
+      "title": "Tennis",
+      "url": "https://uz.wikipedia.org/wiki/Tennis",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "aa008a225e8846a7c70ccd96.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Vikipediya",
+      "title": "Olimpiya oʻyinlari",
+      "url": "https://uz.wikipedia.org/wiki/Olimpiya_o%CA%BByinlari",
       "publishedAt": null
     },
     {
@@ -587,13 +618,6 @@
       "source": "Vikipediya",
       "title": "Boks",
       "url": "https://uz.wikipedia.org/wiki/Boks",
-      "publishedAt": null
-    },
-    {
-      "topic": "sports",
-      "source": "Vikipediya",
-      "title": "Tennis",
-      "url": "https://uz.wikipedia.org/wiki/Tennis",
       "publishedAt": null
     },
     {

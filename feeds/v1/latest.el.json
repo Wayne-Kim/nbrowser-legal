@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "el",
-  "updatedAt": "2026-12-26T10:30:59Z",
+  "updatedAt": "2026-12-26T11:25:17Z",
   "items": [
     {
       "topic": "technology",
@@ -50,15 +50,19 @@
     {
       "topic": "technology",
       "source": "Βικιπαίδεια",
-      "title": "Διαδίκτυο",
-      "url": "https://el.wikipedia.org/wiki/%CE%94%CE%B9%CE%B1%CE%B4%CE%AF%CE%BA%CF%84%CF%85%CE%BF",
-      "publishedAt": null
+      "title": "Έξυπνο τηλέφωνο",
+      "url": "https://el.wikipedia.org/wiki/%CE%88%CE%BE%CF%85%CF%80%CE%BD%CE%BF_%CF%84%CE%B7%CE%BB%CE%AD%CF%86%CF%89%CE%BD%CE%BF",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "478b16cb0e4e6862655ee349.jpg"
+      }
     },
     {
       "topic": "technology",
       "source": "Βικιπαίδεια",
-      "title": "Έξυπνο τηλέφωνο",
-      "url": "https://el.wikipedia.org/wiki/%CE%88%CE%BE%CF%85%CF%80%CE%BD%CE%BF_%CF%84%CE%B7%CE%BB%CE%AD%CF%86%CF%89%CE%BD%CE%BF",
+      "title": "Διαδίκτυο",
+      "url": "https://el.wikipedia.org/wiki/%CE%94%CE%B9%CE%B1%CE%B4%CE%AF%CE%BA%CF%84%CF%85%CE%BF",
       "publishedAt": null
     },
     {
@@ -155,9 +159,13 @@
     {
       "topic": "science",
       "source": "Βικιπαίδεια",
-      "title": "Σίφωνας",
-      "url": "https://el.wikipedia.org/wiki/%CE%A3%CE%AF%CF%86%CF%89%CE%BD%CE%B1%CF%82",
-      "publishedAt": null
+      "title": "Κρόνος (πλανήτης)",
+      "url": "https://el.wikipedia.org/wiki/%CE%9A%CF%81%CF%8C%CE%BD%CE%BF%CF%82_(%CF%80%CE%BB%CE%B1%CE%BD%CE%AE%CF%84%CE%B7%CF%82)",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "1519c924e53114847173f5cc.jpg"
+      }
     },
     {
       "topic": "games",
@@ -195,6 +203,17 @@
     {
       "topic": "games",
       "source": "Βικιπαίδεια",
+      "title": "Παιχνίδι (δραστηριότητα)",
+      "url": "https://el.wikipedia.org/wiki/%CE%A0%CE%B1%CE%B9%CF%87%CE%BD%CE%AF%CE%B4%CE%B9_(%CE%B4%CF%81%CE%B1%CF%83%CF%84%CE%B7%CF%81%CE%B9%CF%8C%CF%84%CE%B7%CF%84%CE%B1)",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "58ce9518af8678a98e9e575c.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Βικιπαίδεια",
       "title": "Σκάκι",
       "url": "https://el.wikipedia.org/wiki/%CE%A3%CE%BA%CE%AC%CE%BA%CE%B9",
       "publishedAt": null
@@ -218,13 +237,6 @@
       "source": "Βικιπαίδεια",
       "title": "Τάβλι",
       "url": "https://el.wikipedia.org/wiki/%CE%A4%CE%AC%CE%B2%CE%BB%CE%B9",
-      "publishedAt": null
-    },
-    {
-      "topic": "games",
-      "source": "Βικιπαίδεια",
-      "title": "Επιτραπέζιο παιχνίδι",
-      "url": "https://el.wikipedia.org/wiki/%CE%95%CF%80%CE%B9%CF%84%CF%81%CE%B1%CF%80%CE%AD%CE%B6%CE%B9%CE%BF_%CF%80%CE%B1%CE%B9%CF%87%CE%BD%CE%AF%CE%B4%CE%B9",
       "publishedAt": null
     },
     {
@@ -424,6 +436,28 @@
     {
       "topic": "culture",
       "source": "Βικιπαίδεια",
+      "title": "Καλλιγραφία",
+      "url": "https://el.wikipedia.org/wiki/%CE%9A%CE%B1%CE%BB%CE%BB%CE%B9%CE%B3%CF%81%CE%B1%CF%86%CE%AF%CE%B1",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "620c3352be9463ea716f7407.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Βικιπαίδεια",
+      "title": "Όπερα",
+      "url": "https://el.wikipedia.org/wiki/%CE%8C%CF%80%CE%B5%CF%81%CE%B1",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "513707f0cc3a93916b8c170e.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Βικιπαίδεια",
       "title": "Αρχιτεκτονική",
       "url": "https://el.wikipedia.org/wiki/%CE%91%CF%81%CF%87%CE%B9%CF%84%CE%B5%CE%BA%CF%84%CE%BF%CE%BD%CE%B9%CE%BA%CE%AE",
       "publishedAt": null
@@ -433,20 +467,6 @@
       "source": "Βικιπαίδεια",
       "title": "Μουσείο",
       "url": "https://el.wikipedia.org/wiki/%CE%9C%CE%BF%CF%85%CF%83%CE%B5%CE%AF%CE%BF",
-      "publishedAt": null
-    },
-    {
-      "topic": "culture",
-      "source": "Βικιπαίδεια",
-      "title": "Καλλιγραφία",
-      "url": "https://el.wikipedia.org/wiki/%CE%9A%CE%B1%CE%BB%CE%BB%CE%B9%CE%B3%CF%81%CE%B1%CF%86%CE%AF%CE%B1",
-      "publishedAt": null
-    },
-    {
-      "topic": "culture",
-      "source": "Βικιπαίδεια",
-      "title": "Όπερα",
-      "url": "https://el.wikipedia.org/wiki/%CE%8C%CF%80%CE%B5%CF%81%CE%B1",
       "publishedAt": null
     },
     {

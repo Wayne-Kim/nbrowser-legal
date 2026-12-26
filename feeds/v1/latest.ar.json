@@ -1,8 +1,108 @@
 {
   "version": 1,
   "language": "ar",
-  "updatedAt": "2026-12-26T10:30:59Z",
+  "updatedAt": "2026-12-26T11:25:17Z",
+  "checkedAt": "2026-12-26T11:09:07Z",
   "items": [
+    {
+      "topic": "culture",
+      "title": "حبيب سروري: \"عشت في يمن يحتضن مختلف الطوائف والثقافات\"",
+      "source": "فرانس 24",
+      "url": "https://www.france24.com/ar/%D8%A8%D8%B1%D8%A7%D9%85%D8%AC/%D8%B6%D9%8A%D9%81-%D9%88%D9%85%D8%B3%D9%8A%D8%B1%D8%A9/20261225-%D8%AD%D8%A8%D9%8A%D8%A8-%D8%B3%D8%B1%D9%88%D8%B1%D9%8A-%D8%B9%D8%B4%D8%AA-%D9%81%D9%8A-%D9%8A%D9%85%D9%86-%D9%8A%D8%AD%D8%AA%D8%B6%D9%86-%D9%85%D8%AE%D8%AA%D9%84%D9%81-%D8%A7%D9%84%D8%B7%D9%88%D8%A7%D8%A6%D9%81-%D9%88%D8%A7%D9%84%D8%AB%D9%82%D8%A7%D9%81%D8%A7%D8%AA",
+      "publishedAt": "2026-12-25T15:15:01Z",
+      "preview": {
+        "file": "1f832d290f796d9e94b9a1a9.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "هواوي تؤكد موعد إطلاق Nova 17 وترقب لأول هاتف بشاشة عريضة ضمن السلسلة",
+      "source": "عالم التقنية",
+      "url": "https://www.tech-wd.com/wd/2026/12/25/%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d8%aa%d8%a4%d9%83%d8%af-%d9%85%d9%88%d8%b9%d8%af-%d8%a5%d8%b7%d9%84%d8%a7%d9%82-nova-17-%d9%88%d8%aa%d8%b1%d9%82%d8%a8-%d9%84%d8%a3%d9%88%d9%84-%d9%87%d8%a7%d8%aa%d9%81/",
+      "publishedAt": "2026-12-25T14:35:28Z",
+      "preview": {
+        "file": "5face78e63842d1d55ba2e5c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "بثلاثة ألوان وذاكرة 12 جيجابايت.. هواوي تفتح حجز Nova 17 View بالصين",
+      "source": "عالم التقنية",
+      "url": "https://www.tech-wd.com/wd/2026/12/25/%d8%a8%d8%ab%d9%84%d8%a7%d8%ab%d8%a9-%d8%a3%d9%84%d9%88%d8%a7%d9%86-%d9%88%d8%b0%d8%a7%d9%83%d8%b1%d8%a9-12-%d8%ac%d9%8a%d8%ac%d8%a7%d8%a8%d8%a7%d9%8a%d8%aa-%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d8%aa/",
+      "publishedAt": "2026-12-25T14:31:02Z",
+      "preview": {
+        "file": "9c915a50d9aaf00c5359c737.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "هواوي تطلق ساعة ذكية تراقب ضغط الدم على مدار 24 ساعة ببطارية تدوم 6 أيام",
+      "source": "عالم التقنية",
+      "url": "https://www.tech-wd.com/wd/2026/12/25/%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d8%aa%d8%b7%d9%84%d9%82-%d8%b3%d8%a7%d8%b9%d8%a9-%d8%b0%d9%83%d9%8a%d8%a9-%d8%aa%d8%b1%d8%a7%d9%82%d8%a8-%d8%b6%d8%ba%d8%b7-%d8%a7%d9%84%d8%af%d9%85-%d8%b9%d9%84%d9%89/",
+      "publishedAt": "2026-12-25T14:27:30Z",
+      "preview": {
+        "file": "e3916832fcf430d1c18cbe84.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "رونالدو يقود النصر للتتويج بالسوبر السعودي ويقترب من حاجز الألف هدف",
+      "source": "فرانس 24",
+      "url": "https://www.france24.com/ar/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/20261224-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D8%A7%D9%84%D8%B3%D9%88%D8%A8%D8%B1-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D9%83%D8%B1%D9%8A%D8%B3%D8%AA%D9%8A%D8%A7%D9%86%D9%88-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-992-%D9%87%D8%AF%D9%81-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA",
+      "publishedAt": "2026-12-24T02:04:08Z",
+      "preview": {
+        "file": "dd4bb14d128929b19f9829dc.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "بالصور: من راعي البقر المنعزل إلى البطل الأسطوري المتمرد... كلينت إيستوود في ثمانية أدوار مفصلية",
+      "source": "فرانس 24",
+      "url": "https://www.france24.com/ar/%D8%AB%D9%82%D8%A7%D9%81%D8%A9/20261223-%D8%A8%D8%A7%D9%84%D8%B5%D9%88%D8%B1-%D9%85%D9%86-%D8%B1%D8%A7%D8%B9%D9%8A-%D8%A7%D9%84%D8%A8%D9%82%D8%B1-%D8%A7%D9%84%D9%85%D9%86%D8%B9%D8%B2%D9%84-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%A8%D8%B7%D9%84-%D8%A7%D9%84%D8%A3%D8%B3%D8%B7%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%AA%D9%85%D8%B1%D8%AF-%D9%83%D9%84%D9%8A%D9%86%D8%AA-%D8%A5%D9%8A%D8%B3%D8%AA%D9%88%D9%88%D8%AF-%D9%81%D9%8A-%D8%AB%D9%85%D8%A7%D9%86%D9%8A%D8%A9-%D8%A3%D8%AF%D9%88%D8%A7%D8%B1-%D9%85%D9%81%D8%B5%D9%84%D9%8A%D8%A9",
+      "publishedAt": "2026-12-23T17:05:02Z",
+      "preview": {
+        "file": "2dd4214d3c8931c242215d40.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "إسبانيا تعلن مقاطعة \"يوروفيجن\" 2027 احتجاجا على مشاركة إسرائيل",
+      "source": "فرانس 24",
+      "url": "https://www.france24.com/ar/%D8%AB%D9%82%D8%A7%D9%81%D8%A9/20261223-%D8%A5%D8%B3%D8%A8%D8%A7%D9%86%D9%8A%D8%A7-%D8%BA%D8%B2%D8%A9-%D9%85%D9%82%D8%A7%D8%B7%D8%B9%D8%A9-%D9%8A%D9%88%D8%B1%D9%88%D9%81%D9%8A%D8%AC%D9%86-2027-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC-%D9%85%D9%88%D8%B3%D9%8A%D9%82%D9%89-%D8%A8%D9%84%D8%BA%D8%A7%D8%B1%D9%8A%D8%A7-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84",
+      "publishedAt": "2026-12-23T14:43:43Z",
+      "preview": {
+        "file": "8645b6795d5baeeb87e74480.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "لاتسيو يتوّج بكأس السوبر الإيطالية على حساب إنتر ميلان مؤكدا طموحه في التتويج بلقب الدوري المحلي",
+      "source": "فرانس 24",
+      "url": "https://www.france24.com/ar/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/20261223-%D9%84%D8%A7%D8%AA%D8%B3%D9%8A%D9%88-%D9%81%D9%88%D8%B2-%D9%83%D8%A3%D8%B3-%D8%A7%D9%84%D8%B3%D9%88%D8%A8%D8%B1-%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%85-%D8%A5%D9%86%D8%AA%D8%B1-%D9%85%D9%8A%D9%84%D8%A7%D9%86-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D9%8A%D8%B7%D8%A7%D9%84%D9%8A",
+      "publishedAt": "2026-12-23T10:10:24Z",
+      "preview": {
+        "file": "2367df555df5cacaf6547fe4.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "السجن بين ثماني وعشر سنوات بحق المتهمين الثلاثة الرئيسيين في قضية وفاة مارادونا",
+      "source": "فرانس 24",
+      "url": "https://www.france24.com/ar/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/20261222-%D8%A7%D9%84%D8%B3%D8%AC%D9%86-%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%85-%D8%A7%D9%84%D8%A3%D8%B1%D8%AC%D9%86%D8%AA%D9%8A%D9%86-%D8%A8%D8%AD%D9%82-%D8%A7%D9%84%D9%85%D8%AA%D9%87%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D8%A9-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%D9%8A%D9%86-%D9%81%D9%8A-%D9%82%D8%B6%D9%8A%D8%A9-%D9%88%D9%81%D8%A7%D8%A9-%D9%85%D8%A7%D8%B1%D8%A7%D8%AF%D9%88%D9%86%D8%A7",
+      "publishedAt": "2026-12-22T15:46:23Z",
+      "preview": {
+        "file": "d0303ef04f73a01d321e2cd0.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "technology",
       "source": "ويكيبيديا",
@@ -203,6 +303,17 @@
     {
       "topic": "games",
       "source": "ويكيبيديا",
+      "title": "لعبة الطاولة",
+      "url": "https://ar.wikipedia.org/wiki/%D9%84%D8%B9%D8%A8%D8%A9_%D8%A7%D9%84%D8%B7%D8%A7%D9%88%D9%84%D8%A9",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c358ed8aad761c183908c0f0.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "ويكيبيديا",
       "title": "شطرنج",
       "url": "https://ar.wikipedia.org/wiki/%D8%B4%D8%B7%D8%B1%D9%86%D8%AC",
       "publishedAt": null
@@ -226,13 +337,6 @@
       "source": "ويكيبيديا",
       "title": "ماجونغ",
       "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%AC%D9%88%D9%86%D8%BA",
-      "publishedAt": null
-    },
-    {
-      "topic": "games",
-      "source": "ويكيبيديا",
-      "title": "لعبة فيديو",
-      "url": "https://ar.wikipedia.org/wiki/%D9%84%D8%B9%D8%A8%D8%A9_%D9%81%D9%8A%D8%AF%D9%8A%D9%88",
       "publishedAt": null
     },
     {
@@ -600,6 +704,28 @@
     {
       "topic": "sports",
       "source": "ويكيبيديا",
+      "title": "ركوب الدراجات",
+      "url": "https://ar.wikipedia.org/wiki/%D8%B1%D9%83%D9%88%D8%A8_%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%AC%D8%A7%D8%AA",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "fc3b73fe376c094a11110a60.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "ويكيبيديا",
+      "title": "ركض",
+      "url": "https://ar.wikipedia.org/wiki/%D8%B1%D9%83%D8%B6",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "20afa4f00d78fb2a8fa2436b.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "ويكيبيديا",
       "title": "كرة السلة",
       "url": "https://ar.wikipedia.org/wiki/%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D8%B3%D9%84%D8%A9",
       "publishedAt": null
@@ -623,20 +749,6 @@
       "source": "ويكيبيديا",
       "title": "كرة القدم",
       "url": "https://ar.wikipedia.org/wiki/%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%85",
-      "publishedAt": null
-    },
-    {
-      "topic": "sports",
-      "source": "ويكيبيديا",
-      "title": "كرة الطاولة",
-      "url": "https://ar.wikipedia.org/wiki/%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D8%B7%D8%A7%D9%88%D9%84%D8%A9",
-      "publishedAt": null
-    },
-    {
-      "topic": "sports",
-      "source": "ويكيبيديا",
-      "title": "كرة القاعدة",
-      "url": "https://ar.wikipedia.org/wiki/%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D9%82%D8%A7%D8%B9%D8%AF%D8%A9",
       "publishedAt": null
     },
     {
@@ -697,6 +809,17 @@
     {
       "topic": "nature",
       "source": "ويكيبيديا",
+      "title": "فراشة",
+      "url": "https://ar.wikipedia.org/wiki/%D9%81%D8%B1%D8%A7%D8%B4%D8%A9",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "6c6c7e2b7d5253f4b6a355af.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "ويكيبيديا",
       "title": "ببر",
       "url": "https://ar.wikipedia.org/wiki/%D8%A8%D8%A8%D8%B1",
       "publishedAt": null
@@ -706,13 +829,6 @@
       "source": "ويكيبيديا",
       "title": "دب قطبي",
       "url": "https://ar.wikipedia.org/wiki/%D8%AF%D8%A8_%D9%82%D8%B7%D8%A8%D9%8A",
-      "publishedAt": null
-    },
-    {
-      "topic": "nature",
-      "source": "ويكيبيديا",
-      "title": "نمر الثلوج",
-      "url": "https://ar.wikipedia.org/wiki/%D9%86%D9%85%D8%B1_%D8%A7%D9%84%D8%AB%D9%84%D9%88%D8%AC",
       "publishedAt": null
     }
   ]

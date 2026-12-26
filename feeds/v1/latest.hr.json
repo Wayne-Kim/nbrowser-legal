@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "hr",
-  "updatedAt": "2026-12-26T10:30:59Z",
+  "updatedAt": "2026-12-26T11:25:17Z",
   "items": [
     {
       "topic": "technology",
@@ -23,6 +23,17 @@
       "preview": {
         "source": "article",
         "file": "45a64ae79c42017867b7ff8b.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedija",
+      "title": "Telefon",
+      "url": "https://hr.wikipedia.org/wiki/Telefon",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "117d37cd8767ea54a93a85b3.jpg"
       }
     },
     {
@@ -58,13 +69,6 @@
       "source": "Wikipedija",
       "title": "Robot",
       "url": "https://hr.wikipedia.org/wiki/Robot",
-      "publishedAt": null
-    },
-    {
-      "topic": "technology",
-      "source": "Wikipedija",
-      "title": "Zrakoplov",
-      "url": "https://hr.wikipedia.org/wiki/Zrakoplov",
       "publishedAt": null
     },
     {
@@ -180,6 +184,28 @@
     {
       "topic": "games",
       "source": "Wikipedija",
+      "title": "Igraće karte",
+      "url": "https://hr.wikipedia.org/wiki/Igra%C4%87e_karte",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ac867a9404462d1083d6ab42.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedija",
+      "title": "Igra",
+      "url": "https://hr.wikipedia.org/wiki/Igra",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "8eda21ca6a569d672c2ec8eb.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedija",
       "title": "Šah",
       "url": "https://hr.wikipedia.org/wiki/%C5%A0ah",
       "publishedAt": null
@@ -203,20 +229,6 @@
       "source": "Wikipedija",
       "title": "Mahjong",
       "url": "https://hr.wikipedia.org/wiki/Mahjong",
-      "publishedAt": null
-    },
-    {
-      "topic": "games",
-      "source": "Wikipedija",
-      "title": "Rubikova kocka",
-      "url": "https://hr.wikipedia.org/wiki/Rubikova_kocka",
-      "publishedAt": null
-    },
-    {
-      "topic": "games",
-      "source": "Wikipedija",
-      "title": "Igraće karte",
-      "url": "https://hr.wikipedia.org/wiki/Igra%C4%87e_karte",
       "publishedAt": null
     },
     {
@@ -439,20 +451,28 @@
       "source": "Wikipedija",
       "title": "Glazba",
       "url": "https://hr.wikipedia.org/wiki/Glazba",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "73581f3a049a91831d7d14ab.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedija",
+      "title": "Ples",
+      "url": "https://hr.wikipedia.org/wiki/Ples",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a884d5737249a6d634352954.jpg"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipedija",
       "title": "Arhitektura",
       "url": "https://hr.wikipedia.org/wiki/Arhitektura",
-      "publishedAt": null
-    },
-    {
-      "topic": "culture",
-      "source": "Wikipedija",
-      "title": "Kiparstvo",
-      "url": "https://hr.wikipedia.org/wiki/Kiparstvo",
       "publishedAt": null
     },
     {
@@ -560,6 +580,28 @@
     {
       "topic": "sports",
       "source": "Wikipedija",
+      "title": "Tenis",
+      "url": "https://hr.wikipedia.org/wiki/Tenis",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "031dcb2c8509bbb4e1875849.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedija",
+      "title": "Biciklizam",
+      "url": "https://hr.wikipedia.org/wiki/Biciklizam",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a40fdd4d21a51c5e3039738e.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedija",
       "title": "Nogomet",
       "url": "https://hr.wikipedia.org/wiki/Nogomet",
       "publishedAt": null
@@ -583,20 +625,6 @@
       "source": "Wikipedija",
       "title": "Bejzbol",
       "url": "https://hr.wikipedia.org/wiki/Bejzbol",
-      "publishedAt": null
-    },
-    {
-      "topic": "sports",
-      "source": "Wikipedija",
-      "title": "Odbojka",
-      "url": "https://hr.wikipedia.org/wiki/Odbojka",
-      "publishedAt": null
-    },
-    {
-      "topic": "sports",
-      "source": "Wikipedija",
-      "title": "Badminton",
-      "url": "https://hr.wikipedia.org/wiki/Badminton",
       "publishedAt": null
     },
     {
@@ -646,6 +674,17 @@
     {
       "topic": "nature",
       "source": "Wikipedija",
+      "title": "Kolibrići",
+      "url": "https://hr.wikipedia.org/wiki/Kolibri%C4%87i",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "34d110a3241c4c4a013a96e0.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedija",
       "title": "Koraljni greben",
       "url": "https://hr.wikipedia.org/wiki/Koraljni_greben",
       "publishedAt": null
@@ -662,13 +701,6 @@
       "source": "Wikipedija",
       "title": "Kišna šuma",
       "url": "https://hr.wikipedia.org/wiki/Ki%C5%A1na_%C5%A1uma",
-      "publishedAt": null
-    },
-    {
-      "topic": "nature",
-      "source": "Wikipedija",
-      "title": "Žirafa",
-      "url": "https://hr.wikipedia.org/wiki/%C5%BDirafa",
       "publishedAt": null
     }
   ]

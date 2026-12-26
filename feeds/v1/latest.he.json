@@ -1,8 +1,108 @@
 {
   "version": 1,
   "language": "he",
-  "updatedAt": "2026-12-26T10:30:59Z",
+  "updatedAt": "2026-12-26T11:25:17Z",
+  "checkedAt": "2026-12-26T11:09:14Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "הרבה מעבר לאגרוף: כך יצר קלינט איסטווד את סרט הספורט הגדול בכל הזמנים",
+      "source": "ynet ספורט",
+      "url": "https://www.ynet.co.il/sport/article/hy7bvanzml",
+      "publishedAt": "2026-12-26T09:00:04Z",
+      "preview": {
+        "file": "5c978ed84863fea919c51c75.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "הרגע ההיסטורי של לברון וברוני: \"הוא ניצח אותי בפוזשן הזה\"",
+      "source": "ynet ספורט",
+      "url": "https://www.ynet.co.il/sport/worldbasketball/article/hj311pahb7l",
+      "publishedAt": "2026-12-26T09:00:00Z",
+      "preview": {
+        "file": "89e3d4637a26f94942e3f549.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "גם שחקני מנצ'סטר יונייטד יודעים: \"זה המשחק החשוב בחיינו\"",
+      "source": "ynet ספורט",
+      "url": "https://www.ynet.co.il/sport/worldsoccer/article/s1fddk6w7l",
+      "publishedAt": "2026-12-26T09:00:00Z",
+      "preview": {
+        "file": "09bacca9978a7a60fbb66476.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "רגע לפני שנאבד - חלק שני",
+      "source": "ynet תרבות",
+      "url": "https://www.ynet.co.il/entertainment/article/k5yf8u9fe",
+      "publishedAt": "2026-12-26T04:42:06Z",
+      "preview": {
+        "file": "38be881fd711ef279e2a94bb.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "אין פריים אחד ב\"הארי פוטר\" שלא זועק כמה כסף וכישרון הושקעו בסדרה - אבל איפה הקסם?",
+      "source": "ynet תרבות",
+      "url": "https://www.ynet.co.il/entertainment/article/b19keznwmx",
+      "publishedAt": "2026-12-25T16:20:02Z",
+      "preview": {
+        "file": "031d7bdbe6732896372a2d3f.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "הראפר פיוצ'ר נתבע על ידי בת זוגו לשעבר בגין אונס, תקיפה מינית ואלימות במשפחה",
+      "source": "ynet תרבות",
+      "url": "https://www.ynet.co.il/entertainment/article/rkfymijbme",
+      "publishedAt": "2026-12-25T08:24:20Z",
+      "preview": {
+        "file": "a287a657d7be2a02194c69fd.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "\"הם יודעים שאנחנו בודקים אותם\": הישראלים שמכירים את הצד האפל של ה-AI",
+      "source": "ynet דיגיטל",
+      "url": "https://www.ynet.co.il/digital/article/yokra14999724",
+      "publishedAt": "2026-12-24T22:00:00Z",
+      "preview": {
+        "file": "6cff25a8b136ebba3b17af40.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "המצלמה הזעירה שתוכלו לתלות על צרור המפתחות ועוד: גאדג'טים ששווה להכיר",
+      "source": "ynet דיגיטל",
+      "url": "https://www.ynet.co.il/digital/article/bymkvc5bxg",
+      "publishedAt": "2026-12-24T13:39:26Z",
+      "preview": {
+        "file": "6fa0a460832970cbbde7d363.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "לא צריך טילים כדי לשתק מדינה: האיום שמחכה לנו ב-2027",
+      "source": "ynet דיגיטל",
+      "url": "https://www.ynet.co.il/digital/technology/article/r1xueyqb7e",
+      "publishedAt": "2026-12-24T12:34:02Z",
+      "preview": {
+        "file": "2b058d0314e84e14a407ee60.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "technology",
       "source": "ויקיפדיה",
@@ -23,6 +123,17 @@
       "preview": {
         "source": "article",
         "file": "90faf040f702691ca94afc4a.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "ויקיפדיה",
+      "title": "טלסקופ",
+      "url": "https://he.wikipedia.org/wiki/%D7%98%D7%9C%D7%A1%D7%A7%D7%95%D7%A4",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "d72b045f0ff4550ae28e9015.jpg"
       }
     },
     {
@@ -61,13 +172,6 @@
       "publishedAt": null
     },
     {
-      "topic": "technology",
-      "source": "ויקיפדיה",
-      "title": "מצלמה",
-      "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%A6%D7%9C%D7%9E%D7%94",
-      "publishedAt": null
-    },
-    {
       "topic": "science",
       "source": "ויקיפדיה",
       "title": "מערכת השמש",
@@ -88,13 +192,6 @@
         "source": "article",
         "file": "15f3bfa58311aea6b0e74065.jpg"
       }
-    },
-    {
-      "topic": "science",
-      "source": "ויקיפדיה",
-      "title": "כבידה",
-      "url": "https://he.wikipedia.org/wiki/%D7%9B%D7%91%D7%99%D7%93%D7%94",
-      "publishedAt": null
     },
     {
       "topic": "science",
@@ -128,6 +225,13 @@
         "source": "article",
         "file": "d8608ba16f7137eb0ccb5dbe.jpg"
       }
+    },
+    {
+      "topic": "science",
+      "source": "ויקיפדיה",
+      "title": "כבידה",
+      "url": "https://he.wikipedia.org/wiki/%D7%9B%D7%91%D7%99%D7%93%D7%94",
+      "publishedAt": null
     },
     {
       "topic": "science",
@@ -400,6 +504,28 @@
     {
       "topic": "culture",
       "source": "ויקיפדיה",
+      "title": "אמנות",
+      "url": "https://he.wikipedia.org/wiki/%D7%90%D7%9E%D7%A0%D7%95%D7%AA",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "534ba7790543aece434789c3.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "ויקיפדיה",
+      "title": "ריקוד",
+      "url": "https://he.wikipedia.org/wiki/%D7%A8%D7%99%D7%A7%D7%95%D7%93",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "724952acf27b5ea49f660c35.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "ויקיפדיה",
       "title": "פיסול",
       "url": "https://he.wikipedia.org/wiki/%D7%A4%D7%99%D7%A1%D7%95%D7%9C",
       "publishedAt": null
@@ -423,20 +549,6 @@
       "source": "ויקיפדיה",
       "title": "אדריכלות",
       "url": "https://he.wikipedia.org/wiki/%D7%90%D7%93%D7%A8%D7%99%D7%9B%D7%9C%D7%95%D7%AA",
-      "publishedAt": null
-    },
-    {
-      "topic": "culture",
-      "source": "ויקיפדיה",
-      "title": "כינור",
-      "url": "https://he.wikipedia.org/wiki/%D7%9B%D7%99%D7%A0%D7%95%D7%A8",
-      "publishedAt": null
-    },
-    {
-      "topic": "culture",
-      "source": "ויקיפדיה",
-      "title": "גיטרה",
-      "url": "https://he.wikipedia.org/wiki/%D7%92%D7%99%D7%98%D7%A8%D7%94",
       "publishedAt": null
     },
     {
@@ -547,6 +659,39 @@
     {
       "topic": "sports",
       "source": "ויקיפדיה",
+      "title": "בייסבול",
+      "url": "https://he.wikipedia.org/wiki/%D7%91%D7%99%D7%99%D7%A1%D7%91%D7%95%D7%9C",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f36fc072a7d082d9ee961882.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "ויקיפדיה",
+      "title": "כדורסל",
+      "url": "https://he.wikipedia.org/wiki/%D7%9B%D7%93%D7%95%D7%A8%D7%A1%D7%9C",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "2a4f69c3cda7c746eb3cebc3.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "ויקיפדיה",
+      "title": "בדמינטון",
+      "url": "https://he.wikipedia.org/wiki/%D7%91%D7%93%D7%9E%D7%99%D7%A0%D7%98%D7%95%D7%9F",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "eb4d82a40a0dec3e4e0ff15a.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "ויקיפדיה",
       "title": "כדורגל",
       "url": "https://he.wikipedia.org/wiki/%D7%9B%D7%93%D7%95%D7%A8%D7%92%D7%9C",
       "publishedAt": null
@@ -556,27 +701,6 @@
       "source": "ויקיפדיה",
       "title": "המשחקים האולימפיים",
       "url": "https://he.wikipedia.org/wiki/%D7%94%D7%9E%D7%A9%D7%97%D7%A7%D7%99%D7%9D_%D7%94%D7%90%D7%95%D7%9C%D7%99%D7%9E%D7%A4%D7%99%D7%99%D7%9D",
-      "publishedAt": null
-    },
-    {
-      "topic": "sports",
-      "source": "ויקיפדיה",
-      "title": "בייסבול",
-      "url": "https://he.wikipedia.org/wiki/%D7%91%D7%99%D7%99%D7%A1%D7%91%D7%95%D7%9C",
-      "publishedAt": null
-    },
-    {
-      "topic": "sports",
-      "source": "ויקיפדיה",
-      "title": "כדורסל",
-      "url": "https://he.wikipedia.org/wiki/%D7%9B%D7%93%D7%95%D7%A8%D7%A1%D7%9C",
-      "publishedAt": null
-    },
-    {
-      "topic": "sports",
-      "source": "ויקיפדיה",
-      "title": "אגרוף (ספורט)",
-      "url": "https://he.wikipedia.org/wiki/%D7%90%D7%92%D7%A8%D7%95%D7%A3_(%D7%A1%D7%A4%D7%95%D7%A8%D7%98)",
       "publishedAt": null
     },
     {
@@ -604,6 +728,28 @@
     {
       "topic": "nature",
       "source": "ויקיפדיה",
+      "title": "לווייתן כחול",
+      "url": "https://he.wikipedia.org/wiki/%D7%9C%D7%95%D7%95%D7%99%D7%99%D7%AA%D7%9F_%D7%9B%D7%97%D7%95%D7%9C",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "16a0de4d7910d3111e90a7fc.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "ויקיפדיה",
+      "title": "פרפרים",
+      "url": "https://he.wikipedia.org/wiki/%D7%A4%D7%A8%D7%A4%D7%A8%D7%99%D7%9D",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3716f4188b88221ee6936b77.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "ויקיפדיה",
       "title": "נמר השלג",
       "url": "https://he.wikipedia.org/wiki/%D7%A0%D7%9E%D7%A8_%D7%94%D7%A9%D7%9C%D7%92",
       "publishedAt": null
@@ -618,13 +764,6 @@
     {
       "topic": "nature",
       "source": "ויקיפדיה",
-      "title": "לווייתן כחול",
-      "url": "https://he.wikipedia.org/wiki/%D7%9C%D7%95%D7%95%D7%99%D7%99%D7%AA%D7%9F_%D7%9B%D7%97%D7%95%D7%9C",
-      "publishedAt": null
-    },
-    {
-      "topic": "nature",
-      "source": "ויקיפדיה",
       "title": "פיל",
       "url": "https://he.wikipedia.org/wiki/%D7%A4%D7%99%D7%9C",
       "publishedAt": null
@@ -634,13 +773,6 @@
       "source": "ויקיפדיה",
       "title": "ג'ירף",
       "url": "https://he.wikipedia.org/wiki/%D7%92%27%D7%99%D7%A8%D7%A3",
-      "publishedAt": null
-    },
-    {
-      "topic": "nature",
-      "source": "ויקיפדיה",
-      "title": "טיגריס",
-      "url": "https://he.wikipedia.org/wiki/%D7%98%D7%99%D7%92%D7%A8%D7%99%D7%A1",
       "publishedAt": null
     }
   ]

@@ -1,0 +1,739 @@
+{
+  "language": "ga",
+  "items": [
+    {
+      "topic": "technology",
+      "source": "Vicipéid",
+      "title": "Leictreachas",
+      "url": "https://ga.wikipedia.org/wiki/Leictreachas",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "100ad96a57df330ddd932f4c.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Vicipéid",
+      "title": "Fón póca",
+      "url": "https://ga.wikipedia.org/wiki/F%C3%B3n_p%C3%B3ca",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "d65350adb02ec0dc025ce9e4.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Vicipéid",
+      "title": "Meaisín",
+      "url": "https://ga.wikipedia.org/wiki/Meais%C3%ADn",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a32d17de34790259f7423fe8.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Vicipéid",
+      "title": "Fuinneamh",
+      "url": "https://ga.wikipedia.org/wiki/Fuinneamh",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "734b94175e1f066a4ba0e78b.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Vicipéid",
+      "title": "Ríomhaire",
+      "url": "https://ga.wikipedia.org/wiki/R%C3%ADomhaire",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Vicipéid",
+      "title": "Teicneolaíocht",
+      "url": "https://ga.wikipedia.org/wiki/Teicneola%C3%ADocht",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Vicipéid",
+      "title": "Rothar",
+      "url": "https://ga.wikipedia.org/wiki/Rothar",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Vicipéid",
+      "title": "Eitleán",
+      "url": "https://ga.wikipedia.org/wiki/Eitle%C3%A1n",
+      "publishedAt": null
+    },
+    {
+      "topic": "science",
+      "source": "Vicipéid",
+      "title": "Mars (pláinéad)",
+      "url": "https://ga.wikipedia.org/wiki/Mars_(pl%C3%A1in%C3%A9ad)",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f8eab215aac4a69cefae567c.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Vicipéid",
+      "title": "Grian",
+      "url": "https://ga.wikipedia.org/wiki/Grian",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "6df1b991d17a09f3e37a92ff.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Vicipéid",
+      "title": "An Ghealach",
+      "url": "https://ga.wikipedia.org/wiki/An_Ghealach",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ed92f5e37e2cff26fd156864.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Vicipéid",
+      "title": "Satarn (pláinéad)",
+      "url": "https://ga.wikipedia.org/wiki/Satarn_(pl%C3%A1in%C3%A9ad)",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "1519c924e53114847173f5cc.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Vicipéid",
+      "title": "Iúpatar (pláinéad)",
+      "url": "https://ga.wikipedia.org/wiki/I%C3%BApatar_(pl%C3%A1in%C3%A9ad)",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "818a3e5d34b5ff952e721abf.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Vicipéid",
+      "title": "Réalta",
+      "url": "https://ga.wikipedia.org/wiki/R%C3%A9alta",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "7154c2ff51d70f6a1168ab5a.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Vicipéid",
+      "title": "Bealach na Bó Finne",
+      "url": "https://ga.wikipedia.org/wiki/Bealach_na_B%C3%B3_Finne",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "d6c3dd79c42a502635ed3d8e.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Vicipéid",
+      "title": "Grianchóras",
+      "url": "https://ga.wikipedia.org/wiki/Grianch%C3%B3ras",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ad9bfb2e898d53a48d1d97df.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Vicipéid",
+      "title": "Ficheall",
+      "url": "https://ga.wikipedia.org/wiki/Ficheall",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "d3b837d34dd3fcb0b710a309.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Vicipéid",
+      "title": "Dairteanna",
+      "url": "https://ga.wikipedia.org/wiki/Dairteanna",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "da84001f947bf48c7038e24d.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Vicipéid",
+      "title": "Eitleog",
+      "url": "https://ga.wikipedia.org/wiki/Eitleog",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c3dc00619cee1ca4a58952b3.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Vicipéid",
+      "title": "Cloch, Páipéar, Siosúr",
+      "url": "https://ga.wikipedia.org/wiki/Cloch,_P%C3%A1ip%C3%A9ar,_Sios%C3%BAr",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Vicipéid",
+      "title": "Gó (cluiche cláir)",
+      "url": "https://ga.wikipedia.org/wiki/G%C3%B3_(cluiche_cl%C3%A1ir)",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Vicipéid",
+      "title": "Monopoly",
+      "url": "https://ga.wikipedia.org/wiki/Monopoly",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Vicipéid",
+      "title": "Cearrbhachas",
+      "url": "https://ga.wikipedia.org/wiki/Cearrbhachas",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Vicipéid",
+      "title": "Clár fichille",
+      "url": "https://ga.wikipedia.org/wiki/Cl%C3%A1r_fichille",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "Vicipéid",
+      "title": "Páras",
+      "url": "https://ga.wikipedia.org/wiki/P%C3%A1ras",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a41234a7f01677df74a1cd73.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Vicipéid",
+      "title": "Maidrid",
+      "url": "https://ga.wikipedia.org/wiki/Maidrid",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "9343f199fc2950be6937b9e0.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Vicipéid",
+      "title": "Machu Picchu",
+      "url": "https://ga.wikipedia.org/wiki/Machu_Picchu",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "28cf4287cc305f0e923baa4d.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Vicipéid",
+      "title": "Béising",
+      "url": "https://ga.wikipedia.org/wiki/B%C3%A9ising",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e447dd2eb3e2e44393a3d022.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Vicipéid",
+      "title": "An Afraic",
+      "url": "https://ga.wikipedia.org/wiki/An_Afraic",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "8a49bf4afb9e538420789fc3.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Vicipéid",
+      "title": "Himiléithe",
+      "url": "https://ga.wikipedia.org/wiki/Himil%C3%A9ithe",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "abf8e94495c86a711e154ce9.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Vicipéid",
+      "title": "Kyōto",
+      "url": "https://ga.wikipedia.org/wiki/Ky%C5%8Dto",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "18ed16cc76f8d325be40594c.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Vicipéid",
+      "title": "An Cainneon Mór",
+      "url": "https://ga.wikipedia.org/wiki/An_Cainneon_M%C3%B3r",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "0eb5d1fd569d547d6181f77d.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Vicipéid",
+      "title": "Caife",
+      "url": "https://ga.wikipedia.org/wiki/Caife",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b8ac11f2452db8dc50348010.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Vicipéid",
+      "title": "Práta",
+      "url": "https://ga.wikipedia.org/wiki/Pr%C3%A1ta",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "2861ddd3d6340e30815165e1.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Vicipéid",
+      "title": "Seacláid",
+      "url": "https://ga.wikipedia.org/wiki/Seacl%C3%A1id",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a12c12be5c8cdc1f2c410810.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Vicipéid",
+      "title": "Tae",
+      "url": "https://ga.wikipedia.org/wiki/Tae",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "89fc1ec06e932c4e3e098366.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Vicipéid",
+      "title": "Císte",
+      "url": "https://ga.wikipedia.org/wiki/C%C3%ADste",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "58fba805b4906ff89101337c.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Vicipéid",
+      "title": "Pasta",
+      "url": "https://ga.wikipedia.org/wiki/Pasta",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a376a98082cb61064466cf49.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Vicipéid",
+      "title": "Oinniún",
+      "url": "https://ga.wikipedia.org/wiki/Oinni%C3%BAn",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "8c8e78822dfa318c1a18e292.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Vicipéid",
+      "title": "Mil",
+      "url": "https://ga.wikipedia.org/wiki/Mil",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "644ee54d9c226a6fb71ab85e.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Vicipéid",
+      "title": "Ealaín",
+      "url": "https://ga.wikipedia.org/wiki/Eala%C3%ADn",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "770eccafde1c7e4c6c5abaef.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Vicipéid",
+      "title": "Potaireacht",
+      "url": "https://ga.wikipedia.org/wiki/Potaireacht",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "00915a1f3fcc620c4ab88cbe.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Vicipéid",
+      "title": "Péintéireacht",
+      "url": "https://ga.wikipedia.org/wiki/P%C3%A9int%C3%A9ireacht",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "156db340bce6a220d7131fb4.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Vicipéid",
+      "title": "Ceoldráma",
+      "url": "https://ga.wikipedia.org/wiki/Ceoldr%C3%A1ma",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Vicipéid",
+      "title": "Ailtireacht",
+      "url": "https://ga.wikipedia.org/wiki/Ailtireacht",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Vicipéid",
+      "title": "Amhránaíocht",
+      "url": "https://ga.wikipedia.org/wiki/Amhr%C3%A1na%C3%ADocht",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Vicipéid",
+      "title": "Grianghrafadóireacht",
+      "url": "https://ga.wikipedia.org/wiki/Grianghrafad%C3%B3ireacht",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Vicipéid",
+      "title": "Díbheálaí",
+      "url": "https://ga.wikipedia.org/wiki/D%C3%ADbhe%C3%A1la%C3%AD",
+      "publishedAt": null
+    },
+    {
+      "topic": "books",
+      "source": "Vicipéid",
+      "title": "An Córán",
+      "url": "https://ga.wikipedia.org/wiki/An_C%C3%B3r%C3%A1n",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "0e47705857d72de0bfb14e9f.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Vicipéid",
+      "title": "An Bíobla",
+      "url": "https://ga.wikipedia.org/wiki/An_B%C3%ADobla",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b067c169ee7681cb17fb4d3f.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Vicipéid",
+      "title": "William Shakespeare",
+      "url": "https://ga.wikipedia.org/wiki/William_Shakespeare",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b41735d1ca926490b74dd882.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Vicipéid",
+      "title": "Béaloideas",
+      "url": "https://ga.wikipedia.org/wiki/B%C3%A9aloideas",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "9b37c564a70e887df8cec397.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Vicipéid",
+      "title": "Don Quixote",
+      "url": "https://ga.wikipedia.org/wiki/Don_Quixote",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "9d52096943433641f4ba528c.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Vicipéid",
+      "title": "Ramayana",
+      "url": "https://ga.wikipedia.org/wiki/Ramayana",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3ddd97550b765b2938fae23e.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Vicipéid",
+      "title": "Míle Oíche agus Oíche",
+      "url": "https://ga.wikipedia.org/wiki/M%C3%ADle_O%C3%ADche_agus_O%C3%ADche",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "74df054fc50bb5f853966cda.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Vicipéid",
+      "title": "An Prionsa Beag",
+      "url": "https://ga.wikipedia.org/wiki/An_Prionsa_Beag",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "6a7eacf6217f4c381ac23002.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Vicipéid",
+      "title": "Corn Sacair an Domhain",
+      "url": "https://ga.wikipedia.org/wiki/Corn_Sacair_an_Domhain",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "15f01efa03a27b1c388041cf.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Vicipéid",
+      "title": "Cispheil",
+      "url": "https://ga.wikipedia.org/wiki/Cispheil",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "4418e504e676a1dd3e559df8.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Vicipéid",
+      "title": "Rugbaí",
+      "url": "https://ga.wikipedia.org/wiki/Rugba%C3%AD",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "2d6c8f3cfb574cfa79411248.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Vicipéid",
+      "title": "Cruicéad",
+      "url": "https://ga.wikipedia.org/wiki/Cruic%C3%A9ad",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ec4f57a67c4bb992057fe4b8.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Vicipéid",
+      "title": "Leadóg",
+      "url": "https://ga.wikipedia.org/wiki/Lead%C3%B3g",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a631f4590a35fdc5db48c370.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Vicipéid",
+      "title": "Daorchluiche",
+      "url": "https://ga.wikipedia.org/wiki/Daorchluiche",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "1729f85b3c18003e35f86969.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Vicipéid",
+      "title": "Reathaíocht",
+      "url": "https://ga.wikipedia.org/wiki/Reatha%C3%ADocht",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "efddc23ccd2ab0728ce6a2de.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Vicipéid",
+      "title": "Gleacaíocht",
+      "url": "https://ga.wikipedia.org/wiki/Gleaca%C3%ADocht",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "1bfbc632c15800c8a1275780.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Vicipéid",
+      "title": "Tíogar",
+      "url": "https://ga.wikipedia.org/wiki/T%C3%ADogar",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3c101f6a212961ce04434851.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Vicipéid",
+      "title": "Mac tíre",
+      "url": "https://ga.wikipedia.org/wiki/Mac_t%C3%ADre",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "168b3b23e5516711fa43a25d.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Vicipéid",
+      "title": "Béar bán",
+      "url": "https://ga.wikipedia.org/wiki/B%C3%A9ar_b%C3%A1n",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3bbb22fdde7125a10fbf13d8.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Vicipéid",
+      "title": "Madra",
+      "url": "https://ga.wikipedia.org/wiki/Madra",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "d21783a816a573f6569f0c82.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Vicipéid",
+      "title": "Ollphanda",
+      "url": "https://ga.wikipedia.org/wiki/Ollphanda",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "0f957005f792802b38638405.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Vicipéid",
+      "title": "Dordéan",
+      "url": "https://ga.wikipedia.org/wiki/Dord%C3%A9an",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b65ba5f792abbcb9272e8992.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Vicipéid",
+      "title": "Leon",
+      "url": "https://ga.wikipedia.org/wiki/Leon",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "67e8773e7bf5fca6dd98c55f.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Vicipéid",
+      "title": "Planda",
+      "url": "https://ga.wikipedia.org/wiki/Planda",
+      "publishedAt": null
+    }
+  ],
+  "version": 1,
+  "updatedAt": "2026-12-26T11:25:17Z"
+}

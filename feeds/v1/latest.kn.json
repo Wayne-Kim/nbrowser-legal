@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "kn",
-  "updatedAt": "2026-12-26T10:30:59Z",
+  "updatedAt": "2026-12-26T11:25:17Z",
   "items": [
     {
       "topic": "technology",
@@ -23,6 +23,17 @@
       "preview": {
         "source": "article",
         "file": "90faf040f702691ca94afc4a.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "ವಿಕಿಪೀಡಿಯ",
+      "title": "ಕಂಪ್ಯೂಟರ್",
+      "url": "https://kn.wikipedia.org/wiki/%E0%B2%95%E0%B2%82%E0%B2%AA%E0%B3%8D%E0%B2%AF%E0%B3%82%E0%B2%9F%E0%B2%B0%E0%B3%8D",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "315f920d4b6982277bf50f77.jpg"
       }
     },
     {
@@ -51,13 +62,6 @@
       "source": "ವಿಕಿಪೀಡಿಯ",
       "title": "ಅಂತರಜಾಲ",
       "url": "https://kn.wikipedia.org/wiki/%E0%B2%85%E0%B2%82%E0%B2%A4%E0%B2%B0%E0%B2%9C%E0%B2%BE%E0%B2%B2",
-      "publishedAt": null
-    },
-    {
-      "topic": "technology",
-      "source": "ವಿಕಿಪೀಡಿಯ",
-      "title": "ಕಂಪ್ಯೂಟರ್",
-      "url": "https://kn.wikipedia.org/wiki/%E0%B2%95%E0%B2%82%E0%B2%AA%E0%B3%8D%E0%B2%AF%E0%B3%82%E0%B2%9F%E0%B2%B0%E0%B3%8D",
       "publishedAt": null
     },
     {
@@ -294,7 +298,11 @@
       "source": "ವಿಕಿಪೀಡಿಯ",
       "title": "ವೆನಿಸ್",
       "url": "https://kn.wikipedia.org/wiki/%E0%B2%B5%E0%B3%86%E0%B2%A8%E0%B2%BF%E0%B2%B8%E0%B3%8D",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "8d66f196366753f815279be5.jpg"
+      }
     },
     {
       "topic": "travel",
@@ -372,15 +380,19 @@
     {
       "topic": "food",
       "source": "ವಿಕಿಪೀಡಿಯ",
-      "title": "ಚಹಾ",
-      "url": "https://kn.wikipedia.org/wiki/%E0%B2%9A%E0%B2%B9%E0%B2%BE",
-      "publishedAt": null
+      "title": "ಗಿಣ್ಣು",
+      "url": "https://kn.wikipedia.org/wiki/%E0%B2%97%E0%B2%BF%E0%B2%A3%E0%B3%8D%E0%B2%A3%E0%B3%81",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "17084a278de526b3a9cb314b.jpg"
+      }
     },
     {
       "topic": "food",
       "source": "ವಿಕಿಪೀಡಿಯ",
-      "title": "ಬ್ರೆಡ್",
-      "url": "https://kn.wikipedia.org/wiki/%E0%B2%AC%E0%B3%8D%E0%B2%B0%E0%B3%86%E0%B2%A1%E0%B3%8D",
+      "title": "ಚಹಾ",
+      "url": "https://kn.wikipedia.org/wiki/%E0%B2%9A%E0%B2%B9%E0%B2%BE",
       "publishedAt": null
     },
     {
@@ -543,9 +555,13 @@
     {
       "topic": "books",
       "source": "ವಿಕಿಪೀಡಿಯ",
-      "title": "ಕಾದಂಬರಿ",
-      "url": "https://kn.wikipedia.org/wiki/%E0%B2%95%E0%B2%BE%E0%B2%A6%E0%B2%82%E0%B2%AC%E0%B2%B0%E0%B2%BF",
-      "publishedAt": null
+      "title": "ಕೋಶ",
+      "url": "https://kn.wikipedia.org/wiki/%E0%B2%95%E0%B3%8B%E0%B2%B6",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "7d386437cc326d94b6c0422f.jpg"
+      }
     },
     {
       "topic": "sports",
@@ -655,6 +671,17 @@
     {
       "topic": "nature",
       "source": "ವಿಕಿಪೀಡಿಯ",
+      "title": "ಡಾಲ್ಫಿನ್",
+      "url": "https://kn.wikipedia.org/wiki/%E0%B2%A1%E0%B2%BE%E0%B2%B2%E0%B3%8D%E0%B2%AB%E0%B2%BF%E0%B2%A8%E0%B3%8D",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "0a0f0fca5ceccc8654df6f61.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "ವಿಕಿಪೀಡಿಯ",
       "title": "ಆನೆ",
       "url": "https://kn.wikipedia.org/wiki/%E0%B2%86%E0%B2%A8%E0%B3%86",
       "publishedAt": null
@@ -678,13 +705,6 @@
       "source": "ವಿಕಿಪೀಡಿಯ",
       "title": "ಹಿಮ ಚಿರತೆ",
       "url": "https://kn.wikipedia.org/wiki/%E0%B2%B9%E0%B2%BF%E0%B2%AE_%E0%B2%9A%E0%B2%BF%E0%B2%B0%E0%B2%A4%E0%B3%86",
-      "publishedAt": null
-    },
-    {
-      "topic": "nature",
-      "source": "ವಿಕಿಪೀಡಿಯ",
-      "title": "ಜಲಪಾತ",
-      "url": "https://kn.wikipedia.org/wiki/%E0%B2%9C%E0%B2%B2%E0%B2%AA%E0%B2%BE%E0%B2%A4",
       "publishedAt": null
     }
   ]

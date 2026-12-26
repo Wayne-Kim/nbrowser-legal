@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "sd",
-  "updatedAt": "2026-12-26T10:30:59Z",
+  "updatedAt": "2026-12-26T11:25:17Z",
   "items": [
     {
       "topic": "technology",
@@ -12,6 +12,28 @@
       "preview": {
         "source": "article",
         "file": "bf2e3d41e095f1077e32c076.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "وڪيپيڊيا",
+      "title": "ٽيليفون",
+      "url": "https://sd.wikipedia.org/wiki/%D9%BD%D9%8A%D9%84%D9%8A%D9%81%D9%88%D9%86",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "291b3329581a11009b0d1ada.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "وڪيپيڊيا",
+      "title": "خوردبين",
+      "url": "https://sd.wikipedia.org/wiki/%D8%AE%D9%88%D8%B1%D8%AF%D8%A8%D9%8A%D9%86",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c434c46804ffdc530048c976.jpg"
       }
     },
     {
@@ -47,20 +69,6 @@
       "source": "وڪيپيڊيا",
       "title": "روبوٽ",
       "url": "https://sd.wikipedia.org/wiki/%D8%B1%D9%88%D8%A8%D9%88%D9%BD",
-      "publishedAt": null
-    },
-    {
-      "topic": "technology",
-      "source": "وڪيپيڊيا",
-      "title": "ٽيليفون",
-      "url": "https://sd.wikipedia.org/wiki/%D9%BD%D9%8A%D9%84%D9%8A%D9%81%D9%88%D9%86",
-      "publishedAt": null
-    },
-    {
-      "topic": "technology",
-      "source": "وڪيپيڊيا",
-      "title": "ھوائي جھاز",
-      "url": "https://sd.wikipedia.org/wiki/%DA%BE%D9%88%D8%A7%D8%A6%D9%8A_%D8%AC%DA%BE%D8%A7%D8%B2",
       "publishedAt": null
     },
     {
@@ -337,7 +345,11 @@
       "source": "وڪيپيڊيا",
       "title": "پنير",
       "url": "https://sd.wikipedia.org/wiki/%D9%BE%D9%86%D9%8A%D8%B1",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "6961308ebd2da29e99b7223f.jpg"
+      }
     },
     {
       "topic": "food",
@@ -438,7 +450,11 @@
       "source": "وڪيپيڊيا",
       "title": "عجائب گھر",
       "url": "https://sd.wikipedia.org/wiki/%D8%B9%D8%AC%D8%A7%D8%A6%D8%A8_%DA%AF%DA%BE%D8%B1",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "1f899df1c2af56f89104a069.jpg"
+      }
     },
     {
       "topic": "culture",
@@ -494,6 +510,17 @@
     {
       "topic": "books",
       "source": "وڪيپيڊيا",
+      "title": "ڊڪشنري",
+      "url": "https://sd.wikipedia.org/wiki/%DA%8A%DA%AA%D8%B4%D9%86%D8%B1%D9%8A",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "7d386437cc326d94b6c0422f.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "وڪيپيڊيا",
       "title": "ولیم شیڪسپیئر",
       "url": "https://sd.wikipedia.org/wiki/%D9%88%D9%84%DB%8C%D9%85_%D8%B4%DB%8C%DA%AA%D8%B3%D9%BE%DB%8C%D8%A6%D8%B1",
       "publishedAt": null
@@ -513,13 +540,6 @@
       "publishedAt": null
     },
     {
-      "topic": "books",
-      "source": "وڪيپيڊيا",
-      "title": "ادب",
-      "url": "https://sd.wikipedia.org/wiki/%D8%A7%D8%AF%D8%A8",
-      "publishedAt": null
-    },
-    {
       "topic": "sports",
       "source": "وڪيپيڊيا",
       "title": "جمناسٽڪ",
@@ -528,6 +548,28 @@
       "preview": {
         "source": "article",
         "file": "42ffebbf6fc5a21facfeb701.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "وڪيپيڊيا",
+      "title": "باسڪٽ بال",
+      "url": "https://sd.wikipedia.org/wiki/%D8%A8%D8%A7%D8%B3%DA%AA%D9%BD_%D8%A8%D8%A7%D9%84",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "2a4f69c3cda7c746eb3cebc3.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "وڪيپيڊيا",
+      "title": "باڪسنگ",
+      "url": "https://sd.wikipedia.org/wiki/%D8%A8%D8%A7%DA%AA%D8%B3%D9%86%DA%AF",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "eaf69d67fc00f2cbda1cfc6c.jpg"
       }
     },
     {
@@ -547,22 +589,8 @@
     {
       "topic": "sports",
       "source": "وڪيپيڊيا",
-      "title": "باسڪٽ بال",
-      "url": "https://sd.wikipedia.org/wiki/%D8%A8%D8%A7%D8%B3%DA%AA%D9%BD_%D8%A8%D8%A7%D9%84",
-      "publishedAt": null
-    },
-    {
-      "topic": "sports",
-      "source": "وڪيپيڊيا",
       "title": "ڪرڪيٽ",
       "url": "https://sd.wikipedia.org/wiki/%DA%AA%D8%B1%DA%AA%D9%8A%D9%BD",
-      "publishedAt": null
-    },
-    {
-      "topic": "sports",
-      "source": "وڪيپيڊيا",
-      "title": "باڪسنگ",
-      "url": "https://sd.wikipedia.org/wiki/%D8%A8%D8%A7%DA%AA%D8%B3%D9%86%DA%AF",
       "publishedAt": null
     },
     {

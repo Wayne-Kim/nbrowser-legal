@@ -1,8 +1,174 @@
 {
   "version": 1,
   "language": "vi",
-  "updatedAt": "2026-12-26T10:30:59Z",
+  "updatedAt": "2026-12-26T11:25:17Z",
+  "checkedAt": "2026-12-26T11:11:30Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "Nghịch lý bóng đá Việt Nam",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/nghich-ly-bong-da-viet-nam-100261226155818202.htm",
+      "publishedAt": "2026-12-26T09:21:00Z",
+      "preview": {
+        "file": "884f3b5c688cbd049f884d5f.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "travel",
+      "title": "Băng giá phủ trắng cành cây trên đường chinh phục Fansipan",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/bang-gia-phu-trang-canh-cay-tren-duong-chinh-phuc-fansipan-100261226151719674.htm",
+      "publishedAt": "2026-12-26T08:52:00Z",
+      "preview": {
+        "file": "08519979852a832daf9ca087.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Mất suất đá chính dưới thời HLV Mourinho, Vinicius sẵn sàng rời Real Madrid",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/mat-suat-da-chinh-duoi-thoi-hlv-mourinho-vinicius-san-sang-roi-real-madrid-100261226152225159.htm",
+      "publishedAt": "2026-12-26T08:30:00Z",
+      "preview": {
+        "file": "90a768f416ef5f3ed1f0ed60.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "travel",
+      "title": "Xếp hàng 2-3 tiếng mới đến lượt check-in cùng hoa tớ dày",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/xep-hang-2-3-tieng-moi-den-luot-check-in-cung-hoa-to-day-100261226143324909.htm",
+      "publishedAt": "2026-12-26T08:28:00Z",
+      "preview": {
+        "file": "34080c570f312bcb3e8fa093.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "travel",
+      "title": "Đón gần 25 triệu lượt khách trong năm 2026: Giải mã sức hút du lịch Nha Trang - Khánh Hòa",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/don-gan-25-trieu-luot-khach-trong-nam-2026-giai-ma-suc-hut-du-lich-nha-trang-khanh-hoa-100261226150821648.htm",
+      "publishedAt": "2026-12-26T08:27:00Z",
+      "preview": {
+        "file": "4c035c851df5da3f0a662f9b.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Chưa có quyết định chính thức về việc đổi tên sân Mỹ Đình",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/chua-co-quyet-dinh-chinh-thuc-ve-viec-doi-ten-san-my-dinh-100261226142741928.htm",
+      "publishedAt": "2026-12-26T08:17:00Z",
+      "preview": {
+        "file": "840c0e4fbd4bc0e272cd43da.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Võ Đông Sơ, Bạch Thu Hà xuất hiện trong Dấu ấn Cầm Thi",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/vo-dong-so-bach-thu-ha-xuat-hien-trong-dau-an-cam-thi-10026122613480374.htm",
+      "publishedAt": "2026-12-26T08:03:00Z",
+      "preview": {
+        "file": "740993783bb77fd6f2d3cfc6.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Báo Giác Ngộ trao 61 suất học bổng cho tăng ni, học sinh, sinh viên khó khăn",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/bao-giac-ngo-trao-61-suat-hoc-bong-cho-tang-ni-hoc-sinh-sinh-vien-kho-khan-100261226140135245.htm",
+      "publishedAt": "2026-12-26T08:01:00Z",
+      "preview": {
+        "file": "8994cfaf8cf2024db01c6a42.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Samsung Spatial Signage: Giải pháp trưng bày 3D cho không gian bán lẻ",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/samsung-spatial-signage-giai-phap-trung-bay-3d-cho-khong-gian-ban-le-100261226120133362.htm",
+      "publishedAt": "2026-12-26T08:00:00Z",
+      "preview": {
+        "file": "e81f11a1c5e802b7556b8dc0.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Nhà sách Phương Nam ở Cần Thơ mở cửa trở lại",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/nha-sach-phuong-nam-o-can-tho-mo-cua-tro-lai-100261226092429921.htm",
+      "publishedAt": "2026-12-26T03:02:00Z",
+      "preview": {
+        "file": "1f139e44729e5ec94119653d.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Đuông dừa gây hại ra sao mà Hiệp hội Dừa đề nghị phạt cả người nuôi lẫn người ăn?",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/duong-dua-gay-hai-ra-sao-ma-hiep-hoi-dua-de-nghi-phat-ca-nguoi-nuoi-lan-nguoi-an-100261225165731031.htm",
+      "publishedAt": "2026-12-26T02:21:00Z",
+      "preview": {
+        "file": "c96bd62eb297a607d7ac4de9.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "TP.HCM quản lý hơn 5.500 thiết bị bức xạ, nguồn phóng xạ: Vi phạm có thể bị phạt tới 2 tỉ đồng",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/tphcm-quan-ly-hon-5500-thiet-bi-buc-xa-nguon-phong-xa-vi-pham-co-the-bi-phat-toi-2-ti-dong-100261225193023841.htm",
+      "publishedAt": "2026-12-25T14:20:00Z",
+      "preview": {
+        "file": "4b366f620026d22ad57b66c4.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "'Lá phổi xanh' của vùng Đông Nam Bộ trở thành Vườn Di sản ASEAN",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/la-phoi-xanh-cua-vung-dong-nam-bo-tro-thanh-vuon-di-san-asean-100261225193219375.htm",
+      "publishedAt": "2026-12-25T12:44:00Z",
+      "preview": {
+        "file": "59810ed8b40c28f3cb1d8022.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Mã độc Android dùng AI soi ảnh màn hình tìm mã CVV, chuyên gia khuyến cáo bảo mật ngay trên ứng dụng",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/ma-doc-android-dung-ai-soi-anh-man-hinh-tim-ma-cvv-chuyen-gia-khuyen-cao-bao-mat-ngay-tren-ung-dung-100261225163542727.htm",
+      "publishedAt": "2026-12-25T10:30:00Z",
+      "preview": {
+        "file": "9f4f666640feb1e351163eff.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Mã độc tự chuyển tiền, doanh nghiệp Nga thiệt hại hàng tỉ ruble",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/ma-doc-tu-chuyen-tien-doanh-nghiep-nga-thiet-hai-hang-ti-ruble-100261224223858867.htm",
+      "publishedAt": "2026-12-25T00:14:00Z",
+      "preview": {
+        "file": "9f442807c31e8d50923a5a7a.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "technology",
       "source": "Wikipedia",
@@ -28,15 +194,30 @@
     {
       "topic": "technology",
       "source": "Wikipedia",
-      "title": "Điện thoại thông minh",
-      "url": "https://vi.wikipedia.org/wiki/%C4%90i%E1%BB%87n_tho%E1%BA%A1i_th%C3%B4ng_minh",
-      "publishedAt": null
+      "title": "Máy tính",
+      "url": "https://vi.wikipedia.org/wiki/M%C3%A1y_t%C3%ADnh",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "2ba0baca031c829b69ff345d.jpg"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
-      "title": "Máy tính",
-      "url": "https://vi.wikipedia.org/wiki/M%C3%A1y_t%C3%ADnh",
+      "title": "Kính hiển vi",
+      "url": "https://vi.wikipedia.org/wiki/K%C3%ADnh_hi%E1%BB%83n_vi",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c434c46804ffdc530048c976.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Điện thoại thông minh",
+      "url": "https://vi.wikipedia.org/wiki/%C4%90i%E1%BB%87n_tho%E1%BA%A1i_th%C3%B4ng_minh",
       "publishedAt": null
     },
     {
@@ -58,13 +239,6 @@
       "source": "Wikipedia",
       "title": "Vận tải đường sắt",
       "url": "https://vi.wikipedia.org/wiki/V%E1%BA%ADn_t%E1%BA%A3i_%C4%91%C6%B0%E1%BB%9Dng_s%E1%BA%AFt",
-      "publishedAt": null
-    },
-    {
-      "topic": "technology",
-      "source": "Wikipedia",
-      "title": "Máy ảnh",
-      "url": "https://vi.wikipedia.org/wiki/M%C3%A1y_%E1%BA%A3nh",
       "publishedAt": null
     },
     {
@@ -553,13 +727,6 @@
     {
       "topic": "books",
       "source": "Wikipedia",
-      "title": "Văn học",
-      "url": "https://vi.wikipedia.org/wiki/V%C4%83n_h%E1%BB%8Dc",
-      "publishedAt": null
-    },
-    {
-      "topic": "books",
-      "source": "Wikipedia",
       "title": "Mahabharata",
       "url": "https://vi.wikipedia.org/wiki/Mahabharata",
       "publishedAt": null,
@@ -578,6 +745,13 @@
         "source": "article",
         "file": "eb8d7b805a3b1898a0c0a502.jpg"
       }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Văn học",
+      "url": "https://vi.wikipedia.org/wiki/V%C4%83n_h%E1%BB%8Dc",
+      "publishedAt": null
     },
     {
       "topic": "sports",

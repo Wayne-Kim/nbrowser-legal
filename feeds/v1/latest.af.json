@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "af",
-  "updatedAt": "2026-12-26T10:30:59Z",
+  "updatedAt": "2026-12-26T11:25:17Z",
   "items": [
     {
       "topic": "technology",
@@ -23,6 +23,28 @@
       "preview": {
         "source": "article",
         "file": "90faf040f702691ca94afc4a.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Drukpers",
+      "url": "https://af.wikipedia.org/wiki/Drukpers",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "db0412a54a94887877ccc06e.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Ruimtetuig",
+      "url": "https://af.wikipedia.org/wiki/Ruimtetuig",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b515611763b27c0297968d5e.jpg"
       }
     },
     {
@@ -51,20 +73,6 @@
       "source": "Wikipedia",
       "title": "Kamera",
       "url": "https://af.wikipedia.org/wiki/Kamera",
-      "publishedAt": null
-    },
-    {
-      "topic": "technology",
-      "source": "Wikipedia",
-      "title": "Mikroskoop",
-      "url": "https://af.wikipedia.org/wiki/Mikroskoop",
-      "publishedAt": null
-    },
-    {
-      "topic": "technology",
-      "source": "Wikipedia",
-      "title": "Drukpers",
-      "url": "https://af.wikipedia.org/wiki/Drukpers",
       "publishedAt": null
     },
     {
@@ -191,6 +199,17 @@
     {
       "topic": "games",
       "source": "Wikipedia",
+      "title": "Videospeletjie",
+      "url": "https://af.wikipedia.org/wiki/Videospeletjie",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "99186d56aa9b1b4a3ff4ee9f.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
       "title": "Skaak",
       "url": "https://af.wikipedia.org/wiki/Skaak",
       "publishedAt": null
@@ -214,13 +233,6 @@
       "source": "Wikipedia",
       "title": "Domino (spel)",
       "url": "https://af.wikipedia.org/wiki/Domino_(spel)",
-      "publishedAt": null
-    },
-    {
-      "topic": "games",
-      "source": "Wikipedia",
-      "title": "Sudoku",
-      "url": "https://af.wikipedia.org/wiki/Sudoku",
       "publishedAt": null
     },
     {
@@ -259,6 +271,17 @@
     {
       "topic": "travel",
       "source": "Wikipedia",
+      "title": "Taj Mahal",
+      "url": "https://af.wikipedia.org/wiki/Taj_Mahal",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "623c1e738974612787a1c219.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
       "title": "Istanboel",
       "url": "https://af.wikipedia.org/wiki/Istanboel",
       "publishedAt": null
@@ -282,13 +305,6 @@
       "source": "Wikipedia",
       "title": "Foedji",
       "url": "https://af.wikipedia.org/wiki/Foedji",
-      "publishedAt": null
-    },
-    {
-      "topic": "travel",
-      "source": "Wikipedia",
-      "title": "Kioto",
-      "url": "https://af.wikipedia.org/wiki/Kioto",
       "publishedAt": null
     },
     {
@@ -388,15 +404,30 @@
     {
       "topic": "culture",
       "source": "Wikipedia",
-      "title": "Viool",
-      "url": "https://af.wikipedia.org/wiki/Viool",
-      "publishedAt": null
+      "title": "Kuns",
+      "url": "https://af.wikipedia.org/wiki/Kuns",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "770eccafde1c7e4c6c5abaef.jpg"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipedia",
-      "title": "Kuns",
-      "url": "https://af.wikipedia.org/wiki/Kuns",
+      "title": "Dans",
+      "url": "https://af.wikipedia.org/wiki/Dans",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e3bf4043e128fe956dc30f7c.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Viool",
+      "url": "https://af.wikipedia.org/wiki/Viool",
       "publishedAt": null
     },
     {
@@ -418,13 +449,6 @@
       "source": "Wikipedia",
       "title": "Beeldhoukuns",
       "url": "https://af.wikipedia.org/wiki/Beeldhoukuns",
-      "publishedAt": null
-    },
-    {
-      "topic": "culture",
-      "source": "Wikipedia",
-      "title": "Museum",
-      "url": "https://af.wikipedia.org/wiki/Museum",
       "publishedAt": null
     },
     {
@@ -625,6 +649,17 @@
     {
       "topic": "nature",
       "source": "Wikipedia",
+      "title": "Kameelperd",
+      "url": "https://af.wikipedia.org/wiki/Kameelperd",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e7e7d532aee17000136f55dd.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
       "title": "Koraalrif",
       "url": "https://af.wikipedia.org/wiki/Koraalrif",
       "publishedAt": null
@@ -634,13 +669,6 @@
       "source": "Wikipedia",
       "title": "Ysbeer",
       "url": "https://af.wikipedia.org/wiki/Ysbeer",
-      "publishedAt": null
-    },
-    {
-      "topic": "nature",
-      "source": "Wikipedia",
-      "title": "Orchidaceae",
-      "url": "https://af.wikipedia.org/wiki/Orchidaceae",
       "publishedAt": null
     }
   ]

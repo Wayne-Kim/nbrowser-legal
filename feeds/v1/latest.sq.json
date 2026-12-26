@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "sq",
-  "updatedAt": "2026-12-26T10:30:59Z",
+  "updatedAt": "2026-12-26T11:25:17Z",
   "items": [
     {
       "topic": "technology",
@@ -85,7 +85,11 @@
       "source": "Wikipedia",
       "title": "Kompjuteri",
       "url": "https://sq.wikipedia.org/wiki/Kompjuteri",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "2ba0baca031c829b69ff345d.jpg"
+      }
     },
     {
       "topic": "science",
@@ -134,13 +138,6 @@
     {
       "topic": "science",
       "source": "Wikipedia",
-      "title": "Ylli",
-      "url": "https://sq.wikipedia.org/wiki/Ylli",
-      "publishedAt": null
-    },
-    {
-      "topic": "science",
-      "source": "Wikipedia",
       "title": "Tornado",
       "url": "https://sq.wikipedia.org/wiki/Tornado",
       "publishedAt": null,
@@ -159,6 +156,13 @@
         "source": "article",
         "file": "695d294c9fad5d8e9d3b2b67.jpg"
       }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Ylli",
+      "url": "https://sq.wikipedia.org/wiki/Ylli",
+      "publishedAt": null
     },
     {
       "topic": "science",
@@ -578,6 +582,39 @@
     {
       "topic": "sports",
       "source": "Wikipedia",
+      "title": "Basketbolli",
+      "url": "https://sq.wikipedia.org/wiki/Basketbolli",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "49d4ddbd3c2d2df211adb06e.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Tenisi",
+      "url": "https://sq.wikipedia.org/wiki/Tenisi",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "559c8d5c0e1a61f741114c86.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Bejsbolli",
+      "url": "https://sq.wikipedia.org/wiki/Bejsbolli",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f36fc072a7d082d9ee961882.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
       "title": "Lojërat Olimpike",
       "url": "https://sq.wikipedia.org/wiki/Loj%C3%ABrat_Olimpike",
       "publishedAt": null
@@ -585,22 +622,8 @@
     {
       "topic": "sports",
       "source": "Wikipedia",
-      "title": "Basketbolli",
-      "url": "https://sq.wikipedia.org/wiki/Basketbolli",
-      "publishedAt": null
-    },
-    {
-      "topic": "sports",
-      "source": "Wikipedia",
       "title": "Badmintoni",
       "url": "https://sq.wikipedia.org/wiki/Badmintoni",
-      "publishedAt": null
-    },
-    {
-      "topic": "sports",
-      "source": "Wikipedia",
-      "title": "Tenisi",
-      "url": "https://sq.wikipedia.org/wiki/Tenisi",
       "publishedAt": null
     },
     {
@@ -622,13 +645,6 @@
       "source": "Wikipedia",
       "title": "Çiklizmi",
       "url": "https://sq.wikipedia.org/wiki/%C3%87iklizmi",
-      "publishedAt": null
-    },
-    {
-      "topic": "sports",
-      "source": "Wikipedia",
-      "title": "Futbolli",
-      "url": "https://sq.wikipedia.org/wiki/Futbolli",
       "publishedAt": null
     },
     {
@@ -700,15 +716,19 @@
     {
       "topic": "nature",
       "source": "Wikipedia",
-      "title": "Elefanti",
-      "url": "https://sq.wikipedia.org/wiki/Elefanti",
-      "publishedAt": null
+      "title": "Tigri",
+      "url": "https://sq.wikipedia.org/wiki/Tigri",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "6295fca3972c35d5c153bb65.jpg"
+      }
     },
     {
       "topic": "nature",
       "source": "Wikipedia",
-      "title": "Tigri",
-      "url": "https://sq.wikipedia.org/wiki/Tigri",
+      "title": "Elefanti",
+      "url": "https://sq.wikipedia.org/wiki/Elefanti",
       "publishedAt": null
     }
   ]

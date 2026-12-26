@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "it",
-  "updatedAt": "2026-12-26T10:50:39Z",
+  "updatedAt": "2026-12-26T11:25:17Z",
   "checkedAt": "2026-12-26T10:50:39Z",
   "items": [
     {
@@ -183,6 +183,39 @@
     {
       "topic": "technology",
       "source": "Wikipedia",
+      "title": "Telefono",
+      "url": "https://it.wikipedia.org/wiki/Telefono",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "9fdc9ee156adf13cb4a033e9.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Trasporto ferroviario",
+      "url": "https://it.wikipedia.org/wiki/Trasporto_ferroviario",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "cffe0bddbd1032ab048b28f8.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Aeromobile",
+      "url": "https://it.wikipedia.org/wiki/Aeromobile",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "9ab755dacd7f6e11bc4bd94d.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
       "title": "Internet",
       "url": "https://it.wikipedia.org/wiki/Internet",
       "publishedAt": null
@@ -204,29 +237,8 @@
     {
       "topic": "technology",
       "source": "Wikipedia",
-      "title": "Telefono",
-      "url": "https://it.wikipedia.org/wiki/Telefono",
-      "publishedAt": null
-    },
-    {
-      "topic": "technology",
-      "source": "Wikipedia",
       "title": "Smartphone",
       "url": "https://it.wikipedia.org/wiki/Smartphone",
-      "publishedAt": null
-    },
-    {
-      "topic": "technology",
-      "source": "Wikipedia",
-      "title": "Microscopio",
-      "url": "https://it.wikipedia.org/wiki/Microscopio",
-      "publishedAt": null
-    },
-    {
-      "topic": "technology",
-      "source": "Wikipedia",
-      "title": "Robot",
-      "url": "https://it.wikipedia.org/wiki/Robot",
       "publishedAt": null
     },
     {
@@ -331,6 +343,57 @@
     {
       "topic": "games",
       "source": "Wikipedia",
+      "title": "Carte da gioco",
+      "url": "https://it.wikipedia.org/wiki/Carte_da_gioco",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "1fb2d745f8c0de8a97cec130.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Aquilone",
+      "url": "https://it.wikipedia.org/wiki/Aquilone",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "84452b8a1919b814661f18e1.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Gioco di carte",
+      "url": "https://it.wikipedia.org/wiki/Gioco_di_carte",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Solitario",
+      "url": "https://it.wikipedia.org/wiki/Solitario",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "23859a0f6210922f08dcd524.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Nascondino",
+      "url": "https://it.wikipedia.org/wiki/Nascondino",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "394a3cb5c7e1bbf35a140913.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
       "title": "Scacchi",
       "url": "https://it.wikipedia.org/wiki/Scacchi",
       "publishedAt": null
@@ -340,41 +403,6 @@
       "source": "Wikipedia",
       "title": "Videogioco",
       "url": "https://it.wikipedia.org/wiki/Videogioco",
-      "publishedAt": null
-    },
-    {
-      "topic": "games",
-      "source": "Wikipedia",
-      "title": "Cubo di Rubik",
-      "url": "https://it.wikipedia.org/wiki/Cubo_di_Rubik",
-      "publishedAt": null
-    },
-    {
-      "topic": "games",
-      "source": "Wikipedia",
-      "title": "Go (gioco)",
-      "url": "https://it.wikipedia.org/wiki/Go_(gioco)",
-      "publishedAt": null
-    },
-    {
-      "topic": "games",
-      "source": "Wikipedia",
-      "title": "Monopoly",
-      "url": "https://it.wikipedia.org/wiki/Monopoly",
-      "publishedAt": null
-    },
-    {
-      "topic": "games",
-      "source": "Wikipedia",
-      "title": "Mah Jong",
-      "url": "https://it.wikipedia.org/wiki/Mah_Jong",
-      "publishedAt": null
-    },
-    {
-      "topic": "games",
-      "source": "Wikipedia",
-      "title": "Carte da gioco",
-      "url": "https://it.wikipedia.org/wiki/Carte_da_gioco",
       "publishedAt": null
     },
     {
@@ -489,15 +517,19 @@
     {
       "topic": "food",
       "source": "Wikipedia",
-      "title": "Cioccolato",
-      "url": "https://it.wikipedia.org/wiki/Cioccolato",
-      "publishedAt": null
+      "title": "Caffè",
+      "url": "https://it.wikipedia.org/wiki/Caff%C3%A8",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "aa44ceb6b01669b91e16a1b3.jpg"
+      }
     },
     {
       "topic": "food",
       "source": "Wikipedia",
-      "title": "Caffè",
-      "url": "https://it.wikipedia.org/wiki/Caff%C3%A8",
+      "title": "Cioccolato",
+      "url": "https://it.wikipedia.org/wiki/Cioccolato",
       "publishedAt": null
     },
     {
@@ -841,9 +873,13 @@
     {
       "topic": "nature",
       "source": "Wikipedia",
-      "title": "Barriera corallina",
-      "url": "https://it.wikipedia.org/wiki/Barriera_corallina",
-      "publishedAt": null
+      "title": "Balaenoptera musculus",
+      "url": "https://it.wikipedia.org/wiki/Balaenoptera_musculus",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "16a0de4d7910d3111e90a7fc.jpg"
+      }
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "sv",
-  "updatedAt": "2026-12-26T10:30:59Z",
+  "updatedAt": "2026-12-26T11:25:17Z",
   "items": [
     {
       "topic": "technology",
@@ -39,6 +39,17 @@
     {
       "topic": "technology",
       "source": "Wikipedia",
+      "title": "Mikroskop",
+      "url": "https://sv.wikipedia.org/wiki/Mikroskop",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "62e4237e3b38b92eb2dddf41.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
       "title": "Internet",
       "url": "https://sv.wikipedia.org/wiki/Internet",
       "publishedAt": null
@@ -62,13 +73,6 @@
       "source": "Wikipedia",
       "title": "Telefon",
       "url": "https://sv.wikipedia.org/wiki/Telefon",
-      "publishedAt": null
-    },
-    {
-      "topic": "technology",
-      "source": "Wikipedia",
-      "title": "Kamera",
-      "url": "https://sv.wikipedia.org/wiki/Kamera",
       "publishedAt": null
     },
     {
@@ -648,6 +652,39 @@
     {
       "topic": "nature",
       "source": "Wikipedia",
+      "title": "Orkidéer",
+      "url": "https://sv.wikipedia.org/wiki/Orkid%C3%A9er",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c8347cd8d757b9cf7959eaec.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Snöleopard",
+      "url": "https://sv.wikipedia.org/wiki/Sn%C3%B6leopard",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "11671f87f14b10ca79865533.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Vattenfall",
+      "url": "https://sv.wikipedia.org/wiki/Vattenfall",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "456da4bcf6c0092ec8bdde4c.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
       "title": "Tiger",
       "url": "https://sv.wikipedia.org/wiki/Tiger",
       "publishedAt": null
@@ -662,29 +699,8 @@
     {
       "topic": "nature",
       "source": "Wikipedia",
-      "title": "Orkidéer",
-      "url": "https://sv.wikipedia.org/wiki/Orkid%C3%A9er",
-      "publishedAt": null
-    },
-    {
-      "topic": "nature",
-      "source": "Wikipedia",
       "title": "Regnskog",
       "url": "https://sv.wikipedia.org/wiki/Regnskog",
-      "publishedAt": null
-    },
-    {
-      "topic": "nature",
-      "source": "Wikipedia",
-      "title": "Delfiner",
-      "url": "https://sv.wikipedia.org/wiki/Delfiner",
-      "publishedAt": null
-    },
-    {
-      "topic": "nature",
-      "source": "Wikipedia",
-      "title": "Korallrev",
-      "url": "https://sv.wikipedia.org/wiki/Korallrev",
       "publishedAt": null
     }
   ]

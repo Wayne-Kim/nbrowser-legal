@@ -1,8 +1,130 @@
 {
   "version": 1,
   "language": "th",
-  "updatedAt": "2026-12-26T10:30:59Z",
+  "updatedAt": "2026-12-26T11:25:17Z",
+  "checkedAt": "2026-12-26T11:09:33Z",
   "items": [
+    {
+      "topic": "games",
+      "title": "หนุ่ม TikToker โพสต์คลิปขี่ม้าเข้าร้าน GameStop ซื้อแผ่น Red Dead Redemption 2 กลับไปเล่นที่บ้าน",
+      "source": "GamingDose",
+      "url": "https://www.gamingdose.com/news/%e0%b8%ab%e0%b8%99%e0%b8%b8%e0%b9%88%e0%b8%a1-tiktoker-%e0%b9%82%e0%b8%9e%e0%b8%aa%e0%b8%95%e0%b9%8c%e0%b8%84%e0%b8%a5%e0%b8%b4%e0%b8%9b%e0%b8%82%e0%b8%b5%e0%b9%88%e0%b8%a1%e0%b9%89%e0%b8%b2%e0%b9%80/",
+      "publishedAt": "2026-12-26T10:54:37Z",
+      "preview": {
+        "file": "1e7559635e0cb3da1fb23feb.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "โปเช็ตติโน่เล็งมาเลนเสริมแนวรุกผีตลาดปีใหม่ คาดต้องทุ่ม 70 ล้านยูโร",
+      "source": "มติชน",
+      "url": "https://www.matichon.co.th/sport/footballinter/footballinterengland/news_6027884",
+      "publishedAt": "2026-12-26T09:33:52Z",
+      "preview": {
+        "file": "1daa10388749ca9f8c682ac7.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "ศุภจี หารือปรับโครงสร้างกระทรวง ย้ำ! จัดระบบบริหารภารกิจท่องเที่ยว–กีฬาให้ชัดเจน",
+      "source": "มติชน",
+      "url": "https://www.matichon.co.th/sport/thai-sport/news_6027656",
+      "publishedAt": "2026-12-26T07:00:36Z",
+      "preview": {
+        "file": "db0359868f43bf710cf02345.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "สหรัฐฯ ฟ้อง Roblox ชี้ทำผู้ปกครองเข้าใจผิด หลังระบบปิดแชทไม่เสถียร เปิดช่องผู้ใหญ่ล่อลวงเด็ก",
+      "source": "THE STANDARD",
+      "url": "https://thestandard.co/ftc-sues-roblox-child-safety/",
+      "publishedAt": "2026-12-26T06:39:50Z",
+      "preview": {
+        "file": "4497f609c99420f0c01a974c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "รบ.ผู้ดีเตรียมแบนสปอนเซอร์บริษัทพนันผิด กม. หลายทีมพรีเมียร์ส่อเสียรายได้",
+      "source": "มติชน",
+      "url": "https://www.matichon.co.th/sport/footballinter/footballinterengland/news_6027608",
+      "publishedAt": "2026-12-26T06:04:25Z",
+      "preview": {
+        "file": "331ffab2837143a8d20d3689.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "ศาลเนเธอร์แลนด์สั่ง Meta หยุดขายแว่นตา AI ชี้เอื้อให้แอบถ่ายบุคคลอื่น หลังพบผู้หญิงหลายร้อยคนตกเป็นเหยื่อ",
+      "source": "THE STANDARD",
+      "url": "https://thestandard.co/dutch-court-bans-meta-smart-glasses/",
+      "publishedAt": "2026-12-26T04:55:00Z",
+      "preview": {
+        "file": "456d05d652c533f4d623d460.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "รวมเกมใหม่น่าเล่นปี 2027 อัปเดตกำหนดวางจำหน่ายครบทุกเดือน",
+      "source": "GamingDose",
+      "url": "https://www.gamingdose.com/feature/2027-games-release-schedule/",
+      "publishedAt": "2026-12-26T04:54:16Z",
+      "preview": {
+        "file": "039640b61266ea9dff205212.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "เว็บไซต์ศุลกากรเกาหลีใต้ถูกแฮ็ก คาดข้อมูลผู้เดินทางนับแสนรั่วไหล อาจย้อนหลังถึง 5 ปี พบเบาะแสใช้ AI โจมตีระบบ",
+      "source": "THE STANDARD",
+      "url": "https://thestandard.co/south-korea-customs-website-hacked/",
+      "publishedAt": "2026-12-26T03:22:59Z",
+      "preview": {
+        "file": "219cd629a7203646e5ad6e86.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "รีวิว BanG Dream! Our Notes | โน้ตของสองเรา ที่อาจไม่มีวันบรรจบกันอีก",
+      "source": "GamingDose",
+      "url": "https://www.gamingdose.com/feature/review/bang-dream-our-notes/",
+      "publishedAt": "2026-12-25T09:56:02Z",
+      "preview": {
+        "file": "b912747c13ab327889f51798.jpg",
+        "source": "article"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "ชมความสวยงามของห้วงอวกาศ ภาพชุดแรกจากกล้อง Nancy Grace Roman",
+      "source": "THE STANDARD",
+      "url": "https://thestandard.co/nasa-nancy-grace-roman-first-images/",
+      "publishedAt": "2026-12-08T07:45:10Z",
+      "preview": {
+        "file": "176cfe9d7216f7d12d104e31.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "NASA เผยภาพชุดแรกจากกล้องโทรทรรศน์อวกาศ Nancy Grace Roman ปูทางสู่การค้นพบดาวเคราะห์นอกระบบสุริยะ",
+      "source": "THE STANDARD",
+      "url": "https://thestandard.co/nasa-first-images-nancy-grace-roman/",
+      "publishedAt": "2026-12-08T03:35:15Z",
+      "preview": {
+        "file": "77553e5f373538822bd55bc3.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "technology",
       "source": "วิกิพีเดีย",
@@ -61,6 +183,17 @@
     {
       "topic": "technology",
       "source": "วิกิพีเดีย",
+      "title": "สมาร์ทโฟน",
+      "url": "https://th.wikipedia.org/wiki/%E0%B8%AA%E0%B8%A1%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B8%97%E0%B9%82%E0%B8%9F%E0%B8%99",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a67ad6a12bf1c285bfa66cd6.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "วิกิพีเดีย",
       "title": "มอเตอร์ไฟฟ้า",
       "url": "https://th.wikipedia.org/wiki/%E0%B8%A1%E0%B8%AD%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B9%84%E0%B8%9F%E0%B8%9F%E0%B9%89%E0%B8%B2",
       "publishedAt": null
@@ -70,13 +203,6 @@
       "source": "วิกิพีเดีย",
       "title": "อากาศยาน",
       "url": "https://th.wikipedia.org/wiki/%E0%B8%AD%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A8%E0%B8%A2%E0%B8%B2%E0%B8%99",
-      "publishedAt": null
-    },
-    {
-      "topic": "technology",
-      "source": "วิกิพีเดีย",
-      "title": "หุ่นยนต์",
-      "url": "https://th.wikipedia.org/wiki/%E0%B8%AB%E0%B8%B8%E0%B9%88%E0%B8%99%E0%B8%A2%E0%B8%99%E0%B8%95%E0%B9%8C",
       "publishedAt": null
     },
     {
@@ -470,6 +596,17 @@
     {
       "topic": "culture",
       "source": "วิกิพีเดีย",
+      "title": "อักษรวิจิตร",
+      "url": "https://th.wikipedia.org/wiki/%E0%B8%AD%E0%B8%B1%E0%B8%81%E0%B8%A9%E0%B8%A3%E0%B8%A7%E0%B8%B4%E0%B8%88%E0%B8%B4%E0%B8%95%E0%B8%A3",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "620c3352be9463ea716f7407.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "วิกิพีเดีย",
       "title": "อุปรากร",
       "url": "https://th.wikipedia.org/wiki/%E0%B8%AD%E0%B8%B8%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%81%E0%B8%A3",
       "publishedAt": null
@@ -486,13 +623,6 @@
       "source": "วิกิพีเดีย",
       "title": "พิพิธภัณฑสถาน",
       "url": "https://th.wikipedia.org/wiki/%E0%B8%9E%E0%B8%B4%E0%B8%9E%E0%B8%B4%E0%B8%98%E0%B8%A0%E0%B8%B1%E0%B8%93%E0%B8%91%E0%B8%AA%E0%B8%96%E0%B8%B2%E0%B8%99",
-      "publishedAt": null
-    },
-    {
-      "topic": "culture",
-      "source": "วิกิพีเดีย",
-      "title": "เครื่องปั้นดินเผา",
-      "url": "https://th.wikipedia.org/wiki/%E0%B9%80%E0%B8%84%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%9B%E0%B8%B1%E0%B9%89%E0%B8%99%E0%B8%94%E0%B8%B4%E0%B8%99%E0%B9%80%E0%B8%9C%E0%B8%B2",
       "publishedAt": null
     },
     {

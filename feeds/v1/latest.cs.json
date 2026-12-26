@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "cs",
-  "updatedAt": "2026-12-26T10:30:59Z",
+  "updatedAt": "2026-12-26T11:25:17Z",
   "items": [
     {
       "topic": "technology",
@@ -39,6 +39,17 @@
     {
       "topic": "technology",
       "source": "Wikipedie",
+      "title": "Elektromotor",
+      "url": "https://cs.wikipedia.org/wiki/Elektromotor",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3dbb5fb37b3c7eac036d1cde.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedie",
       "title": "Jízdní kolo",
       "url": "https://cs.wikipedia.org/wiki/J%C3%ADzdn%C3%AD_kolo",
       "publishedAt": null
@@ -62,13 +73,6 @@
       "source": "Wikipedie",
       "title": "Robot",
       "url": "https://cs.wikipedia.org/wiki/Robot",
-      "publishedAt": null
-    },
-    {
-      "topic": "technology",
-      "source": "Wikipedie",
-      "title": "Elektromotor",
-      "url": "https://cs.wikipedia.org/wiki/Elektromotor",
       "publishedAt": null
     },
     {
@@ -180,6 +184,28 @@
     {
       "topic": "games",
       "source": "Wikipedie",
+      "title": "Hra",
+      "url": "https://cs.wikipedia.org/wiki/Hra",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c3edde8ce67a7ee78b633dd3.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedie",
+      "title": "Hrací karta",
+      "url": "https://cs.wikipedia.org/wiki/Hrac%C3%AD_karta",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "5493eff0d9f251433f87f8c6.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedie",
       "title": "Go (desková hra)",
       "url": "https://cs.wikipedia.org/wiki/Go_(deskov%C3%A1_hra)",
       "publishedAt": null
@@ -203,20 +229,6 @@
       "source": "Wikipedie",
       "title": "Rubikova kostka",
       "url": "https://cs.wikipedia.org/wiki/Rubikova_kostka",
-      "publishedAt": null
-    },
-    {
-      "topic": "games",
-      "source": "Wikipedie",
-      "title": "Hra",
-      "url": "https://cs.wikipedia.org/wiki/Hra",
-      "publishedAt": null
-    },
-    {
-      "topic": "games",
-      "source": "Wikipedie",
-      "title": "Sudoku",
-      "url": "https://cs.wikipedia.org/wiki/Sudoku",
       "publishedAt": null
     },
     {
@@ -383,9 +395,13 @@
     {
       "topic": "food",
       "source": "Wikipedie",
-      "title": "Zmrzlina",
-      "url": "https://cs.wikipedia.org/wiki/Zmrzlina",
-      "publishedAt": null
+      "title": "Polévka",
+      "url": "https://cs.wikipedia.org/wiki/Pol%C3%A9vka",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "0aa311e2efd2fe83d424b7ef.jpg"
+      }
     },
     {
       "topic": "culture",
@@ -594,6 +610,17 @@
     {
       "topic": "sports",
       "source": "Wikipedie",
+      "title": "Běh",
+      "url": "https://cs.wikipedia.org/wiki/B%C4%9Bh",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "1e7bfe042600ba82023a74ff.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedie",
       "title": "Fotbal",
       "url": "https://cs.wikipedia.org/wiki/Fotbal",
       "publishedAt": null
@@ -610,13 +637,6 @@
       "source": "Wikipedie",
       "title": "Baseball",
       "url": "https://cs.wikipedia.org/wiki/Baseball",
-      "publishedAt": null
-    },
-    {
-      "topic": "sports",
-      "source": "Wikipedie",
-      "title": "Stolní tenis",
-      "url": "https://cs.wikipedia.org/wiki/Stoln%C3%AD_tenis",
       "publishedAt": null
     },
     {
@@ -646,7 +666,22 @@
       "source": "Wikipedie",
       "title": "Medvěd lední",
       "url": "https://cs.wikipedia.org/wiki/Medv%C4%9Bd_ledn%C3%AD",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "6c16625675b24d3b443996db.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedie",
+      "title": "Korálový útes",
+      "url": "https://cs.wikipedia.org/wiki/Kor%C3%A1lov%C3%BD_%C3%BAtes",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "37a6af1938d39f8d66b790cb.jpg"
+      }
     },
     {
       "topic": "nature",
@@ -674,13 +709,6 @@
       "source": "Wikipedie",
       "title": "Žirafa",
       "url": "https://cs.wikipedia.org/wiki/%C5%BDirafa",
-      "publishedAt": null
-    },
-    {
-      "topic": "nature",
-      "source": "Wikipedie",
-      "title": "Korálový útes",
-      "url": "https://cs.wikipedia.org/wiki/Kor%C3%A1lov%C3%BD_%C3%BAtes",
       "publishedAt": null
     }
   ]

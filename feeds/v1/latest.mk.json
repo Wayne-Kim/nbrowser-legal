@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "mk",
-  "updatedAt": "2026-12-26T10:30:59Z",
+  "updatedAt": "2026-12-26T11:25:17Z",
   "items": [
     {
       "topic": "technology",
@@ -425,13 +425,6 @@
     {
       "topic": "culture",
       "source": "Википедија",
-      "title": "Сликарство",
-      "url": "https://mk.wikipedia.org/wiki/%D0%A1%D0%BB%D0%B8%D0%BA%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%BE",
-      "publishedAt": null
-    },
-    {
-      "topic": "culture",
-      "source": "Википедија",
       "title": "Музика",
       "url": "https://mk.wikipedia.org/wiki/%D0%9C%D1%83%D0%B7%D0%B8%D0%BA%D0%B0",
       "publishedAt": null,
@@ -467,20 +460,35 @@
       "source": "Википедија",
       "title": "Опера",
       "url": "https://mk.wikipedia.org/wiki/%D0%9E%D0%BF%D0%B5%D1%80%D0%B0",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "fec32779f0874cdf720600c7.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Википедија",
+      "title": "Сликарство",
+      "url": "https://mk.wikipedia.org/wiki/%D0%A1%D0%BB%D0%B8%D0%BA%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%BE",
       "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Википедија",
+      "title": "Вајарство",
+      "url": "https://mk.wikipedia.org/wiki/%D0%92%D0%B0%D1%98%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%BE",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "73f7ed898a12e2e45a8ffb35.jpg"
+      }
     },
     {
       "topic": "culture",
       "source": "Википедија",
       "title": "Пијано",
       "url": "https://mk.wikipedia.org/wiki/%D0%9F%D0%B8%D1%98%D0%B0%D0%BD%D0%BE",
-      "publishedAt": null
-    },
-    {
-      "topic": "culture",
-      "source": "Википедија",
-      "title": "Калиграфија",
-      "url": "https://mk.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BB%D0%B8%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%98%D0%B0",
       "publishedAt": null
     },
     {
@@ -607,15 +615,30 @@
     {
       "topic": "sports",
       "source": "Википедија",
-      "title": "Фудбал",
-      "url": "https://mk.wikipedia.org/wiki/%D0%A4%D1%83%D0%B4%D0%B1%D0%B0%D0%BB",
-      "publishedAt": null
+      "title": "Кошарка",
+      "url": "https://mk.wikipedia.org/wiki/%D0%9A%D0%BE%D1%88%D0%B0%D1%80%D0%BA%D0%B0",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f836854502f4341a2a649b51.jpg"
+      }
     },
     {
       "topic": "sports",
       "source": "Википедија",
-      "title": "Кошарка",
-      "url": "https://mk.wikipedia.org/wiki/%D0%9A%D0%BE%D1%88%D0%B0%D1%80%D0%BA%D0%B0",
+      "title": "Бадминтон",
+      "url": "https://mk.wikipedia.org/wiki/%D0%91%D0%B0%D0%B4%D0%BC%D0%B8%D0%BD%D1%82%D0%BE%D0%BD",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "374589f67c057e0783d0af6e.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Википедија",
+      "title": "Фудбал",
+      "url": "https://mk.wikipedia.org/wiki/%D0%A4%D1%83%D0%B4%D0%B1%D0%B0%D0%BB",
       "publishedAt": null
     },
     {
@@ -630,13 +653,6 @@
       "source": "Википедија",
       "title": "Олимписки игри",
       "url": "https://mk.wikipedia.org/wiki/%D0%9E%D0%BB%D0%B8%D0%BC%D0%BF%D0%B8%D1%81%D0%BA%D0%B8_%D0%B8%D0%B3%D1%80%D0%B8",
-      "publishedAt": null
-    },
-    {
-      "topic": "sports",
-      "source": "Википедија",
-      "title": "Бејзбол",
-      "url": "https://mk.wikipedia.org/wiki/%D0%91%D0%B5%D1%98%D0%B7%D0%B1%D0%BE%D0%BB",
       "publishedAt": null
     },
     {

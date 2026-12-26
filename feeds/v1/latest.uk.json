@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "uk",
-  "updatedAt": "2026-12-26T10:30:59Z",
+  "updatedAt": "2026-12-26T11:25:17Z",
   "items": [
     {
       "topic": "technology",
@@ -83,9 +83,13 @@
     {
       "topic": "technology",
       "source": "Вікіпедія",
-      "title": "Телескоп",
-      "url": "https://uk.wikipedia.org/wiki/%D0%A2%D0%B5%D0%BB%D0%B5%D1%81%D0%BA%D0%BE%D0%BF",
-      "publishedAt": null
+      "title": "Інтернет",
+      "url": "https://uk.wikipedia.org/wiki/%D0%86%D0%BD%D1%82%D0%B5%D1%80%D0%BD%D0%B5%D1%82",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c0b4cbca95bd22b8f24ebcb0.jpg"
+      }
     },
     {
       "topic": "science",
@@ -321,22 +325,30 @@
     {
       "topic": "travel",
       "source": "Вікіпедія",
+      "title": "Тадж Махал",
+      "url": "https://uk.wikipedia.org/wiki/%D0%A2%D0%B0%D0%B4%D0%B6_%D0%9C%D0%B0%D1%85%D0%B0%D0%BB",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "623c1e738974612787a1c219.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Вікіпедія",
+      "title": "Фудзі (гора)",
+      "url": "https://uk.wikipedia.org/wiki/%D0%A4%D1%83%D0%B4%D0%B7%D1%96_(%D0%B3%D0%BE%D1%80%D0%B0)",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "74a7f6b565f94665ae9ab94e.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Вікіпедія",
       "title": "Париж",
       "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B0%D1%80%D0%B8%D0%B6",
-      "publishedAt": null
-    },
-    {
-      "topic": "travel",
-      "source": "Вікіпедія",
-      "title": "Стамбул",
-      "url": "https://uk.wikipedia.org/wiki/%D0%A1%D1%82%D0%B0%D0%BC%D0%B1%D1%83%D0%BB",
-      "publishedAt": null
-    },
-    {
-      "topic": "travel",
-      "source": "Вікіпедія",
-      "title": "Колізей",
-      "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BB%D1%96%D0%B7%D0%B5%D0%B9",
       "publishedAt": null
     },
     {
@@ -408,15 +420,19 @@
     {
       "topic": "food",
       "source": "Вікіпедія",
-      "title": "Чай",
-      "url": "https://uk.wikipedia.org/wiki/%D0%A7%D0%B0%D0%B9",
-      "publishedAt": null
+      "title": "Мед",
+      "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%B5%D0%B4",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "16607ac0e7d767a9269aa927.jpg"
+      }
     },
     {
       "topic": "food",
       "source": "Вікіпедія",
-      "title": "Мед",
-      "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%B5%D0%B4",
+      "title": "Чай",
+      "url": "https://uk.wikipedia.org/wiki/%D0%A7%D0%B0%D0%B9",
       "publishedAt": null
     },
     {
@@ -531,13 +547,6 @@
     {
       "topic": "books",
       "source": "Вікіпедія",
-      "title": "Книжка",
-      "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0",
-      "publishedAt": null
-    },
-    {
-      "topic": "books",
-      "source": "Вікіпедія",
       "title": "Маленький принц",
       "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%B0%D0%BB%D0%B5%D0%BD%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D1%80%D0%B8%D0%BD%D1%86",
       "publishedAt": null,
@@ -549,13 +558,6 @@
     {
       "topic": "books",
       "source": "Вікіпедія",
-      "title": "Література",
-      "url": "https://uk.wikipedia.org/wiki/%D0%9B%D1%96%D1%82%D0%B5%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B0",
-      "publishedAt": null
-    },
-    {
-      "topic": "books",
-      "source": "Вікіпедія",
       "title": "Пригоди Тома Соєра",
       "url": "https://uk.wikipedia.org/wiki/%D0%9F%D1%80%D0%B8%D0%B3%D0%BE%D0%B4%D0%B8_%D0%A2%D0%BE%D0%BC%D0%B0_%D0%A1%D0%BE%D1%94%D1%80%D0%B0",
       "publishedAt": null,
@@ -563,6 +565,20 @@
         "source": "article",
         "file": "e19446970167d945e3aef1b2.jpg"
       }
+    },
+    {
+      "topic": "books",
+      "source": "Вікіпедія",
+      "title": "Книжка",
+      "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0",
+      "publishedAt": null
+    },
+    {
+      "topic": "books",
+      "source": "Вікіпедія",
+      "title": "Література",
+      "url": "https://uk.wikipedia.org/wiki/%D0%9B%D1%96%D1%82%D0%B5%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B0",
+      "publishedAt": null
     },
     {
       "topic": "books",
@@ -585,15 +601,41 @@
     {
       "topic": "sports",
       "source": "Вікіпедія",
-      "title": "Бейсбол",
-      "url": "https://uk.wikipedia.org/wiki/%D0%91%D0%B5%D0%B9%D1%81%D0%B1%D0%BE%D0%BB",
-      "publishedAt": null
+      "title": "Теніс",
+      "url": "https://uk.wikipedia.org/wiki/%D0%A2%D0%B5%D0%BD%D1%96%D1%81",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "65eb1f437c1ad9b408a9c2f3.jpg"
+      }
     },
     {
       "topic": "sports",
       "source": "Вікіпедія",
-      "title": "Теніс",
-      "url": "https://uk.wikipedia.org/wiki/%D0%A2%D0%B5%D0%BD%D1%96%D1%81",
+      "title": "Баскетбол",
+      "url": "https://uk.wikipedia.org/wiki/%D0%91%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a58b6bdf478797573dbd20ad.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Вікіпедія",
+      "title": "Їзда на велосипеді",
+      "url": "https://uk.wikipedia.org/wiki/%D0%87%D0%B7%D0%B4%D0%B0_%D0%BD%D0%B0_%D0%B2%D0%B5%D0%BB%D0%BE%D1%81%D0%B8%D0%BF%D0%B5%D0%B4%D1%96",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b3909bed8c24cc4f324cd1ec.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Вікіпедія",
+      "title": "Бейсбол",
+      "url": "https://uk.wikipedia.org/wiki/%D0%91%D0%B5%D0%B9%D1%81%D0%B1%D0%BE%D0%BB",
       "publishedAt": null
     },
     {
@@ -613,22 +655,8 @@
     {
       "topic": "sports",
       "source": "Вікіпедія",
-      "title": "Баскетбол",
-      "url": "https://uk.wikipedia.org/wiki/%D0%91%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB",
-      "publishedAt": null
-    },
-    {
-      "topic": "sports",
-      "source": "Вікіпедія",
       "title": "Настільний теніс",
       "url": "https://uk.wikipedia.org/wiki/%D0%9D%D0%B0%D1%81%D1%82%D1%96%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9_%D1%82%D0%B5%D0%BD%D1%96%D1%81",
-      "publishedAt": null
-    },
-    {
-      "topic": "sports",
-      "source": "Вікіпедія",
-      "title": "Волейбол",
-      "url": "https://uk.wikipedia.org/wiki/%D0%92%D0%BE%D0%BB%D0%B5%D0%B9%D0%B1%D0%BE%D0%BB",
       "publishedAt": null
     },
     {

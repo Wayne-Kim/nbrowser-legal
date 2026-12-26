@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "or",
-  "updatedAt": "2026-12-26T10:30:59Z",
+  "updatedAt": "2026-12-26T11:25:17Z",
   "items": [
     {
       "topic": "technology",
@@ -114,15 +114,19 @@
     {
       "topic": "games",
       "source": "ଉଇକିପିଡ଼ିଆ",
-      "title": "କବାଡି",
-      "url": "https://or.wikipedia.org/wiki/%E0%AC%95%E0%AC%AC%E0%AC%BE%E0%AC%A1%E0%AC%BF",
-      "publishedAt": null
+      "title": "ଲୁଚକାଳି",
+      "url": "https://or.wikipedia.org/wiki/%E0%AC%B2%E0%AD%81%E0%AC%9A%E0%AC%95%E0%AC%BE%E0%AC%B3%E0%AC%BF",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "394a3cb5c7e1bbf35a140913.jpg"
+      }
     },
     {
       "topic": "games",
       "source": "ଉଇକିପିଡ଼ିଆ",
-      "title": "ଲୁଚକାଳି",
-      "url": "https://or.wikipedia.org/wiki/%E0%AC%B2%E0%AD%81%E0%AC%9A%E0%AC%95%E0%AC%BE%E0%AC%B3%E0%AC%BF",
+      "title": "କବାଡି",
+      "url": "https://or.wikipedia.org/wiki/%E0%AC%95%E0%AC%AC%E0%AC%BE%E0%AC%A1%E0%AC%BF",
       "publishedAt": null
     },
     {
@@ -175,13 +179,6 @@
     {
       "topic": "travel",
       "source": "ଉଇକିପିଡ଼ିଆ",
-      "title": "ଏଭରେଷ୍ଟ ଶୃଙ୍ଗ",
-      "url": "https://or.wikipedia.org/wiki/%E0%AC%8F%E0%AC%AD%E0%AC%B0%E0%AD%87%E0%AC%B7%E0%AD%8D%E0%AC%9F_%E0%AC%B6%E0%AD%83%E0%AC%99%E0%AD%8D%E0%AC%97",
-      "publishedAt": null
-    },
-    {
-      "topic": "travel",
-      "source": "ଉଇକିପିଡ଼ିଆ",
       "title": "ପ୍ୟାରିସ",
       "url": "https://or.wikipedia.org/wiki/%E0%AC%AA%E0%AD%8D%E0%AD%9F%E0%AC%BE%E0%AC%B0%E0%AC%BF%E0%AC%B8",
       "publishedAt": null,
@@ -200,6 +197,13 @@
         "source": "article",
         "file": "8888971134f814b0a496e226.jpg"
       }
+    },
+    {
+      "topic": "travel",
+      "source": "ଉଇକିପିଡ଼ିଆ",
+      "title": "ଏଭରେଷ୍ଟ ଶୃଙ୍ଗ",
+      "url": "https://or.wikipedia.org/wiki/%E0%AC%8F%E0%AC%AD%E0%AC%B0%E0%AD%87%E0%AC%B7%E0%AD%8D%E0%AC%9F_%E0%AC%B6%E0%AD%83%E0%AC%99%E0%AD%8D%E0%AC%97",
+      "publishedAt": null
     },
     {
       "topic": "travel",
@@ -267,7 +271,33 @@
       "source": "ଉଇକିପିଡ଼ିଆ",
       "title": "ଜଗନ୍ନାଥ ମନ୍ଦିର",
       "url": "https://or.wikipedia.org/wiki/%E0%AC%9C%E0%AC%97%E0%AC%A8%E0%AD%8D%E0%AC%A8%E0%AC%BE%E0%AC%A5_%E0%AC%AE%E0%AC%A8%E0%AD%8D%E0%AC%A6%E0%AC%BF%E0%AC%B0",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "2bc79666c79945bf88b47bc9.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "ଉଇକିପିଡ଼ିଆ",
+      "title": "ଓଡ଼ିଶୀ",
+      "url": "https://or.wikipedia.org/wiki/%E0%AC%93%E0%AC%A1%E0%AC%BC%E0%AC%BF%E0%AC%B6%E0%AD%80",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "34236b21110a7a9498dfe341.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "ଉଇକିପିଡ଼ିଆ",
+      "title": "ହୋଲି",
+      "url": "https://or.wikipedia.org/wiki/%E0%AC%B9%E0%AD%8B%E0%AC%B2%E0%AC%BF",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "eb62fb5c4de2b38cd22c6f09.jpg"
+      }
     },
     {
       "topic": "culture",
@@ -293,22 +323,8 @@
     {
       "topic": "culture",
       "source": "ଉଇକିପିଡ଼ିଆ",
-      "title": "ଓଡ଼ିଶୀ",
-      "url": "https://or.wikipedia.org/wiki/%E0%AC%93%E0%AC%A1%E0%AC%BC%E0%AC%BF%E0%AC%B6%E0%AD%80",
-      "publishedAt": null
-    },
-    {
-      "topic": "culture",
-      "source": "ଉଇକିପିଡ଼ିଆ",
       "title": "ଭରତନାଟ୍ୟମ",
       "url": "https://or.wikipedia.org/wiki/%E0%AC%AD%E0%AC%B0%E0%AC%A4%E0%AC%A8%E0%AC%BE%E0%AC%9F%E0%AD%8D%E0%AD%9F%E0%AC%AE",
-      "publishedAt": null
-    },
-    {
-      "topic": "culture",
-      "source": "ଉଇକିପିଡ଼ିଆ",
-      "title": "କଥକ ନୃତ୍ୟ",
-      "url": "https://or.wikipedia.org/wiki/%E0%AC%95%E0%AC%A5%E0%AC%95_%E0%AC%A8%E0%AD%83%E0%AC%A4%E0%AD%8D%E0%AD%9F",
       "publishedAt": null
     },
     {
@@ -347,6 +363,17 @@
     {
       "topic": "books",
       "source": "ଉଇକିପିଡ଼ିଆ",
+      "title": "ପାଠାଗାର",
+      "url": "https://or.wikipedia.org/wiki/%E0%AC%AA%E0%AC%BE%E0%AC%A0%E0%AC%BE%E0%AC%97%E0%AC%BE%E0%AC%B0",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c5db011e9ae692a63e0b0518.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "ଉଇକିପିଡ଼ିଆ",
       "title": "ରାମାୟଣ",
       "url": "https://or.wikipedia.org/wiki/%E0%AC%B0%E0%AC%BE%E0%AC%AE%E0%AC%BE%E0%AD%9F%E0%AC%A3",
       "publishedAt": null
@@ -356,13 +383,6 @@
       "source": "ଉଇକିପିଡ଼ିଆ",
       "title": "ଜ୍ଞାନକୋଷ",
       "url": "https://or.wikipedia.org/wiki/%E0%AC%9C%E0%AD%8D%E0%AC%9E%E0%AC%BE%E0%AC%A8%E0%AC%95%E0%AD%8B%E0%AC%B7",
-      "publishedAt": null
-    },
-    {
-      "topic": "books",
-      "source": "ଉଇକିପିଡ଼ିଆ",
-      "title": "ପାଠାଗାର",
-      "url": "https://or.wikipedia.org/wiki/%E0%AC%AA%E0%AC%BE%E0%AC%A0%E0%AC%BE%E0%AC%97%E0%AC%BE%E0%AC%B0",
       "publishedAt": null
     },
     {
@@ -399,27 +419,39 @@
       "source": "ଉଇକିପିଡ଼ିଆ",
       "title": "ହିମ କଲରାପତ୍ରିଆ ବାଘ (ସ୍ନୋ ଲେପର୍ଡ୍)",
       "url": "https://or.wikipedia.org/wiki/%E0%AC%B9%E0%AC%BF%E0%AC%AE_%E0%AC%95%E0%AC%B2%E0%AC%B0%E0%AC%BE%E0%AC%AA%E0%AC%A4%E0%AD%8D%E0%AC%B0%E0%AC%BF%E0%AC%86_%E0%AC%AC%E0%AC%BE%E0%AC%98_(%E0%AC%B8%E0%AD%8D%E0%AC%A8%E0%AD%8B_%E0%AC%B2%E0%AD%87%E0%AC%AA%E0%AC%B0%E0%AD%8D%E0%AC%A1%E0%AD%8D)",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "11671f87f14b10ca79865533.jpg"
+      }
     },
     {
       "topic": "nature",
       "source": "ଉଇକିପିଡ଼ିଆ",
       "title": "ବାଘ",
       "url": "https://or.wikipedia.org/wiki/%E0%AC%AC%E0%AC%BE%E0%AC%98",
-      "publishedAt": null
-    },
-    {
-      "topic": "nature",
-      "source": "ଉଇକିପିଡ଼ିଆ",
-      "title": "ହାତୀ",
-      "url": "https://or.wikipedia.org/wiki/%E0%AC%B9%E0%AC%BE%E0%AC%A4%E0%AD%80",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "6295fca3972c35d5c153bb65.jpg"
+      }
     },
     {
       "topic": "nature",
       "source": "ଉଇକିପିଡ଼ିଆ",
       "title": "ପ୍ରଜାପତି",
       "url": "https://or.wikipedia.org/wiki/%E0%AC%AA%E0%AD%8D%E0%AC%B0%E0%AC%9C%E0%AC%BE%E0%AC%AA%E0%AC%A4%E0%AC%BF",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "4418ecc50e7d08be7cd3936c.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "ଉଇକିପିଡ଼ିଆ",
+      "title": "ହାତୀ",
+      "url": "https://or.wikipedia.org/wiki/%E0%AC%B9%E0%AC%BE%E0%AC%A4%E0%AD%80",
       "publishedAt": null
     }
   ]

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "mr",
-  "updatedAt": "2026-12-26T10:30:59Z",
+  "updatedAt": "2026-12-26T11:25:17Z",
   "items": [
     {
       "topic": "technology",
@@ -39,6 +39,17 @@
     {
       "topic": "technology",
       "source": "विकिपीडिया",
+      "title": "स्मार्टफोन",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%9F%E0%A4%AB%E0%A5%8B%E0%A4%A8",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "d9ab1ae9fd715591dba11d14.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "विकिपीडिया",
       "title": "संगणक विज्ञान",
       "url": "https://mr.wikipedia.org/wiki/%E0%A4%B8%E0%A4%82%E0%A4%97%E0%A4%A3%E0%A4%95_%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8",
       "publishedAt": null
@@ -62,13 +73,6 @@
       "source": "विकिपीडिया",
       "title": "छापखाना",
       "url": "https://mr.wikipedia.org/wiki/%E0%A4%9B%E0%A4%BE%E0%A4%AA%E0%A4%96%E0%A4%BE%E0%A4%A8%E0%A4%BE",
-      "publishedAt": null
-    },
-    {
-      "topic": "technology",
-      "source": "विकिपीडिया",
-      "title": "कॅमेरा",
-      "url": "https://mr.wikipedia.org/wiki/%E0%A4%95%E0%A5%85%E0%A4%AE%E0%A5%87%E0%A4%B0%E0%A4%BE",
       "publishedAt": null
     },
     {
@@ -400,6 +404,28 @@
     {
       "topic": "culture",
       "source": "विकिपीडिया",
+      "title": "वास्तुकला",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%81%E0%A4%95%E0%A4%B2%E0%A4%BE",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "4e653cf713740f6e1dbfc3f9.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "विकिपीडिया",
+      "title": "ऑपेरा",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%91%E0%A4%AA%E0%A5%87%E0%A4%B0%E0%A4%BE",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "fec32779f0874cdf720600c7.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "विकिपीडिया",
       "title": "शिल्पकला",
       "url": "https://mr.wikipedia.org/wiki/%E0%A4%B6%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%AA%E0%A4%95%E0%A4%B2%E0%A4%BE",
       "publishedAt": null
@@ -423,20 +449,6 @@
       "source": "विकिपीडिया",
       "title": "कला",
       "url": "https://mr.wikipedia.org/wiki/%E0%A4%95%E0%A4%B2%E0%A4%BE",
-      "publishedAt": null
-    },
-    {
-      "topic": "culture",
-      "source": "विकिपीडिया",
-      "title": "कुंभार",
-      "url": "https://mr.wikipedia.org/wiki/%E0%A4%95%E0%A5%81%E0%A4%82%E0%A4%AD%E0%A4%BE%E0%A4%B0",
-      "publishedAt": null
-    },
-    {
-      "topic": "culture",
-      "source": "विकिपीडिया",
-      "title": "वास्तुकला",
-      "url": "https://mr.wikipedia.org/wiki/%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%81%E0%A4%95%E0%A4%B2%E0%A4%BE",
       "publishedAt": null
     },
     {
@@ -541,6 +553,39 @@
     {
       "topic": "sports",
       "source": "विकिपीडिया",
+      "title": "फुटबॉल",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%AB%E0%A5%81%E0%A4%9F%E0%A4%AC%E0%A5%89%E0%A4%B2",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "55477b0f20f68d975585cc15.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "विकिपीडिया",
+      "title": "धावणे",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%A7%E0%A4%BE%E0%A4%B5%E0%A4%A3%E0%A5%87",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "9c780b1172c9e2cad9eb3c1e.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "विकिपीडिया",
+      "title": "व्हॉलीबॉल",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%B5%E0%A5%8D%E0%A4%B9%E0%A5%89%E0%A4%B2%E0%A5%80%E0%A4%AC%E0%A5%89%E0%A4%B2",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b1cad549f16b20afbe3d8d08.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "विकिपीडिया",
       "title": "ऑलिंपिक",
       "url": "https://mr.wikipedia.org/wiki/%E0%A4%91%E0%A4%B2%E0%A4%BF%E0%A4%82%E0%A4%AA%E0%A4%BF%E0%A4%95",
       "publishedAt": null
@@ -562,29 +607,8 @@
     {
       "topic": "sports",
       "source": "विकिपीडिया",
-      "title": "फुटबॉल",
-      "url": "https://mr.wikipedia.org/wiki/%E0%A4%AB%E0%A5%81%E0%A4%9F%E0%A4%AC%E0%A5%89%E0%A4%B2",
-      "publishedAt": null
-    },
-    {
-      "topic": "sports",
-      "source": "विकिपीडिया",
-      "title": "धावणे",
-      "url": "https://mr.wikipedia.org/wiki/%E0%A4%A7%E0%A4%BE%E0%A4%B5%E0%A4%A3%E0%A5%87",
-      "publishedAt": null
-    },
-    {
-      "topic": "sports",
-      "source": "विकिपीडिया",
       "title": "तिरंदाजी",
       "url": "https://mr.wikipedia.org/wiki/%E0%A4%A4%E0%A4%BF%E0%A4%B0%E0%A4%82%E0%A4%A6%E0%A4%BE%E0%A4%9C%E0%A5%80",
-      "publishedAt": null
-    },
-    {
-      "topic": "sports",
-      "source": "विकिपीडिया",
-      "title": "बेसबॉल",
-      "url": "https://mr.wikipedia.org/wiki/%E0%A4%AC%E0%A5%87%E0%A4%B8%E0%A4%AC%E0%A5%89%E0%A4%B2",
       "publishedAt": null
     },
     {

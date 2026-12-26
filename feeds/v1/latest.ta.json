@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "ta",
-  "updatedAt": "2026-12-26T10:30:59Z",
+  "updatedAt": "2026-12-26T11:25:17Z",
   "items": [
     {
       "topic": "technology",
@@ -210,6 +210,17 @@
     {
       "topic": "games",
       "source": "விக்கிப்பீடியா",
+      "title": "பொம்மை",
+      "url": "https://ta.wikipedia.org/wiki/%E0%AE%AA%E0%AF%8A%E0%AE%AE%E0%AF%8D%E0%AE%AE%E0%AF%88",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e14de83f8d3de1889cfe736d.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "விக்கிப்பீடியா",
       "title": "சதுரங்கம்",
       "url": "https://ta.wikipedia.org/wiki/%E0%AE%9A%E0%AE%A4%E0%AF%81%E0%AE%B0%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%AE%E0%AF%8D",
       "publishedAt": null
@@ -219,13 +230,6 @@
       "source": "விக்கிப்பீடியா",
       "title": "சுடோக்கு",
       "url": "https://ta.wikipedia.org/wiki/%E0%AE%9A%E0%AF%81%E0%AE%9F%E0%AF%8B%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81",
-      "publishedAt": null
-    },
-    {
-      "topic": "games",
-      "source": "விக்கிப்பீடியா",
-      "title": "பொம்மை",
-      "url": "https://ta.wikipedia.org/wiki/%E0%AE%AA%E0%AF%8A%E0%AE%AE%E0%AF%8D%E0%AE%AE%E0%AF%88",
       "publishedAt": null
     },
     {
@@ -381,6 +385,17 @@
     {
       "topic": "food",
       "source": "விக்கிப்பீடியா",
+      "title": "பாலாடைக்கட்டி",
+      "url": "https://ta.wikipedia.org/wiki/%E0%AE%AA%E0%AE%BE%E0%AE%B2%E0%AE%BE%E0%AE%9F%E0%AF%88%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%BF",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "17084a278de526b3a9cb314b.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "விக்கிப்பீடியா",
       "title": "பீத்சா",
       "url": "https://ta.wikipedia.org/wiki/%E0%AE%AA%E0%AF%80%E0%AE%A4%E0%AF%8D%E0%AE%9A%E0%AE%BE",
       "publishedAt": null
@@ -390,20 +405,6 @@
       "source": "விக்கிப்பீடியா",
       "title": "நெல்",
       "url": "https://ta.wikipedia.org/wiki/%E0%AE%A8%E0%AF%86%E0%AE%B2%E0%AF%8D",
-      "publishedAt": null
-    },
-    {
-      "topic": "food",
-      "source": "விக்கிப்பீடியா",
-      "title": "பாலாடைக்கட்டி",
-      "url": "https://ta.wikipedia.org/wiki/%E0%AE%AA%E0%AE%BE%E0%AE%B2%E0%AE%BE%E0%AE%9F%E0%AF%88%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%BF",
-      "publishedAt": null
-    },
-    {
-      "topic": "culture",
-      "source": "விக்கிப்பீடியா",
-      "title": "கட்டடக்கலை",
-      "url": "https://ta.wikipedia.org/wiki/%E0%AE%95%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%9F%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%B2%E0%AF%88",
       "publishedAt": null
     },
     {
@@ -460,6 +461,13 @@
         "source": "article",
         "file": "c75b782a7aac4f0bc920a390.jpg"
       }
+    },
+    {
+      "topic": "culture",
+      "source": "விக்கிப்பீடியா",
+      "title": "கட்டடக்கலை",
+      "url": "https://ta.wikipedia.org/wiki/%E0%AE%95%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%9F%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%B2%E0%AF%88",
+      "publishedAt": null
     },
     {
       "topic": "culture",

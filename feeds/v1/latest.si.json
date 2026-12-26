@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "si",
-  "updatedAt": "2026-12-26T10:30:59Z",
+  "updatedAt": "2026-12-26T11:25:17Z",
   "items": [
     {
       "topic": "technology",
@@ -195,6 +195,17 @@
     {
       "topic": "games",
       "source": "විකිපීඩියා",
+      "title": "සෙල්ලම් බඩු",
+      "url": "https://si.wikipedia.org/wiki/%E0%B7%83%E0%B7%99%E0%B6%BD%E0%B7%8A%E0%B6%BD%E0%B6%B8%E0%B7%8A_%E0%B6%B6%E0%B6%A9%E0%B7%94",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "530a267eb636f691387031c0.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "විකිපීඩියා",
       "title": "සූදකු",
       "url": "https://si.wikipedia.org/wiki/%E0%B7%83%E0%B7%96%E0%B6%AF%E0%B6%9A%E0%B7%94",
       "publishedAt": null
@@ -219,17 +230,6 @@
       "title": "රූබික් කැටය",
       "url": "https://si.wikipedia.org/wiki/%E0%B6%BB%E0%B7%96%E0%B6%B6%E0%B7%92%E0%B6%9A%E0%B7%8A_%E0%B6%9A%E0%B7%90%E0%B6%A7%E0%B6%BA",
       "publishedAt": null
-    },
-    {
-      "topic": "games",
-      "source": "විකිපීඩියා",
-      "title": "සෙල්ලම් බඩු",
-      "url": "https://si.wikipedia.org/wiki/%E0%B7%83%E0%B7%99%E0%B6%BD%E0%B7%8A%E0%B6%BD%E0%B6%B8%E0%B7%8A_%E0%B6%B6%E0%B6%A9%E0%B7%94",
-      "publishedAt": null,
-      "preview": {
-        "source": "article",
-        "file": "530a267eb636f691387031c0.jpg"
-      }
     },
     {
       "topic": "travel",
@@ -408,6 +408,17 @@
     {
       "topic": "culture",
       "source": "විකිපීඩියා",
+      "title": "කෞතුකාගාර",
+      "url": "https://si.wikipedia.org/wiki/%E0%B6%9A%E0%B7%9E%E0%B6%AD%E0%B7%94%E0%B6%9A%E0%B7%8F%E0%B6%9C%E0%B7%8F%E0%B6%BB",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "1f899df1c2af56f89104a069.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "විකිපීඩියා",
       "title": "චිත්‍ර කලාව",
       "url": "https://si.wikipedia.org/wiki/%E0%B6%A0%E0%B7%92%E0%B6%AD%E0%B7%8A%E2%80%8D%E0%B6%BB_%E0%B6%9A%E0%B6%BD%E0%B7%8F%E0%B7%80",
       "publishedAt": null
@@ -417,13 +428,6 @@
       "source": "විකිපීඩියා",
       "title": "කලාව",
       "url": "https://si.wikipedia.org/wiki/%E0%B6%9A%E0%B6%BD%E0%B7%8F%E0%B7%80",
-      "publishedAt": null
-    },
-    {
-      "topic": "culture",
-      "source": "විකිපීඩියා",
-      "title": "කෞතුකාගාර",
-      "url": "https://si.wikipedia.org/wiki/%E0%B6%9A%E0%B7%9E%E0%B6%AD%E0%B7%94%E0%B6%9A%E0%B7%8F%E0%B6%9C%E0%B7%8F%E0%B6%BB",
       "publishedAt": null
     },
     {
@@ -665,15 +669,19 @@
     {
       "topic": "nature",
       "source": "විකිපීඩියා",
-      "title": "කොරල් පර",
-      "url": "https://si.wikipedia.org/wiki/%E0%B6%9A%E0%B7%9C%E0%B6%BB%E0%B6%BD%E0%B7%8A_%E0%B6%B4%E0%B6%BB",
-      "publishedAt": null
+      "title": "ඩොල්ෆින්",
+      "url": "https://si.wikipedia.org/wiki/%E0%B6%A9%E0%B7%9C%E0%B6%BD%E0%B7%8A%E0%B7%86%E0%B7%92%E0%B6%B1%E0%B7%8A",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ed7b7e83a6fdd3c537b66e1e.jpg"
+      }
     },
     {
       "topic": "nature",
       "source": "විකිපීඩියා",
-      "title": "ඩොල්ෆින්",
-      "url": "https://si.wikipedia.org/wiki/%E0%B6%A9%E0%B7%9C%E0%B6%BD%E0%B7%8A%E0%B7%86%E0%B7%92%E0%B6%B1%E0%B7%8A",
+      "title": "කොරල් පර",
+      "url": "https://si.wikipedia.org/wiki/%E0%B6%9A%E0%B7%9C%E0%B6%BB%E0%B6%BD%E0%B7%8A_%E0%B6%B4%E0%B6%BB",
       "publishedAt": null
     },
     {

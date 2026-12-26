@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "bg",
-  "updatedAt": "2026-12-26T10:30:59Z",
+  "updatedAt": "2026-12-26T11:25:17Z",
   "items": [
     {
       "topic": "technology",
@@ -23,6 +23,17 @@
       "preview": {
         "source": "article",
         "file": "7c7b1c9fb6217b93924e6861.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Уикипедия",
+      "title": "Фотокамера",
+      "url": "https://bg.wikipedia.org/wiki/%D0%A4%D0%BE%D1%82%D0%BE%D0%BA%D0%B0%D0%BC%D0%B5%D1%80%D0%B0",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "45453d916d0a629e0a04dcc1.jpg"
       }
     },
     {
@@ -58,13 +69,6 @@
       "source": "Уикипедия",
       "title": "Електрически двигател",
       "url": "https://bg.wikipedia.org/wiki/%D0%95%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8_%D0%B4%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%B5%D0%BB",
-      "publishedAt": null
-    },
-    {
-      "topic": "technology",
-      "source": "Уикипедия",
-      "title": "Смартфон",
-      "url": "https://bg.wikipedia.org/wiki/%D0%A1%D0%BC%D0%B0%D1%80%D1%82%D1%84%D0%BE%D0%BD",
       "publishedAt": null
     },
     {
@@ -434,6 +438,17 @@
     {
       "topic": "culture",
       "source": "Уикипедия",
+      "title": "Танц",
+      "url": "https://bg.wikipedia.org/wiki/%D0%A2%D0%B0%D0%BD%D1%86",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "d32fad043595b3937b5f8155.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Уикипедия",
       "title": "Скулптура",
       "url": "https://bg.wikipedia.org/wiki/%D0%A1%D0%BA%D1%83%D0%BB%D0%BF%D1%82%D1%83%D1%80%D0%B0",
       "publishedAt": null
@@ -450,13 +465,6 @@
       "source": "Уикипедия",
       "title": "Архитектура",
       "url": "https://bg.wikipedia.org/wiki/%D0%90%D1%80%D1%85%D0%B8%D1%82%D0%B5%D0%BA%D1%82%D1%83%D1%80%D0%B0",
-      "publishedAt": null
-    },
-    {
-      "topic": "culture",
-      "source": "Уикипедия",
-      "title": "Китара",
-      "url": "https://bg.wikipedia.org/wiki/%D0%9A%D0%B8%D1%82%D0%B0%D1%80%D0%B0",
       "publishedAt": null
     },
     {
@@ -605,23 +613,35 @@
     {
       "topic": "sports",
       "source": "Уикипедия",
-      "title": "Футбол",
-      "url": "https://bg.wikipedia.org/wiki/%D0%A4%D1%83%D1%82%D0%B1%D0%BE%D0%BB",
-      "publishedAt": null
-    },
-    {
-      "topic": "sports",
-      "source": "Уикипедия",
-      "title": "Олимпийски игри",
-      "url": "https://bg.wikipedia.org/wiki/%D0%9E%D0%BB%D0%B8%D0%BC%D0%BF%D0%B8%D0%B9%D1%81%D0%BA%D0%B8_%D0%B8%D0%B3%D1%80%D0%B8",
-      "publishedAt": null
-    },
-    {
-      "topic": "sports",
-      "source": "Уикипедия",
       "title": "Волейбол",
       "url": "https://bg.wikipedia.org/wiki/%D0%92%D0%BE%D0%BB%D0%B5%D0%B9%D0%B1%D0%BE%D0%BB",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "1f7c81fceac44f35c0e8776d.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Уикипедия",
+      "title": "Бейзбол",
+      "url": "https://bg.wikipedia.org/wiki/%D0%91%D0%B5%D0%B9%D0%B7%D0%B1%D0%BE%D0%BB",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f36fc072a7d082d9ee961882.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Уикипедия",
+      "title": "Баскетбол",
+      "url": "https://bg.wikipedia.org/wiki/%D0%91%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "4418e504e676a1dd3e559df8.jpg"
+      }
     },
     {
       "topic": "nature",

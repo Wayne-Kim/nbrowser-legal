@@ -79,18 +79,27 @@ async function readJSON(url) {
   return response.json();
 }
 
+// Keep the browser's ordered language preferences and writing systems in sync
+// with the app. Both Portuguese variants share a single reading edition.
 function chooseLanguage(catalog) {
+  const aliases = { no: 'nb', tl: 'fil', iw: 'he', in: 'id', ji: 'yi', cmn: 'zh', jw: 'jv' };
+  const scripts = {
+    pa: 'guru', sr: 'cyrl', uz: 'latn', sd: 'arab', az: 'latn', mn: 'cyrl',
+    ku: 'latn', ha: 'latn', ug: 'arab', kk: 'cyrl', tg: 'cyrl',
+  };
   for (const tag of [languages, ...(navigator.languages || [navigator.language])]) {
     if (!tag) continue;
-    const parts = tag.toLowerCase().replaceAll('_', '-').split('-');
-    let code = parts[0];
+    const [first, ...parts] = tag.trim().toLowerCase().replaceAll('_', '-').split(/-[a-z0-9]-/)[0].split('-');
+    let code = Object.hasOwn(aliases, first) ? aliases[first] : first;
+    const script = parts.find(p => /^[a-z]{4}$/.test(p));
+    const region = parts.find(p => p.length === 2);
+    if (script && Object.hasOwn(scripts, code) && scripts[code] !== script) continue;
+    if (!script && ['pa-pk','sd-in','az-ir','mn-cn','uz-af'].includes(code + '-' + region)) continue;
     if (code === 'zh' || code === 'yue') {
-      code = !parts.includes('hans') && (code === 'yue' || parts.some(p => ['hant','tw','hk','mo'].includes(p))) ? 'zh-Hant' : 'zh-Hans';
-    } else if (code === 'no') code = 'nb';
-    else if (code === 'tl') code = 'fil';
-    else if (code === 'iw') code = 'he';
-    else if (code === 'in') code = 'id';
-    else if (code === 'ji') code = 'yi';
+      const traditional = script === 'hant' || (script !== 'hans' &&
+        (code === 'yue' || ['tw','hk','mo'].includes(region)));
+      code = traditional ? 'zh-Hant' : 'zh-Hans';
+    }
     if (Object.hasOwn(catalog, code)) return code;
   }
   return 'en';
@@ -101,7 +110,7 @@ async function start() {
   const language = chooseLanguage(catalog);
   const labels = catalog[language];
   document.documentElement.lang = labels.locale;
-  document.documentElement.dir = ['ar','fa','he','ur','ps','sd','yi'].includes(language) ? 'rtl' : 'ltr';
+  document.documentElement.dir = ['ar','fa','he','ur','ps','sd','yi','ug'].includes(language) ? 'rtl' : 'ltr';
   if (language !== 'ko') document.title = labels.discover + ' | NBrowser';
   document.querySelector('h1').textContent = labels.heading || labels.discover;
   const introduction = document.querySelector('main > p');

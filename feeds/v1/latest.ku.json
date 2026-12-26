@@ -1,0 +1,739 @@
+{
+  "language": "ku",
+  "items": [
+    {
+      "topic": "technology",
+      "source": "Wîkîpediya",
+      "title": "Komputer",
+      "url": "https://ku.wikipedia.org/wiki/Komputer",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c21d6aca97f74ff632ae9eee.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wîkîpediya",
+      "title": "Elektrîk",
+      "url": "https://ku.wikipedia.org/wiki/Elektr%C3%AEk",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "100ad96a57df330ddd932f4c.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wîkîpediya",
+      "title": "Trên",
+      "url": "https://ku.wikipedia.org/wiki/Tr%C3%AAn",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "9cdb5b9003eb15691cd5f5fe.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wîkîpediya",
+      "title": "Telefon",
+      "url": "https://ku.wikipedia.org/wiki/Telefon",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "117d37cd8767ea54a93a85b3.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wîkîpediya",
+      "title": "Înternet",
+      "url": "https://ku.wikipedia.org/wiki/%C3%8Enternet",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Wîkîpediya",
+      "title": "Teknolojî",
+      "url": "https://ku.wikipedia.org/wiki/Teknoloj%C3%AE",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Wîkîpediya",
+      "title": "Radyo",
+      "url": "https://ku.wikipedia.org/wiki/Radyo",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Wîkîpediya",
+      "title": "Otomobîl",
+      "url": "https://ku.wikipedia.org/wiki/Otomob%C3%AEl",
+      "publishedAt": null
+    },
+    {
+      "topic": "science",
+      "source": "Wîkîpediya",
+      "title": "Dinya (gerstêrk)",
+      "url": "https://ku.wikipedia.org/wiki/Dinya_(gerst%C3%AArk)",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "15f3bfa58311aea6b0e74065.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wîkîpediya",
+      "title": "Berçîs",
+      "url": "https://ku.wikipedia.org/wiki/Ber%C3%A7%C3%AEs",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "547d4fdd6e25ff8118b9d227.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wîkîpediya",
+      "title": "Roj (stêrk)",
+      "url": "https://ku.wikipedia.org/wiki/Roj_(st%C3%AArk)",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "6df1b991d17a09f3e37a92ff.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wîkîpediya",
+      "title": "Saturn",
+      "url": "https://ku.wikipedia.org/wiki/Saturn",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3ebdbf512dd5dcf18a188b95.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wîkîpediya",
+      "title": "Kadiz",
+      "url": "https://ku.wikipedia.org/wiki/Kadiz",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "8309b37bd0138c1f8ef6b96a.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wîkîpediya",
+      "title": "Rakêş",
+      "url": "https://ku.wikipedia.org/wiki/Rak%C3%AA%C5%9F",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "39d51bfef853df0422916b4f.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wîkîpediya",
+      "title": "Behram (gerstêrk)",
+      "url": "https://ku.wikipedia.org/wiki/Behram_(gerst%C3%AArk)",
+      "publishedAt": null
+    },
+    {
+      "topic": "science",
+      "source": "Wîkîpediya",
+      "title": "Pergala Rojê",
+      "url": "https://ku.wikipedia.org/wiki/Pergala_Roj%C3%AA",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Wîkîpediya",
+      "title": "Sedrenc",
+      "url": "https://ku.wikipedia.org/wiki/Sedrenc",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "d3b837d34dd3fcb0b710a309.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wîkîpediya",
+      "title": "Qumar",
+      "url": "https://ku.wikipedia.org/wiki/Qumar",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "1fb2d745f8c0de8a97cec130.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wîkîpediya",
+      "title": "Go (lîstik)",
+      "url": "https://ku.wikipedia.org/wiki/Go_(l%C3%AEstik)",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "0b97ea2df107c95d3de0d332.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wîkîpediya",
+      "title": "Leyzok",
+      "url": "https://ku.wikipedia.org/wiki/Leyzok",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "eb5604542a14de0c406a422d.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wîkîpediya",
+      "title": "Veşartok",
+      "url": "https://ku.wikipedia.org/wiki/Ve%C5%9Fartok",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "4f435b443615bef9a6ecc2b7.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wîkîpediya",
+      "title": "Lîstik",
+      "url": "https://ku.wikipedia.org/wiki/L%C3%AEstik",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "0ac87812d36bcd8e749f2c22.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wîkîpediya",
+      "title": "Lîstika vîdyoyê",
+      "url": "https://ku.wikipedia.org/wiki/L%C3%AEstika_v%C3%AEdyoy%C3%AA",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "99186d56aa9b1b4a3ff4ee9f.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wîkîpediya",
+      "title": "Guleş",
+      "url": "https://ku.wikipedia.org/wiki/Gule%C5%9F",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "99babb1a756a65e71c1e08c2.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wîkîpediya",
+      "title": "Afrîka",
+      "url": "https://ku.wikipedia.org/wiki/Afr%C3%AEka",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "8a49bf4afb9e538420789fc3.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wîkîpediya",
+      "title": "Parîs",
+      "url": "https://ku.wikipedia.org/wiki/Par%C3%AEs",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a41234a7f01677df74a1cd73.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wîkîpediya",
+      "title": "Çiyayê Fuji",
+      "url": "https://ku.wikipedia.org/wiki/%C3%87iyay%C3%AA_Fuji",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "022a49a616fc35770f2c773b.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wîkîpediya",
+      "title": "Pekîn",
+      "url": "https://ku.wikipedia.org/wiki/Pek%C3%AEn",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e447dd2eb3e2e44393a3d022.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wîkîpediya",
+      "title": "Madrîd",
+      "url": "https://ku.wikipedia.org/wiki/Madr%C3%AEd",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "9343f199fc2950be6937b9e0.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wîkîpediya",
+      "title": "Angkor Wat",
+      "url": "https://ku.wikipedia.org/wiki/Angkor_Wat",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "7fa66197f3d028e14201a0ec.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wîkîpediya",
+      "title": "Kolezyûm",
+      "url": "https://ku.wikipedia.org/wiki/Kolezy%C3%BBm",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "2b8c70c543f74f106e3685d3.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wîkîpediya",
+      "title": "Machu Picchu",
+      "url": "https://ku.wikipedia.org/wiki/Machu_Picchu",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3d576e9a83890d2ca1e00ae4.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wîkîpediya",
+      "title": "Şîr",
+      "url": "https://ku.wikipedia.org/wiki/%C5%9E%C3%AEr",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "05aa68936836036ea4df954c.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wîkîpediya",
+      "title": "Xwê",
+      "url": "https://ku.wikipedia.org/wiki/Xw%C3%AA",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "bdc87b6b8fb9244a08048387.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wîkîpediya",
+      "title": "Şorbe",
+      "url": "https://ku.wikipedia.org/wiki/%C5%9Eorbe",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "8785a6ba20a5eb8ea38258f9.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wîkîpediya",
+      "title": "Meqarne",
+      "url": "https://ku.wikipedia.org/wiki/Meqarne",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "Wîkîpediya",
+      "title": "Hingiv",
+      "url": "https://ku.wikipedia.org/wiki/Hingiv",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "Wîkîpediya",
+      "title": "Çay (vexwarin)",
+      "url": "https://ku.wikipedia.org/wiki/%C3%87ay_(vexwarin)",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "Wîkîpediya",
+      "title": "Bestenî",
+      "url": "https://ku.wikipedia.org/wiki/Besten%C3%AE",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "Wîkîpediya",
+      "title": "Kartol",
+      "url": "https://ku.wikipedia.org/wiki/Kartol",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Wîkîpediya",
+      "title": "Şano",
+      "url": "https://ku.wikipedia.org/wiki/%C5%9Eano",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "baf1fdabb389550a20a57e0f.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wîkîpediya",
+      "title": "Avahîsazî",
+      "url": "https://ku.wikipedia.org/wiki/Avah%C3%AEsaz%C3%AE",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "235c50b325ee99150ba721cb.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wîkîpediya",
+      "title": "Huner",
+      "url": "https://ku.wikipedia.org/wiki/Huner",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c140dc64866dafe996195cfd.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wîkîpediya",
+      "title": "Muzîk",
+      "url": "https://ku.wikipedia.org/wiki/Muz%C3%AEk",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "271802d5add39a4def4a5288.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wîkîpediya",
+      "title": "Senfonî",
+      "url": "https://ku.wikipedia.org/wiki/Senfon%C3%AE",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "73581f3a049a91831d7d14ab.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wîkîpediya",
+      "title": "Nîgar",
+      "url": "https://ku.wikipedia.org/wiki/N%C3%AEgar",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "7527038f73b90b930479c32f.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wîkîpediya",
+      "title": "Dans",
+      "url": "https://ku.wikipedia.org/wiki/Dans",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "0721e131c4fced312d697da5.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wîkîpediya",
+      "title": "Piyano",
+      "url": "https://ku.wikipedia.org/wiki/Piyano",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "de7364c6ec4036be4a86daaf.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wîkîpediya",
+      "title": "Don Kîşot",
+      "url": "https://ku.wikipedia.org/wiki/Don_K%C3%AE%C5%9Fot",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "9d52096943433641f4ba528c.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wîkîpediya",
+      "title": "William Shakespeare",
+      "url": "https://ku.wikipedia.org/wiki/William_Shakespeare",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b41735d1ca926490b74dd882.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wîkîpediya",
+      "title": "Mîrzayê Biçûk",
+      "url": "https://ku.wikipedia.org/wiki/M%C3%AErzay%C3%AA_Bi%C3%A7%C3%BBk",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "6a7eacf6217f4c381ac23002.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wîkîpediya",
+      "title": "Hezar û yek şev",
+      "url": "https://ku.wikipedia.org/wiki/Hezar_%C3%BB_yek_%C5%9Fev",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "74df054fc50bb5f853966cda.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wîkîpediya",
+      "title": "Hamlet",
+      "url": "https://ku.wikipedia.org/wiki/Hamlet",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f4ce48eb89fa7c7b15045be7.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wîkîpediya",
+      "title": "Mahabharata",
+      "url": "https://ku.wikipedia.org/wiki/Mahabharata",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f73a243293d9dd25ae33bd76.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wîkîpediya",
+      "title": "Çapkirin",
+      "url": "https://ku.wikipedia.org/wiki/%C3%87apkirin",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "dce6e1d706d8f4b819801b86.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wîkîpediya",
+      "title": "Alfabe",
+      "url": "https://ku.wikipedia.org/wiki/Alfabe",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "6582d17c690992e29d60cdb6.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wîkîpediya",
+      "title": "Kasa Cîhanî ya FIFA",
+      "url": "https://ku.wikipedia.org/wiki/Kasa_C%C3%AEhan%C3%AE_ya_FIFA",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "15f01efa03a27b1c388041cf.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wîkîpediya",
+      "title": "Krîket",
+      "url": "https://ku.wikipedia.org/wiki/Kr%C3%AEket",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ec4f57a67c4bb992057fe4b8.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wîkîpediya",
+      "title": "Basketbol",
+      "url": "https://ku.wikipedia.org/wiki/Basketbol",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "4418e504e676a1dd3e559df8.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wîkîpediya",
+      "title": "Cristiano Ronaldo",
+      "url": "https://ku.wikipedia.org/wiki/Cristiano_Ronaldo",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "112d587488e8d6e317f79d91.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wîkîpediya",
+      "title": "Tenîsa sermaseyê",
+      "url": "https://ku.wikipedia.org/wiki/Ten%C3%AEsa_sermasey%C3%AA",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "2591d05f914149b4baae06c1.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wîkîpediya",
+      "title": "Rev",
+      "url": "https://ku.wikipedia.org/wiki/Rev",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "efddc23ccd2ab0728ce6a2de.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wîkîpediya",
+      "title": "Tenîs",
+      "url": "https://ku.wikipedia.org/wiki/Ten%C3%AEs",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "80762af64317f561b53cd4f8.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wîkîpediya",
+      "title": "Melevanî",
+      "url": "https://ku.wikipedia.org/wiki/Melevan%C3%AE",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Wîkîpediya",
+      "title": "Kûçik",
+      "url": "https://ku.wikipedia.org/wiki/K%C3%BB%C3%A7ik",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "d21783a816a573f6569f0c82.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wîkîpediya",
+      "title": "Şêr",
+      "url": "https://ku.wikipedia.org/wiki/%C5%9E%C3%AAr",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "51c67dd2637eae894d82286d.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wîkîpediya",
+      "title": "Piling (Panthera tigris)",
+      "url": "https://ku.wikipedia.org/wiki/Piling_(Panthera_tigris)",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "38b5d82983fbe6ede074d747.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wîkîpediya",
+      "title": "Riwek",
+      "url": "https://ku.wikipedia.org/wiki/Riwek",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "41a64e1288e1c6bdfe3bce72.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wîkîpediya",
+      "title": "Delfîn",
+      "url": "https://ku.wikipedia.org/wiki/Delf%C3%AEn",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "2e381781c7a2642b2d83f2bb.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wîkîpediya",
+      "title": "Kulîlk",
+      "url": "https://ku.wikipedia.org/wiki/Kul%C3%AElk",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Wîkîpediya",
+      "title": "Gur",
+      "url": "https://ku.wikipedia.org/wiki/Gur",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Wîkîpediya",
+      "title": "Masî",
+      "url": "https://ku.wikipedia.org/wiki/Mas%C3%AE",
+      "publishedAt": null
+    }
+  ],
+  "version": 1,
+  "updatedAt": "2026-12-26T11:25:17Z"
+}

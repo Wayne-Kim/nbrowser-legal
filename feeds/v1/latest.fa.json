@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "fa",
-  "updatedAt": "2026-12-26T10:30:59Z",
+  "updatedAt": "2026-12-26T11:25:17Z",
   "items": [
     {
       "topic": "technology",
@@ -214,30 +214,46 @@
     {
       "topic": "games",
       "source": "ویکی‌پدیا",
-      "title": "شطرنج",
-      "url": "https://fa.wikipedia.org/wiki/%D8%B4%D8%B7%D8%B1%D9%86%D8%AC",
-      "publishedAt": null
-    },
-    {
-      "topic": "games",
-      "source": "ویکی‌پدیا",
       "title": "اسباب‌بازی",
       "url": "https://fa.wikipedia.org/wiki/%D8%A7%D8%B3%D8%A8%D8%A7%D8%A8%E2%80%8C%D8%A8%D8%A7%D8%B2%DB%8C",
-      "publishedAt": null
-    },
-    {
-      "topic": "games",
-      "source": "ویکی‌پدیا",
-      "title": "مکعب روبیک",
-      "url": "https://fa.wikipedia.org/wiki/%D9%85%DA%A9%D8%B9%D8%A8_%D8%B1%D9%88%D8%A8%DB%8C%DA%A9",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "80b0cdef703f7153f097a2ce.jpg"
+      }
     },
     {
       "topic": "games",
       "source": "ویکی‌پدیا",
       "title": "تخته نرد",
       "url": "https://fa.wikipedia.org/wiki/%D8%AA%D8%AE%D8%AA%D9%87_%D9%86%D8%B1%D8%AF",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c358ed8aad761c183908c0f0.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "ویکی‌پدیا",
+      "title": "بازی ورق",
+      "url": "https://fa.wikipedia.org/wiki/%D8%A8%D8%A7%D8%B2%DB%8C_%D9%88%D8%B1%D9%82",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "5f4d286c585aaeaf0af35878.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "ویکی‌پدیا",
+      "title": "تاس (وسیله بازی)",
+      "url": "https://fa.wikipedia.org/wiki/%D8%AA%D8%A7%D8%B3_(%D9%88%D8%B3%DB%8C%D9%84%D9%87_%D8%A8%D8%A7%D8%B2%DB%8C)",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "98729621b22e8ba2cffe9299.jpg"
+      }
     },
     {
       "topic": "travel",
@@ -484,15 +500,19 @@
     {
       "topic": "culture",
       "source": "ویکی‌پدیا",
-      "title": "تئاتر",
-      "url": "https://fa.wikipedia.org/wiki/%D8%AA%D8%A6%D8%A7%D8%AA%D8%B1",
-      "publishedAt": null
+      "title": "خوشنویسی",
+      "url": "https://fa.wikipedia.org/wiki/%D8%AE%D9%88%D8%B4%D9%86%D9%88%DB%8C%D8%B3%DB%8C",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "af18a1aa590c6cad614243d5.jpg"
+      }
     },
     {
       "topic": "culture",
       "source": "ویکی‌پدیا",
-      "title": "معماری",
-      "url": "https://fa.wikipedia.org/wiki/%D9%85%D8%B9%D9%85%D8%A7%D8%B1%DB%8C",
+      "title": "تئاتر",
+      "url": "https://fa.wikipedia.org/wiki/%D8%AA%D8%A6%D8%A7%D8%AA%D8%B1",
       "publishedAt": null
     },
     {
@@ -542,13 +562,6 @@
     {
       "topic": "books",
       "source": "ویکی‌پدیا",
-      "title": "شعر",
-      "url": "https://fa.wikipedia.org/wiki/%D8%B4%D8%B9%D8%B1",
-      "publishedAt": null
-    },
-    {
-      "topic": "books",
-      "source": "ویکی‌پدیا",
       "title": "هملت",
       "url": "https://fa.wikipedia.org/wiki/%D9%87%D9%85%D9%84%D8%AA",
       "publishedAt": null,
@@ -578,6 +591,13 @@
         "source": "article",
         "file": "e19446970167d945e3aef1b2.jpg"
       }
+    },
+    {
+      "topic": "books",
+      "source": "ویکی‌پدیا",
+      "title": "شعر",
+      "url": "https://fa.wikipedia.org/wiki/%D8%B4%D8%B9%D8%B1",
+      "publishedAt": null
     },
     {
       "topic": "sports",

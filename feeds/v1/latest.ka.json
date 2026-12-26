@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "ka",
-  "updatedAt": "2026-12-26T10:30:59Z",
+  "updatedAt": "2026-12-26T11:25:17Z",
   "items": [
     {
       "topic": "technology",
@@ -30,7 +30,22 @@
       "source": "ვიკიპედია",
       "title": "სმარტფონი",
       "url": "https://ka.wikipedia.org/wiki/%E1%83%A1%E1%83%9B%E1%83%90%E1%83%A0%E1%83%A2%E1%83%A4%E1%83%9D%E1%83%9C%E1%83%98",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "1ab9bbd994fa1ab259e1f86e.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "ვიკიპედია",
+      "title": "ტელეფონი",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%A2%E1%83%94%E1%83%9A%E1%83%94%E1%83%A4%E1%83%9D%E1%83%9C%E1%83%98",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c2eb5bf7a2c910cfa3d3fc2d.jpg"
+      }
     },
     {
       "topic": "technology",
@@ -58,13 +73,6 @@
       "source": "ვიკიპედია",
       "title": "მიკროსკოპი",
       "url": "https://ka.wikipedia.org/wiki/%E1%83%9B%E1%83%98%E1%83%99%E1%83%A0%E1%83%9D%E1%83%A1%E1%83%99%E1%83%9D%E1%83%9E%E1%83%98",
-      "publishedAt": null
-    },
-    {
-      "topic": "technology",
-      "source": "ვიკიპედია",
-      "title": "ფოტოელემენტი",
-      "url": "https://ka.wikipedia.org/wiki/%E1%83%A4%E1%83%9D%E1%83%A2%E1%83%9D%E1%83%94%E1%83%9A%E1%83%94%E1%83%9B%E1%83%94%E1%83%9C%E1%83%A2%E1%83%98",
       "publishedAt": null
     },
     {
@@ -202,6 +210,17 @@
     {
       "topic": "games",
       "source": "ვიკიპედია",
+      "title": "ფრანი",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%A4%E1%83%A0%E1%83%90%E1%83%9C%E1%83%98",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "703baf5a34a7834979086b95.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "ვიკიპედია",
       "title": "ვიდეო თამაში",
       "url": "https://ka.wikipedia.org/wiki/%E1%83%95%E1%83%98%E1%83%93%E1%83%94%E1%83%9D_%E1%83%97%E1%83%90%E1%83%9B%E1%83%90%E1%83%A8%E1%83%98",
       "publishedAt": null
@@ -218,13 +237,6 @@
       "source": "ვიკიპედია",
       "title": "ბანქო",
       "url": "https://ka.wikipedia.org/wiki/%E1%83%91%E1%83%90%E1%83%9C%E1%83%A5%E1%83%9D",
-      "publishedAt": null
-    },
-    {
-      "topic": "games",
-      "source": "ვიკიპედია",
-      "title": "სამაგიდო თამაში",
-      "url": "https://ka.wikipedia.org/wiki/%E1%83%A1%E1%83%90%E1%83%9B%E1%83%90%E1%83%92%E1%83%98%E1%83%93%E1%83%9D_%E1%83%97%E1%83%90%E1%83%9B%E1%83%90%E1%83%A8%E1%83%98",
       "publishedAt": null
     },
     {
@@ -602,6 +614,28 @@
     {
       "topic": "sports",
       "source": "ვიკიპედია",
+      "title": "ფრენბურთი",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%A4%E1%83%A0%E1%83%94%E1%83%9C%E1%83%91%E1%83%A3%E1%83%A0%E1%83%97%E1%83%98",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "1f7c81fceac44f35c0e8776d.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "ვიკიპედია",
+      "title": "ჩოგბურთი",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%A9%E1%83%9D%E1%83%92%E1%83%91%E1%83%A3%E1%83%A0%E1%83%97%E1%83%98",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "aa008a225e8846a7c70ccd96.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "ვიკიპედია",
       "title": "ბადმინტონი",
       "url": "https://ka.wikipedia.org/wiki/%E1%83%91%E1%83%90%E1%83%93%E1%83%9B%E1%83%98%E1%83%9C%E1%83%A2%E1%83%9D%E1%83%9C%E1%83%98",
       "publishedAt": null
@@ -609,22 +643,8 @@
     {
       "topic": "sports",
       "source": "ვიკიპედია",
-      "title": "ფრენბურთი",
-      "url": "https://ka.wikipedia.org/wiki/%E1%83%A4%E1%83%A0%E1%83%94%E1%83%9C%E1%83%91%E1%83%A3%E1%83%A0%E1%83%97%E1%83%98",
-      "publishedAt": null
-    },
-    {
-      "topic": "sports",
-      "source": "ვიკიპედია",
       "title": "კალათბურთი",
       "url": "https://ka.wikipedia.org/wiki/%E1%83%99%E1%83%90%E1%83%9A%E1%83%90%E1%83%97%E1%83%91%E1%83%A3%E1%83%A0%E1%83%97%E1%83%98",
-      "publishedAt": null
-    },
-    {
-      "topic": "sports",
-      "source": "ვიკიპედია",
-      "title": "კრივი",
-      "url": "https://ka.wikipedia.org/wiki/%E1%83%99%E1%83%A0%E1%83%98%E1%83%95%E1%83%98",
       "publishedAt": null
     },
     {
@@ -663,6 +683,17 @@
     {
       "topic": "nature",
       "source": "ვიკიპედია",
+      "title": "კოლიბრები",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%99%E1%83%9D%E1%83%9A%E1%83%98%E1%83%91%E1%83%A0%E1%83%94%E1%83%91%E1%83%98",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "34d110a3241c4c4a013a96e0.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "ვიკიპედია",
       "title": "ვეფხვი",
       "url": "https://ka.wikipedia.org/wiki/%E1%83%95%E1%83%94%E1%83%A4%E1%83%AE%E1%83%95%E1%83%98",
       "publishedAt": null
@@ -686,13 +717,6 @@
       "source": "ვიკიპედია",
       "title": "ჩანჩქერი",
       "url": "https://ka.wikipedia.org/wiki/%E1%83%A9%E1%83%90%E1%83%9C%E1%83%A9%E1%83%A5%E1%83%94%E1%83%A0%E1%83%98",
-      "publishedAt": null
-    },
-    {
-      "topic": "nature",
-      "source": "ვიკიპედია",
-      "title": "ჯადვარისებრნი",
-      "url": "https://ka.wikipedia.org/wiki/%E1%83%AF%E1%83%90%E1%83%93%E1%83%95%E1%83%90%E1%83%A0%E1%83%98%E1%83%A1%E1%83%94%E1%83%91%E1%83%A0%E1%83%9C%E1%83%98",
       "publishedAt": null
     }
   ]

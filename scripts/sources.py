@@ -76,6 +76,10 @@ SUPPLEMENTS = {
         source('technology', 'ギズモード・ジャパン', 'https://www.gizmodo.jp/index.xml'),
         source('science', 'MITテクノロジーレビュー', 'https://www.technologyreview.jp/feed/'),
         source('games', 'PlayStation.Blog 日本', 'https://blog.ja.playstation.com/feed/'),
+        source('books', '本の話', 'https://books.bunshun.jp/list/feed/rss'),
+        source('culture', 'CINRA', 'https://www.cinra.net/feed'),
+        source('travel', 'TRiP EDiTOR', 'https://tripeditor.com/feed'),
+        source('food', 'オレンジページ', 'https://www.orangepage.net/feed/'),
         source('sports', 'NHK', 'https://www.nhk.or.jp/rss/news/cat7.xml', 'news.web.nhk'),
     ),
     'zh-Hans': (
@@ -122,6 +126,41 @@ SUPPLEMENTS = {
         source('games', 'PlayStation.Blog Brasil', 'https://blog.br.playstation.com/feed/'),
         source('nature', 'Mongabay', 'https://brasil.mongabay.com/feed/'),
     ),
+    'ar': (
+        source('technology', 'عالم التقنية', 'https://www.tech-wd.com/wd/feed/'),
+        source('sports', 'فرانس 24', 'https://www.france24.com/ar/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/rss'),
+        source('culture', 'فرانس 24', 'https://www.france24.com/ar/%D8%AB%D9%82%D8%A7%D9%81%D8%A9/rss'),
+    ),
+    'he': (
+        source('technology', 'ynet דיגיטל', 'https://www.ynet.co.il/Integration/StoryRss544.xml'),
+        source('culture', 'ynet תרבות', 'https://www.ynet.co.il/Integration/StoryRss538.xml'),
+        source('sports', 'ynet ספורט', 'https://www.ynet.co.il/Integration/StoryRss3.xml'),
+    ),
+    'ru': (
+        source('technology', 'iXBT', 'https://www.ixbt.com/export/news.rss'),
+        source('games', 'StopGame', 'https://stopgame.ru/rss/rss_news.xml'),
+        source('games', 'Игромания', 'https://www.igromania.ru/rss/rss_news.xml'),
+    ),
+    'tr': (
+        source('technology', 'Teknoblog', 'https://www.teknoblog.com/feed/'),
+        source('food', 'Nefis Yemek Tarifleri', 'https://www.nefisyemektarifleri.com/feed/'),
+        source('sports', 'TRT Haber', 'https://www.trthaber.com/spor_articles.rss'),
+        source('culture', 'TRT Haber', 'https://www.trthaber.com/kultur_sanat_articles.rss'),
+        source('science', 'TRT Haber', 'https://www.trthaber.com/bilim_teknoloji_articles.rss'),
+    ),
+    'th': (
+        source('technology', 'THE STANDARD', 'https://thestandard.co/category/tech/feed/'),
+        source('science', 'THE STANDARD', 'https://thestandard.co/category/news/science/feed/'),
+        source('sports', 'มติชน', 'https://www.matichon.co.th/sport/feed'),
+        source('games', 'GamingDose', 'https://www.gamingdose.com/feed/'),
+    ),
+    'vi': (
+        source('technology', 'Tuổi Trẻ', 'https://tuoitre.vn/rss/cong-nghe.rss'),
+        source('science', 'Tuổi Trẻ', 'https://tuoitre.vn/rss/khoa-hoc.rss'),
+        source('sports', 'Tuổi Trẻ', 'https://tuoitre.vn/rss/the-thao.rss'),
+        source('travel', 'Tuổi Trẻ', 'https://tuoitre.vn/rss/du-lich.rss'),
+        source('culture', 'Tuổi Trẻ', 'https://tuoitre.vn/rss/van-hoa.rss'),
+    ),
     'hi': (source('nature', 'मोंगाबे', 'https://hindi.mongabay.com/feed/'),),
     'id': (source('nature', 'Mongabay Indonesia', 'https://mongabay.co.id/feed/'),),
 }
@@ -139,6 +178,9 @@ MONTHS = {
 
 
 def publication_date(value, language):
+    if language == 'vi' and '/' in value:
+        local = datetime.strptime(' '.join(value.split()), '%m/%d/%Y %I:%M:%S %p')
+        return local.replace(tzinfo=timezone(timedelta(hours=7)))
     if re.match(r'^\d{4}-\d{2}-\d{2}', value):
         date = datetime.fromisoformat(value)
         if date.tzinfo is None and language == 'ko':
@@ -194,8 +236,9 @@ def matches_language(title, language):
         return bool(re.search('[ぁ-んァ-ヶ]', title))
     if language in {'zh-Hans', 'zh-Hant'}:
         return bool(re.search('[一-鿿]', title)) and not re.search('[ぁ-んァ-ヶ]', title)
-    if language == 'hi':
-        return bool(re.search('[ऀ-ॿ]', title))
+    scripts = {'hi': '[ऀ-ॿ]', 'ar': '[ء-ي]', 'he': '[א-ת]', 'ru': '[А-Яа-яёЁ]', 'th': '[ก-๛]'}
+    if language in scripts:
+        return len(re.findall(scripts[language], title)) >= 2
     return language in PUBLISHERS and bool(re.search('[a-zA-ZÀ-ž]', title))
 
 
@@ -205,6 +248,9 @@ def headline(text, topic, language):
     if not matches_language(title, language) or re.search(r'<[^>]+>|삭제\s*요청', title):
         return None
     if re.search(r'^\[(인사|부고|조간브리핑|게시판|연합뉴스[^\]]*|[^\]]*(?:전적|순위|일정))\]|^Lit Hub Daily:', title):
+        return None
+    if language == 'ja' and topic == 'food' and not re.search(
+            r'おかず|料理|レシピ|飯|肉|野菜|食べ|焼き|炒め|煮|揚げ|ケーキ|スープ|パン|お菓子|鍋|サラダ|調理|作り方', title):
         return None
     if language == 'ko' and topic == 'culture' and not re.search(
             r'문화|공연|축제|연극|뮤지컬|미술|전시|예술|문학|음악|음반|음원|가요|영화|드라마|방송|'

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "ms",
-  "updatedAt": "2026-12-26T10:30:59Z",
+  "updatedAt": "2026-12-26T11:25:17Z",
   "items": [
     {
       "topic": "technology",
@@ -39,6 +39,28 @@
     {
       "topic": "technology",
       "source": "Wikipedia",
+      "title": "Internet",
+      "url": "https://ms.wikipedia.org/wiki/Internet",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "5d9c4112225b3a958ee88878.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Robot",
+      "url": "https://ms.wikipedia.org/wiki/Robot",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "5abc64ede43f7e3119d041cd.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
       "title": "Teleskop",
       "url": "https://ms.wikipedia.org/wiki/Teleskop",
       "publishedAt": null
@@ -55,20 +77,6 @@
       "source": "Wikipedia",
       "title": "Komputer",
       "url": "https://ms.wikipedia.org/wiki/Komputer",
-      "publishedAt": null
-    },
-    {
-      "topic": "technology",
-      "source": "Wikipedia",
-      "title": "Motor elektrik",
-      "url": "https://ms.wikipedia.org/wiki/Motor_elektrik",
-      "publishedAt": null
-    },
-    {
-      "topic": "technology",
-      "source": "Wikipedia",
-      "title": "Basikal",
-      "url": "https://ms.wikipedia.org/wiki/Basikal",
       "publishedAt": null
     },
     {
@@ -129,6 +137,17 @@
     {
       "topic": "science",
       "source": "Wikipedia",
+      "title": "Musytari",
+      "url": "https://ms.wikipedia.org/wiki/Musytari",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "5c118b6b25d522b58735b30e.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
       "title": "Sistem Suria",
       "url": "https://ms.wikipedia.org/wiki/Sistem_Suria",
       "publishedAt": null
@@ -138,13 +157,6 @@
       "source": "Wikipedia",
       "title": "Bulan",
       "url": "https://ms.wikipedia.org/wiki/Bulan",
-      "publishedAt": null
-    },
-    {
-      "topic": "science",
-      "source": "Wikipedia",
-      "title": "Gerhana matahari",
-      "url": "https://ms.wikipedia.org/wiki/Gerhana_matahari",
       "publishedAt": null
     },
     {
@@ -183,15 +195,19 @@
     {
       "topic": "games",
       "source": "Wikipedia",
-      "title": "Sudoku",
-      "url": "https://ms.wikipedia.org/wiki/Sudoku",
-      "publishedAt": null
+      "title": "Dadu",
+      "url": "https://ms.wikipedia.org/wiki/Dadu",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "98729621b22e8ba2cffe9299.jpg"
+      }
     },
     {
       "topic": "games",
       "source": "Wikipedia",
-      "title": "Dadu",
-      "url": "https://ms.wikipedia.org/wiki/Dadu",
+      "title": "Sudoku",
+      "url": "https://ms.wikipedia.org/wiki/Sudoku",
       "publishedAt": null
     },
     {
@@ -419,6 +435,17 @@
     {
       "topic": "culture",
       "source": "Wikipedia",
+      "title": "Muzium",
+      "url": "https://ms.wikipedia.org/wiki/Muzium",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e49a3f0a93b8ccc3c136317f.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
       "title": "Gitar",
       "url": "https://ms.wikipedia.org/wiki/Gitar",
       "publishedAt": null
@@ -428,13 +455,6 @@
       "source": "Wikipedia",
       "title": "Seni",
       "url": "https://ms.wikipedia.org/wiki/Seni",
-      "publishedAt": null
-    },
-    {
-      "topic": "culture",
-      "source": "Wikipedia",
-      "title": "Muzium",
-      "url": "https://ms.wikipedia.org/wiki/Muzium",
       "publishedAt": null
     },
     {

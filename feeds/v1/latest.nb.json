@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "nb",
-  "updatedAt": "2026-12-26T10:30:59Z",
+  "updatedAt": "2026-12-26T11:25:17Z",
   "items": [
     {
       "topic": "technology",
@@ -19,7 +19,33 @@
       "source": "Wikipedia",
       "title": "Elektrisk motor",
       "url": "https://no.wikipedia.org/wiki/Elektrisk_motor",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c3b5c358376c1bbbdf0a2df3.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Teleskop",
+      "url": "https://no.wikipedia.org/wiki/Teleskop",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "34d584609676eebd090e7fc8.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Romskip",
+      "url": "https://no.wikipedia.org/wiki/Romskip",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "da03c80d5a7c5836281ba68c.jpg"
+      }
     },
     {
       "topic": "technology",
@@ -47,20 +73,6 @@
       "source": "Wikipedia",
       "title": "Telefon",
       "url": "https://no.wikipedia.org/wiki/Telefon",
-      "publishedAt": null
-    },
-    {
-      "topic": "technology",
-      "source": "Wikipedia",
-      "title": "Datamaskin",
-      "url": "https://no.wikipedia.org/wiki/Datamaskin",
-      "publishedAt": null
-    },
-    {
-      "topic": "technology",
-      "source": "Wikipedia",
-      "title": "Luftfartøy",
-      "url": "https://no.wikipedia.org/wiki/Luftfart%C3%B8y",
       "publishedAt": null
     },
     {
@@ -267,15 +279,19 @@
     {
       "topic": "travel",
       "source": "Wikipedia",
-      "title": "Paris",
-      "url": "https://no.wikipedia.org/wiki/Paris",
-      "publishedAt": null
+      "title": "Mount Everest",
+      "url": "https://no.wikipedia.org/wiki/Mount_Everest",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "4a1b6d58590205855d9c25b3.jpg"
+      }
     },
     {
       "topic": "travel",
       "source": "Wikipedia",
-      "title": "Mount Everest",
-      "url": "https://no.wikipedia.org/wiki/Mount_Everest",
+      "title": "Paris",
+      "url": "https://no.wikipedia.org/wiki/Paris",
       "publishedAt": null
     },
     {
@@ -415,6 +431,17 @@
     {
       "topic": "culture",
       "source": "Wikipedia",
+      "title": "Kalligrafi",
+      "url": "https://no.wikipedia.org/wiki/Kalligrafi",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "aa76a10226aa9b5485f4de56.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
       "title": "Opera",
       "url": "https://no.wikipedia.org/wiki/Opera",
       "publishedAt": null
@@ -438,13 +465,6 @@
       "source": "Wikipedia",
       "title": "Musikk",
       "url": "https://no.wikipedia.org/wiki/Musikk",
-      "publishedAt": null
-    },
-    {
-      "topic": "culture",
-      "source": "Wikipedia",
-      "title": "Arkitektur",
-      "url": "https://no.wikipedia.org/wiki/Arkitektur",
       "publishedAt": null
     },
     {
@@ -549,6 +569,39 @@
     {
       "topic": "sports",
       "source": "Wikipedia",
+      "title": "Boksing",
+      "url": "https://no.wikipedia.org/wiki/Boksing",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "224fc5dc50f5bb9f4b913354.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Badminton",
+      "url": "https://no.wikipedia.org/wiki/Badminton",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "374589f67c057e0783d0af6e.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Løping",
+      "url": "https://no.wikipedia.org/wiki/L%C3%B8ping",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "1e7bfe042600ba82023a74ff.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
       "title": "Olympiske leker",
       "url": "https://no.wikipedia.org/wiki/Olympiske_leker",
       "publishedAt": null
@@ -572,27 +625,6 @@
       "source": "Wikipedia",
       "title": "Tennis",
       "url": "https://no.wikipedia.org/wiki/Tennis",
-      "publishedAt": null
-    },
-    {
-      "topic": "sports",
-      "source": "Wikipedia",
-      "title": "Volleyball",
-      "url": "https://no.wikipedia.org/wiki/Volleyball",
-      "publishedAt": null
-    },
-    {
-      "topic": "sports",
-      "source": "Wikipedia",
-      "title": "Sykling",
-      "url": "https://no.wikipedia.org/wiki/Sykling",
-      "publishedAt": null
-    },
-    {
-      "topic": "sports",
-      "source": "Wikipedia",
-      "title": "Boksing",
-      "url": "https://no.wikipedia.org/wiki/Boksing",
       "publishedAt": null
     },
     {

@@ -1,8 +1,41 @@
 {
   "version": 1,
   "language": "ur",
-  "updatedAt": "2026-12-26T10:30:59Z",
+  "updatedAt": "2026-12-26T11:25:17Z",
   "items": [
+    {
+      "topic": "technology",
+      "source": "ویکیپیڈیا",
+      "title": "ہوائی جہاز",
+      "url": "https://ur.wikipedia.org/wiki/%DB%81%D9%88%D8%A7%D8%A6%DB%8C_%D8%AC%DB%81%D8%A7%D8%B2",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "33a8ab69b42bb6202e1004f0.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "ویکیپیڈیا",
+      "title": "خرد بین",
+      "url": "https://ur.wikipedia.org/wiki/%D8%AE%D8%B1%D8%AF_%D8%A8%DB%8C%D9%86",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "8cfc80a0642477fece3c8727.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "ویکیپیڈیا",
+      "title": "اسمارٹ فون",
+      "url": "https://ur.wikipedia.org/wiki/%D8%A7%D8%B3%D9%85%D8%A7%D8%B1%D9%B9_%D9%81%D9%88%D9%86",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "db4ea7d3ea88c9dbc4baeb4c.jpg"
+      }
+    },
     {
       "topic": "technology",
       "source": "ویکیپیڈیا",
@@ -36,27 +69,6 @@
       "source": "ویکیپیڈیا",
       "title": "کیمرا",
       "url": "https://ur.wikipedia.org/wiki/%DA%A9%DB%8C%D9%85%D8%B1%D8%A7",
-      "publishedAt": null
-    },
-    {
-      "topic": "technology",
-      "source": "ویکیپیڈیا",
-      "title": "ہوائی جہاز",
-      "url": "https://ur.wikipedia.org/wiki/%DB%81%D9%88%D8%A7%D8%A6%DB%8C_%D8%AC%DB%81%D8%A7%D8%B2",
-      "publishedAt": null
-    },
-    {
-      "topic": "technology",
-      "source": "ویکیپیڈیا",
-      "title": "ریل نقل و حمل",
-      "url": "https://ur.wikipedia.org/wiki/%D8%B1%DB%8C%D9%84_%D9%86%D9%82%D9%84_%D9%88_%D8%AD%D9%85%D9%84",
-      "publishedAt": null
-    },
-    {
-      "topic": "technology",
-      "source": "ویکیپیڈیا",
-      "title": "شمسی خلیہ",
-      "url": "https://ur.wikipedia.org/wiki/%D8%B4%D9%85%D8%B3%DB%8C_%D8%AE%D9%84%DB%8C%DB%81",
       "publishedAt": null
     },
     {
@@ -185,7 +197,11 @@
       "source": "ویکیپیڈیا",
       "title": "کھلونا",
       "url": "https://ur.wikipedia.org/wiki/%DA%A9%DA%BE%D9%84%D9%88%D9%86%D8%A7",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "130d27f3f2eba7872942a05c.jpg"
+      }
     },
     {
       "topic": "games",
@@ -568,6 +584,17 @@
     {
       "topic": "sports",
       "source": "ویکیپیڈیا",
+      "title": "باسکٹ بال",
+      "url": "https://ur.wikipedia.org/wiki/%D8%A8%D8%A7%D8%B3%DA%A9%D9%B9_%D8%A8%D8%A7%D9%84",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "2a4f69c3cda7c746eb3cebc3.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "ویکیپیڈیا",
       "title": "کرکٹ",
       "url": "https://ur.wikipedia.org/wiki/%DA%A9%D8%B1%DA%A9%D9%B9",
       "publishedAt": null
@@ -598,13 +625,6 @@
       "source": "ویکیپیڈیا",
       "title": "ایسوسی ایشن فٹ بال",
       "url": "https://ur.wikipedia.org/wiki/%D8%A7%DB%8C%D8%B3%D9%88%D8%B3%DB%8C_%D8%A7%DB%8C%D8%B4%D9%86_%D9%81%D9%B9_%D8%A8%D8%A7%D9%84",
-      "publishedAt": null
-    },
-    {
-      "topic": "sports",
-      "source": "ویکیپیڈیا",
-      "title": "مکے بازی",
-      "url": "https://ur.wikipedia.org/wiki/%D9%85%DA%A9%DB%92_%D8%A8%D8%A7%D8%B2%DB%8C",
       "publishedAt": null
     },
     {

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "pt",
-  "updatedAt": "2026-12-26T10:50:57Z",
+  "updatedAt": "2026-12-26T11:25:17Z",
   "checkedAt": "2026-12-26T10:50:57Z",
   "items": [
     {
@@ -274,6 +274,17 @@
     {
       "topic": "games",
       "source": "Wikipédia",
+      "title": "Brinquedo",
+      "url": "https://pt.wikipedia.org/wiki/Brinquedo",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "7a38cd0828bfb6c81ea8c1f8.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipédia",
       "title": "Mahjong",
       "url": "https://pt.wikipedia.org/wiki/Mahjong",
       "publishedAt": null
@@ -290,13 +301,6 @@
       "source": "Wikipédia",
       "title": "Gamão",
       "url": "https://pt.wikipedia.org/wiki/Gam%C3%A3o",
-      "publishedAt": null
-    },
-    {
-      "topic": "games",
-      "source": "Wikipédia",
-      "title": "Jogo eletrônico",
-      "url": "https://pt.wikipedia.org/wiki/Jogo_eletr%C3%B4nico",
       "publishedAt": null
     },
     {
@@ -357,6 +361,17 @@
     {
       "topic": "travel",
       "source": "Wikipédia",
+      "title": "Angkor Wat",
+      "url": "https://pt.wikipedia.org/wiki/Angkor_Wat",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "4e3dcc993e88520fe901a302.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipédia",
       "title": "Himalaias",
       "url": "https://pt.wikipedia.org/wiki/Himalaias",
       "publishedAt": null
@@ -366,13 +381,6 @@
       "source": "Wikipédia",
       "title": "Paris",
       "url": "https://pt.wikipedia.org/wiki/Paris",
-      "publishedAt": null
-    },
-    {
-      "topic": "travel",
-      "source": "Wikipédia",
-      "title": "Istambul",
-      "url": "https://pt.wikipedia.org/wiki/Istambul",
       "publishedAt": null
     },
     {
@@ -509,6 +517,17 @@
     {
       "topic": "culture",
       "source": "Wikipédia",
+      "title": "Ópera",
+      "url": "https://pt.wikipedia.org/wiki/%C3%93pera",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "90ec829239475c5643a4f1c3.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipédia",
       "title": "Arte",
       "url": "https://pt.wikipedia.org/wiki/Arte",
       "publishedAt": null
@@ -518,13 +537,6 @@
       "source": "Wikipédia",
       "title": "Arquitetura",
       "url": "https://pt.wikipedia.org/wiki/Arquitetura",
-      "publishedAt": null
-    },
-    {
-      "topic": "culture",
-      "source": "Wikipédia",
-      "title": "Museu",
-      "url": "https://pt.wikipedia.org/wiki/Museu",
       "publishedAt": null
     },
     {
@@ -651,6 +663,28 @@
     {
       "topic": "sports",
       "source": "Wikipédia",
+      "title": "Boxe",
+      "url": "https://pt.wikipedia.org/wiki/Boxe",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "224fc5dc50f5bb9f4b913354.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipédia",
+      "title": "Corrida",
+      "url": "https://pt.wikipedia.org/wiki/Corrida",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e0f900a0f5b4fb89f53ff09f.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipédia",
       "title": "Futebol",
       "url": "https://pt.wikipedia.org/wiki/Futebol",
       "publishedAt": null
@@ -667,20 +701,6 @@
       "source": "Wikipédia",
       "title": "Arqueria",
       "url": "https://pt.wikipedia.org/wiki/Arqueria",
-      "publishedAt": null
-    },
-    {
-      "topic": "sports",
-      "source": "Wikipédia",
-      "title": "Ginástica",
-      "url": "https://pt.wikipedia.org/wiki/Gin%C3%A1stica",
-      "publishedAt": null
-    },
-    {
-      "topic": "sports",
-      "source": "Wikipédia",
-      "title": "Críquete",
-      "url": "https://pt.wikipedia.org/wiki/Cr%C3%ADquete",
       "publishedAt": null
     },
     {
@@ -741,6 +761,17 @@
     {
       "topic": "nature",
       "source": "Wikipédia",
+      "title": "Urso-polar",
+      "url": "https://pt.wikipedia.org/wiki/Urso-polar",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "6c16625675b24d3b443996db.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipédia",
       "title": "Elefante",
       "url": "https://pt.wikipedia.org/wiki/Elefante",
       "publishedAt": null
@@ -750,13 +781,6 @@
       "source": "Wikipédia",
       "title": "Borboleta",
       "url": "https://pt.wikipedia.org/wiki/Borboleta",
-      "publishedAt": null
-    },
-    {
-      "topic": "nature",
-      "source": "Wikipédia",
-      "title": "Orquídea",
-      "url": "https://pt.wikipedia.org/wiki/Orqu%C3%ADdea",
       "publishedAt": null
     }
   ]

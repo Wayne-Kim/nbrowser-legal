@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "ca",
-  "updatedAt": "2026-12-26T10:30:59Z",
+  "updatedAt": "2026-12-26T11:25:17Z",
   "items": [
     {
       "topic": "technology",
@@ -52,7 +52,11 @@
       "source": "Viquipèdia",
       "title": "Impremta",
       "url": "https://ca.wikipedia.org/wiki/Impremta",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "9d86707c7de71346fb39c61b.jpg"
+      }
     },
     {
       "topic": "technology",

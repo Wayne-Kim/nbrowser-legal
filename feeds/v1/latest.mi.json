@@ -1,0 +1,443 @@
+{
+  "language": "mi",
+  "items": [
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Motokā",
+      "url": "https://mi.wikipedia.org/wiki/Motok%C4%81",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Waka rererangi",
+      "url": "https://mi.wikipedia.org/wiki/Waka_rererangi",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "523e424261a8515289951ad3.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Papatūānuku",
+      "url": "https://mi.wikipedia.org/wiki/Papat%C5%AB%C4%81nuku",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "15f3bfa58311aea6b0e74065.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Te Marama",
+      "url": "https://mi.wikipedia.org/wiki/Te_Marama",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ed92f5e37e2cff26fd156864.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Te Rā",
+      "url": "https://mi.wikipedia.org/wiki/Te_R%C4%81",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a0d3138c72d6375481877906.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Whetū",
+      "url": "https://mi.wikipedia.org/wiki/Whet%C5%AB",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Mahimaina",
+      "url": "https://mi.wikipedia.org/wiki/Mahimaina",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b8e1a830307081be85837ac0.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Mario",
+      "url": "https://mi.wikipedia.org/wiki/Mario",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Rio de Janeiro",
+      "url": "https://mi.wikipedia.org/wiki/Rio_de_Janeiro",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "4f3e0a7ae5fb97f813d19c1e.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Parī",
+      "url": "https://mi.wikipedia.org/wiki/Par%C4%AB",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a69e103d9bd7f707fd8637a5.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Poihākena",
+      "url": "https://mi.wikipedia.org/wiki/Poih%C4%81kena",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "bdb4645ca9fe9d9709616722.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Āwherika",
+      "url": "https://mi.wikipedia.org/wiki/%C4%80wherika",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Itāria",
+      "url": "https://mi.wikipedia.org/wiki/It%C4%81ria",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Rōma",
+      "url": "https://mi.wikipedia.org/wiki/R%C5%8Dma",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Peihinga",
+      "url": "https://mi.wikipedia.org/wiki/Peihinga",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Rānana",
+      "url": "https://mi.wikipedia.org/wiki/R%C4%81nana",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Parāoa (kai)",
+      "url": "https://mi.wikipedia.org/wiki/Par%C4%81oa_(kai)",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "860a01f7cb0b484e6d7a5af0.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Kiko",
+      "url": "https://mi.wikipedia.org/wiki/Kiko",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "202c3b2af1793e4968a7d929.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Tiakarete",
+      "url": "https://mi.wikipedia.org/wiki/Tiakarete",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ad11940811c1e76205570af4.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Maika",
+      "url": "https://mi.wikipedia.org/wiki/Maika",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Kōpakipaki",
+      "url": "https://mi.wikipedia.org/wiki/K%C5%8Dpakipaki",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Waiū",
+      "url": "https://mi.wikipedia.org/wiki/Wai%C5%AB",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Solanum lycopersicum",
+      "url": "https://mi.wikipedia.org/wiki/Solanum_lycopersicum",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Aihikirimi",
+      "url": "https://mi.wikipedia.org/wiki/Aihikirimi",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f1cc23441ca20ffde66aa3e5.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Reo Māori",
+      "url": "https://mi.wikipedia.org/wiki/Reo_M%C4%81ori",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "18d1d1ef81e1ab6cf4cf7ddd.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Marae",
+      "url": "https://mi.wikipedia.org/wiki/Marae",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "9532750f52f8868605bd28a6.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Matariki",
+      "url": "https://mi.wikipedia.org/wiki/Matariki",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "d68307bd3b5347498037bdde.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Kiri Te Kanawa",
+      "url": "https://mi.wikipedia.org/wiki/Kiri_Te_Kanawa",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Michael Jackson",
+      "url": "https://mi.wikipedia.org/wiki/Michael_Jackson",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "dabef5a4a25ee105b7a5e08d.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Rā o Waitangi",
+      "url": "https://mi.wikipedia.org/wiki/R%C4%81_o_Waitangi",
+      "publishedAt": null
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Mātāpunenga",
+      "url": "https://mi.wikipedia.org/wiki/M%C4%81t%C4%81punenga",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "27b1539bf62ff5f0e00ec4f4.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Paipera",
+      "url": "https://mi.wikipedia.org/wiki/Paipera",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e2c847163811a7176454adbf.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Wiremu Hekipia",
+      "url": "https://mi.wikipedia.org/wiki/Wiremu_Hekipia",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b41735d1ca926490b74dd882.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Rārangi whakataukī",
+      "url": "https://mi.wikipedia.org/wiki/R%C4%81rangi_whakatauk%C4%AB",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Ngā Orimipia",
+      "url": "https://mi.wikipedia.org/wiki/Ng%C4%81_Orimipia",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Whutupōro (rīki)",
+      "url": "https://mi.wikipedia.org/wiki/Whutup%C5%8Dro_(r%C4%ABki)",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "fefece2d20ea0f581491f276.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Pāringa tīma",
+      "url": "https://mi.wikipedia.org/wiki/P%C4%81ringa_t%C4%ABma",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "389c1f10f1ff0e0cb69c2269.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Poitūkohu",
+      "url": "https://mi.wikipedia.org/wiki/Poit%C5%ABkohu",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "be34082414b9f408a7df560d.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Hoka",
+      "url": "https://mi.wikipedia.org/wiki/Hoka",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Whutupōro",
+      "url": "https://mi.wikipedia.org/wiki/Whutup%C5%8Dro",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Taika",
+      "url": "https://mi.wikipedia.org/wiki/Taika",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "38b5d82983fbe6ede074d747.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Arewhana",
+      "url": "https://mi.wikipedia.org/wiki/Arewhana",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Ngeru",
+      "url": "https://mi.wikipedia.org/wiki/Ngeru",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Ika",
+      "url": "https://mi.wikipedia.org/wiki/Ika",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Maunga",
+      "url": "https://mi.wikipedia.org/wiki/Maunga",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Awa",
+      "url": "https://mi.wikipedia.org/wiki/Awa",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Raiona",
+      "url": "https://mi.wikipedia.org/wiki/Raiona",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "51c67dd2637eae894d82286d.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Kakīroa",
+      "url": "https://mi.wikipedia.org/wiki/Kak%C4%ABroa",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "143a7c33178fa6fba2bb37da.jpg"
+      }
+    }
+  ],
+  "version": 1,
+  "updatedAt": "2026-12-26T11:25:17Z"
+}

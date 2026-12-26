@@ -76,6 +76,13 @@ class PublishFeedTests(unittest.TestCase):
         self.assertFalse(sources.matches_language('Visit Japan', 'zh-Hans'))
         self.assertFalse(sources.matches_language('Latest news', 'hi'))
         self.assertTrue(sources.matches_language('समाचार', 'hi'))
+        for lang, title in [('he', 'מדע'), ('ru', 'Наука'), ('ar', 'علوم'), ('th', 'วิทยาศาสตร์')]:
+            with self.subTest(language=lang):
+                self.assertTrue(sources.matches_language(title, lang))
+                self.assertFalse(sources.matches_language('Science news', lang))
+                self.assertFalse(sources.matches_language('과학 소식', lang))
+        local = sources.publication_date('12/26/2026 3:52:00\u202fPM', 'vi')
+        self.assertEqual(sources.timestamp(local), '2026-12-26T08:52:00Z')
         story = dict(article('culture', 1), source='France 24', title='Culture',
                      url='https://www.france24.com/es/cultura/example')
         self.assertTrue(feed.belongs_to(story, 'es'))

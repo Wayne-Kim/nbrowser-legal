@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "ro",
-  "updatedAt": "2026-12-26T10:30:59Z",
+  "updatedAt": "2026-12-26T11:25:17Z",
   "items": [
     {
       "topic": "technology",
@@ -39,6 +39,17 @@
     {
       "topic": "technology",
       "source": "Wikipedia",
+      "title": "Smartphone",
+      "url": "https://ro.wikipedia.org/wiki/Smartphone",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "db4ea7d3ea88c9dbc4baeb4c.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
       "title": "Calculator",
       "url": "https://ro.wikipedia.org/wiki/Calculator",
       "publishedAt": null
@@ -55,13 +66,6 @@
       "source": "Wikipedia",
       "title": "Motor electric",
       "url": "https://ro.wikipedia.org/wiki/Motor_electric",
-      "publishedAt": null
-    },
-    {
-      "topic": "technology",
-      "source": "Wikipedia",
-      "title": "Smartphone",
-      "url": "https://ro.wikipedia.org/wiki/Smartphone",
       "publishedAt": null
     },
     {
@@ -191,6 +195,17 @@
     {
       "topic": "games",
       "source": "Wikipedia",
+      "title": "Table",
+      "url": "https://ro.wikipedia.org/wiki/Table",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c358ed8aad761c183908c0f0.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
       "title": "Șah",
       "url": "https://ro.wikipedia.org/wiki/%C8%98ah",
       "publishedAt": null
@@ -214,13 +229,6 @@
       "source": "Wikipedia",
       "title": "Joc video",
       "url": "https://ro.wikipedia.org/wiki/Joc_video",
-      "publishedAt": null
-    },
-    {
-      "topic": "games",
-      "source": "Wikipedia",
-      "title": "Carte de joc",
-      "url": "https://ro.wikipedia.org/wiki/Carte_de_joc",
       "publishedAt": null
     },
     {
@@ -354,6 +362,17 @@
     {
       "topic": "food",
       "source": "Wikipedia",
+      "title": "Paste făinoase",
+      "url": "https://ro.wikipedia.org/wiki/Paste_f%C4%83inoase",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "7855f500cb4a742effc8753b.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
       "title": "Cafea",
       "url": "https://ro.wikipedia.org/wiki/Cafea",
       "publishedAt": null
@@ -370,13 +389,6 @@
       "source": "Wikipedia",
       "title": "Miere",
       "url": "https://ro.wikipedia.org/wiki/Miere",
-      "publishedAt": null
-    },
-    {
-      "topic": "food",
-      "source": "Wikipedia",
-      "title": "Pizza",
-      "url": "https://ro.wikipedia.org/wiki/Pizza",
       "publishedAt": null
     },
     {
@@ -426,6 +438,17 @@
     {
       "topic": "culture",
       "source": "Wikipedia",
+      "title": "Teatru",
+      "url": "https://ro.wikipedia.org/wiki/Teatru",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a2627c92a905d5a28977b230.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
       "title": "Pictură",
       "url": "https://ro.wikipedia.org/wiki/Pictur%C4%83",
       "publishedAt": null
@@ -442,13 +465,6 @@
       "source": "Wikipedia",
       "title": "Artă",
       "url": "https://ro.wikipedia.org/wiki/Art%C4%83",
-      "publishedAt": null
-    },
-    {
-      "topic": "culture",
-      "source": "Wikipedia",
-      "title": "Olărit",
-      "url": "https://ro.wikipedia.org/wiki/Ol%C4%83rit",
       "publishedAt": null
     },
     {

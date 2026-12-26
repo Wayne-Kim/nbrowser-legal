@@ -1,8 +1,30 @@
 {
   "version": 1,
   "language": "so",
-  "updatedAt": "2026-12-26T10:30:59Z",
+  "updatedAt": "2026-12-26T11:25:17Z",
   "items": [
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Dayax Gacmeed",
+      "url": "https://so.wikipedia.org/wiki/Dayax_Gacmeed",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "7113e03a3f5c88105283af6f.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Sawirqaado",
+      "url": "https://so.wikipedia.org/wiki/Sawirqaado",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e9562ba2c113c8358817c1b2.jpg"
+      }
+    },
     {
       "topic": "technology",
       "source": "Wikipedia",
@@ -27,20 +49,6 @@
     {
       "topic": "technology",
       "source": "Wikipedia",
-      "title": "Dayax Gacmeed",
-      "url": "https://so.wikipedia.org/wiki/Dayax_Gacmeed",
-      "publishedAt": null
-    },
-    {
-      "topic": "technology",
-      "source": "Wikipedia",
-      "title": "Sawirqaado",
-      "url": "https://so.wikipedia.org/wiki/Sawirqaado",
-      "publishedAt": null
-    },
-    {
-      "topic": "technology",
-      "source": "Wikipedia",
       "title": "Smartphone",
       "url": "https://so.wikipedia.org/wiki/Smartphone",
       "publishedAt": null
@@ -50,14 +58,22 @@
       "source": "Wikipedia",
       "title": "Sheybaar",
       "url": "https://so.wikipedia.org/wiki/Sheybaar",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "992809a9c2d56cd0615e2f1c.jpg"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
-      "title": "Robot",
-      "url": "https://so.wikipedia.org/wiki/Robot",
-      "publishedAt": null
+      "title": "Taleefoon",
+      "url": "https://so.wikipedia.org/wiki/Taleefoon",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "aa0f26dc83b05420dbb02863.jpg"
+      }
     },
     {
       "topic": "science",
@@ -140,7 +156,22 @@
       "source": "Wikipedia",
       "title": "Ciyaarta fiidiyowga",
       "url": "https://so.wikipedia.org/wiki/Ciyaarta_fiidiyowga",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "5d483d253b296151568c9297.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Lucbad",
+      "url": "https://so.wikipedia.org/wiki/Lucbad",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "80b0cdef703f7153f097a2ce.jpg"
+      }
     },
     {
       "topic": "games",
@@ -152,16 +183,31 @@
     {
       "topic": "games",
       "source": "Wikipedia",
-      "title": "Lucbad",
-      "url": "https://so.wikipedia.org/wiki/Lucbad",
-      "publishedAt": null
-    },
-    {
-      "topic": "games",
-      "source": "Wikipedia",
       "title": "Dumnad",
       "url": "https://so.wikipedia.org/wiki/Dumnad",
       "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Baariis",
+      "url": "https://so.wikipedia.org/wiki/Baariis",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "cadf8a62958a6030a7ad2483.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Gidaarka Shiinaha",
+      "url": "https://so.wikipedia.org/wiki/Gidaarka_Shiinaha",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "d70ebb2490c4ee06620229d8.jpg"
+      }
     },
     {
       "topic": "travel",
@@ -187,36 +233,30 @@
     {
       "topic": "travel",
       "source": "Wikipedia",
-      "title": "Baariis",
-      "url": "https://so.wikipedia.org/wiki/Baariis",
-      "publishedAt": null
-    },
-    {
-      "topic": "travel",
-      "source": "Wikipedia",
-      "title": "Gidaarka Shiinaha",
-      "url": "https://so.wikipedia.org/wiki/Gidaarka_Shiinaha",
-      "publishedAt": null
-    },
-    {
-      "topic": "travel",
-      "source": "Wikipedia",
       "title": "Buurka Jabaan Fuji",
       "url": "https://so.wikipedia.org/wiki/Buurka_Jabaan_Fuji",
-      "publishedAt": null
-    },
-    {
-      "topic": "travel",
-      "source": "Wikipedia",
-      "title": "Venice",
-      "url": "https://so.wikipedia.org/wiki/Venice",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "74a7f6b565f94665ae9ab94e.jpg"
+      }
     },
     {
       "topic": "travel",
       "source": "Wikipedia",
       "title": "Buuraha Grand Canyon",
       "url": "https://so.wikipedia.org/wiki/Buuraha_Grand_Canyon",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f383eb1c63626ee43f3b5c33.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Venice",
+      "url": "https://so.wikipedia.org/wiki/Venice",
       "publishedAt": null
     },
     {
@@ -316,13 +356,6 @@
     {
       "topic": "culture",
       "source": "Wikipedia",
-      "title": "Gitaar",
-      "url": "https://so.wikipedia.org/wiki/Gitaar",
-      "publishedAt": null
-    },
-    {
-      "topic": "culture",
-      "source": "Wikipedia",
       "title": "Muusig",
       "url": "https://so.wikipedia.org/wiki/Muusig",
       "publishedAt": null,
@@ -332,10 +365,10 @@
       }
     },
     {
-      "topic": "books",
+      "topic": "culture",
       "source": "Wikipedia",
-      "title": "Gabay",
-      "url": "https://so.wikipedia.org/wiki/Gabay",
+      "title": "Gitaar",
+      "url": "https://so.wikipedia.org/wiki/Gitaar",
       "publishedAt": null
     },
     {
@@ -343,27 +376,50 @@
       "source": "Wikipedia",
       "title": "Suugaan",
       "url": "https://so.wikipedia.org/wiki/Suugaan",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a5e8b3a630f94980eb41a954.jpg"
+      }
     },
     {
       "topic": "books",
       "source": "Wikipedia",
       "title": "Qaamuus",
       "url": "https://so.wikipedia.org/wiki/Qaamuus",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "7d386437cc326d94b6c0422f.jpg"
+      }
     },
     {
       "topic": "books",
       "source": "Wikipedia",
       "title": "Dhigane (Buug)",
       "url": "https://so.wikipedia.org/wiki/Dhigane_(Buug)",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "99353c97747a9b7395559694.jpg"
+      }
     },
     {
       "topic": "books",
       "source": "Wikipedia",
       "title": "Kun Habeen Iyo Habeen",
       "url": "https://so.wikipedia.org/wiki/Kun_Habeen_Iyo_Habeen",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "96f1bf2e262f540aca4caaca.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Gabay",
+      "url": "https://so.wikipedia.org/wiki/Gabay",
       "publishedAt": null
     },
     {
@@ -452,15 +508,19 @@
     {
       "topic": "nature",
       "source": "Wikipedia",
-      "title": "Geri",
-      "url": "https://so.wikipedia.org/wiki/Geri",
-      "publishedAt": null
+      "title": "Kaymaha roobka",
+      "url": "https://so.wikipedia.org/wiki/Kaymaha_roobka",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c2317755bef91c93965a3100.jpg"
+      }
     },
     {
       "topic": "nature",
       "source": "Wikipedia",
-      "title": "Kaymaha roobka",
-      "url": "https://so.wikipedia.org/wiki/Kaymaha_roobka",
+      "title": "Geri",
+      "url": "https://so.wikipedia.org/wiki/Geri",
       "publishedAt": null
     },
     {

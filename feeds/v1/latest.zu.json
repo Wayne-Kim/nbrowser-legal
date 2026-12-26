@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "zu",
-  "updatedAt": "2026-12-26T10:30:59Z",
+  "updatedAt": "2026-12-26T11:25:17Z",
   "items": [
     {
       "topic": "technology",
@@ -28,15 +28,30 @@
     {
       "topic": "technology",
       "source": "Wikipedia",
-      "title": "Uxhakaxholo",
-      "url": "https://zu.wikipedia.org/wiki/Uxhakaxholo",
-      "publishedAt": null
+      "title": "IsiCikizi",
+      "url": "https://zu.wikipedia.org/wiki/IsiCikizi",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "283a3ae041d17c3b053d366c.jpg"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
-      "title": "IsiCikizi",
-      "url": "https://zu.wikipedia.org/wiki/IsiCikizi",
+      "title": "INdiza",
+      "url": "https://zu.wikipedia.org/wiki/INdiza",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "738806a4df9ebe70e970cdca.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Uxhakaxholo",
+      "url": "https://zu.wikipedia.org/wiki/Uxhakaxholo",
       "publishedAt": null
     },
     {
@@ -51,13 +66,6 @@
       "source": "Wikipedia",
       "title": "Isihlongakude",
       "url": "https://zu.wikipedia.org/wiki/Isihlongakude",
-      "publishedAt": null
-    },
-    {
-      "topic": "technology",
-      "source": "Wikipedia",
-      "title": "INdiza",
-      "url": "https://zu.wikipedia.org/wiki/INdiza",
       "publishedAt": null
     },
     {
@@ -136,15 +144,19 @@
     {
       "topic": "science",
       "source": "Wikipedia",
-      "title": "UMhlaba",
-      "url": "https://zu.wikipedia.org/wiki/UMhlaba",
-      "publishedAt": null
+      "title": "Ilanga",
+      "url": "https://zu.wikipedia.org/wiki/Ilanga",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a0d3138c72d6375481877906.jpg"
+      }
     },
     {
       "topic": "science",
       "source": "Wikipedia",
-      "title": "Insitholanga",
-      "url": "https://zu.wikipedia.org/wiki/Insitholanga",
+      "title": "UMhlaba",
+      "url": "https://zu.wikipedia.org/wiki/UMhlaba",
       "publishedAt": null
     },
     {
@@ -199,6 +211,17 @@
     {
       "topic": "travel",
       "source": "Wikipedia",
+      "title": "IParisi",
+      "url": "https://zu.wikipedia.org/wiki/IParisi",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "cadf8a62958a6030a7ad2483.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
       "title": "Istanbul",
       "url": "https://zu.wikipedia.org/wiki/Istanbul",
       "publishedAt": null
@@ -206,37 +229,24 @@
     {
       "topic": "travel",
       "source": "Wikipedia",
-      "title": "IParisi",
-      "url": "https://zu.wikipedia.org/wiki/IParisi",
-      "publishedAt": null
-    },
-    {
-      "topic": "travel",
-      "source": "Wikipedia",
       "title": "Mount Everest",
       "url": "https://zu.wikipedia.org/wiki/Mount_Everest",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "4a1b6d58590205855d9c25b3.jpg"
+      }
     },
     {
       "topic": "travel",
       "source": "Wikipedia",
       "title": "IKyoto",
       "url": "https://zu.wikipedia.org/wiki/IKyoto",
-      "publishedAt": null
-    },
-    {
-      "topic": "food",
-      "source": "Wikipedia",
-      "title": "UCurry",
-      "url": "https://zu.wikipedia.org/wiki/UCurry",
-      "publishedAt": null
-    },
-    {
-      "topic": "food",
-      "source": "Wikipedia",
-      "title": "Isushi",
-      "url": "https://zu.wikipedia.org/wiki/Isushi",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "8eaa3aa134a0e1ae10b016fb.jpg"
+      }
     },
     {
       "topic": "food",
@@ -259,6 +269,24 @@
         "source": "article",
         "file": "b8ac11f2452db8dc50348010.jpg"
       }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Isushi",
+      "url": "https://zu.wikipedia.org/wiki/Isushi",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "2d103d6463133f4348e27b6f.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "UCurry",
+      "url": "https://zu.wikipedia.org/wiki/UCurry",
+      "publishedAt": null
     },
     {
       "topic": "food",
@@ -290,14 +318,22 @@
       "source": "Wikipedia",
       "title": "Amasiko",
       "url": "https://zu.wikipedia.org/wiki/Amasiko",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "22f497b7f3be478bc496ad70.jpg"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipedia",
       "title": "ISigcinamagugu",
       "url": "https://zu.wikipedia.org/wiki/ISigcinamagugu",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "1f899df1c2af56f89104a069.jpg"
+      }
     },
     {
       "topic": "culture",
@@ -359,6 +395,28 @@
     {
       "topic": "books",
       "source": "Wikipedia",
+      "title": "Umtapowolwazi",
+      "url": "https://zu.wikipedia.org/wiki/Umtapowolwazi",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "70a6dba221b08adf683dab2b.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Isichazamazwi",
+      "url": "https://zu.wikipedia.org/wiki/Isichazamazwi",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c684760213c8fca7c93e457b.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
       "title": "INgqoqelolwazi",
       "url": "https://zu.wikipedia.org/wiki/INgqoqelolwazi",
       "publishedAt": null
@@ -373,22 +431,8 @@
     {
       "topic": "books",
       "source": "Wikipedia",
-      "title": "Umtapowolwazi",
-      "url": "https://zu.wikipedia.org/wiki/Umtapowolwazi",
-      "publishedAt": null
-    },
-    {
-      "topic": "books",
-      "source": "Wikipedia",
       "title": "Ubuciko bomlomo",
       "url": "https://zu.wikipedia.org/wiki/Ubuciko_bomlomo",
-      "publishedAt": null
-    },
-    {
-      "topic": "books",
-      "source": "Wikipedia",
-      "title": "Isichazamazwi",
-      "url": "https://zu.wikipedia.org/wiki/Isichazamazwi",
       "publishedAt": null
     },
     {
@@ -412,15 +456,19 @@
     {
       "topic": "sports",
       "source": "Wikipedia",
-      "title": "Ibhola likanobhutshuzwayo",
-      "url": "https://zu.wikipedia.org/wiki/Ibhola_likanobhutshuzwayo",
-      "publishedAt": null
+      "title": "Umdlalo wezibhakela",
+      "url": "https://zu.wikipedia.org/wiki/Umdlalo_wezibhakela",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "956f7c40346249b29f1e78f3.jpg"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipedia",
-      "title": "Umdlalo wezibhakela",
-      "url": "https://zu.wikipedia.org/wiki/Umdlalo_wezibhakela",
+      "title": "Ibhola likanobhutshuzwayo",
+      "url": "https://zu.wikipedia.org/wiki/Ibhola_likanobhutshuzwayo",
       "publishedAt": null
     },
     {
@@ -432,6 +480,28 @@
       "preview": {
         "source": "article",
         "file": "add63e28f9c8461414bf7cbf.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Impophoma",
+      "url": "https://zu.wikipedia.org/wiki/Impophoma",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "fe4699bdc683e373588efbdb.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Uvemvane",
+      "url": "https://zu.wikipedia.org/wiki/Uvemvane",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "649b35a1ac09e55c51f08558.jpg"
       }
     },
     {
@@ -451,22 +521,8 @@
     {
       "topic": "nature",
       "source": "Wikipedia",
-      "title": "Impophoma",
-      "url": "https://zu.wikipedia.org/wiki/Impophoma",
-      "publishedAt": null
-    },
-    {
-      "topic": "nature",
-      "source": "Wikipedia",
       "title": "Ukugijima",
       "url": "https://zu.wikipedia.org/wiki/Ukugijima",
-      "publishedAt": null
-    },
-    {
-      "topic": "nature",
-      "source": "Wikipedia",
-      "title": "Uvemvane",
-      "url": "https://zu.wikipedia.org/wiki/Uvemvane",
       "publishedAt": null
     },
     {

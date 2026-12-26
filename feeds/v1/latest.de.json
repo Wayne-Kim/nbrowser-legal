@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "de",
-  "updatedAt": "2026-12-26T10:50:17Z",
+  "updatedAt": "2026-12-26T11:25:17Z",
   "checkedAt": "2026-12-26T10:50:17Z",
   "items": [
     {
@@ -212,6 +212,39 @@
     {
       "topic": "technology",
       "source": "Wikipedia",
+      "title": "Elektromotor",
+      "url": "https://de.wikipedia.org/wiki/Elektromotor",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c3b5c358376c1bbbdf0a2df3.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Computer",
+      "url": "https://de.wikipedia.org/wiki/Computer",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b060f03a79ef15f398e8935b.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Kamera",
+      "url": "https://de.wikipedia.org/wiki/Kamera",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "45453d916d0a629e0a04dcc1.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
       "title": "Smartphone",
       "url": "https://de.wikipedia.org/wiki/Smartphone",
       "publishedAt": null
@@ -235,27 +268,6 @@
       "source": "Wikipedia",
       "title": "Internet",
       "url": "https://de.wikipedia.org/wiki/Internet",
-      "publishedAt": null
-    },
-    {
-      "topic": "technology",
-      "source": "Wikipedia",
-      "title": "Roboter",
-      "url": "https://de.wikipedia.org/wiki/Roboter",
-      "publishedAt": null
-    },
-    {
-      "topic": "technology",
-      "source": "Wikipedia",
-      "title": "Elektromotor",
-      "url": "https://de.wikipedia.org/wiki/Elektromotor",
-      "publishedAt": null
-    },
-    {
-      "topic": "technology",
-      "source": "Wikipedia",
-      "title": "Telefon",
-      "url": "https://de.wikipedia.org/wiki/Telefon",
       "publishedAt": null
     },
     {
@@ -363,6 +375,28 @@
     {
       "topic": "games",
       "source": "Wikipedia",
+      "title": "Spiel",
+      "url": "https://de.wikipedia.org/wiki/Spiel",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ea79e5488fe1b8e8d8cfce5a.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Patience",
+      "url": "https://de.wikipedia.org/wiki/Patience",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "23859a0f6210922f08dcd524.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
       "title": "Go (Spiel)",
       "url": "https://de.wikipedia.org/wiki/Go_(Spiel)",
       "publishedAt": null
@@ -386,20 +420,6 @@
       "source": "Wikipedia",
       "title": "Sudoku",
       "url": "https://de.wikipedia.org/wiki/Sudoku",
-      "publishedAt": null
-    },
-    {
-      "topic": "games",
-      "source": "Wikipedia",
-      "title": "Spielkarte",
-      "url": "https://de.wikipedia.org/wiki/Spielkarte",
-      "publishedAt": null
-    },
-    {
-      "topic": "games",
-      "source": "Wikipedia",
-      "title": "Spiel",
-      "url": "https://de.wikipedia.org/wiki/Spiel",
       "publishedAt": null
     },
     {
@@ -576,6 +596,39 @@
     {
       "topic": "culture",
       "source": "Wikipedia",
+      "title": "Violine",
+      "url": "https://de.wikipedia.org/wiki/Violine",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "17eb3a49cb48bee8010d5df0.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Gitarre",
+      "url": "https://de.wikipedia.org/wiki/Gitarre",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a34d5961773cc61e89a0d967.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Tanz",
+      "url": "https://de.wikipedia.org/wiki/Tanz",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a884d5737249a6d634352954.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
       "title": "Musik",
       "url": "https://de.wikipedia.org/wiki/Musik",
       "publishedAt": null
@@ -599,27 +652,6 @@
       "source": "Wikipedia",
       "title": "Bildhauerkunst",
       "url": "https://de.wikipedia.org/wiki/Bildhauerkunst",
-      "publishedAt": null
-    },
-    {
-      "topic": "culture",
-      "source": "Wikipedia",
-      "title": "Violine",
-      "url": "https://de.wikipedia.org/wiki/Violine",
-      "publishedAt": null
-    },
-    {
-      "topic": "culture",
-      "source": "Wikipedia",
-      "title": "Gitarre",
-      "url": "https://de.wikipedia.org/wiki/Gitarre",
-      "publishedAt": null
-    },
-    {
-      "topic": "culture",
-      "source": "Wikipedia",
-      "title": "Museum",
-      "url": "https://de.wikipedia.org/wiki/Museum",
       "publishedAt": null
     },
     {
@@ -714,7 +746,33 @@
       "source": "Wikipedia",
       "title": "Volleyball",
       "url": "https://de.wikipedia.org/wiki/Volleyball",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "006a494571a6afacefbb5399.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Baseball",
+      "url": "https://de.wikipedia.org/wiki/Baseball",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "1425710744fc0ad1ff96b124.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Badminton",
+      "url": "https://de.wikipedia.org/wiki/Badminton",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c732b9dce0b09ab831a9ed33.jpg"
+      }
     },
     {
       "topic": "sports",
@@ -745,20 +803,6 @@
       "publishedAt": null
     },
     {
-      "topic": "sports",
-      "source": "Wikipedia",
-      "title": "Fußball",
-      "url": "https://de.wikipedia.org/wiki/Fu%C3%9Fball",
-      "publishedAt": null
-    },
-    {
-      "topic": "sports",
-      "source": "Wikipedia",
-      "title": "Baseball",
-      "url": "https://de.wikipedia.org/wiki/Baseball",
-      "publishedAt": null
-    },
-    {
       "topic": "nature",
       "source": "Wikipedia",
       "title": "Großer Panda",
@@ -778,6 +822,28 @@
       "preview": {
         "source": "article",
         "file": "3bbb22fdde7125a10fbf13d8.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Blauwal",
+      "url": "https://de.wikipedia.org/wiki/Blauwal",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "7bbfdcaa02109366abccb81d.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Küstenmammutbaum",
+      "url": "https://de.wikipedia.org/wiki/K%C3%BCstenmammutbaum",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "6ef132b0db4ad00b5871fa66.jpg"
       }
     },
     {
@@ -806,20 +872,6 @@
       "source": "Wikipedia",
       "title": "Schneeleopard",
       "url": "https://de.wikipedia.org/wiki/Schneeleopard",
-      "publishedAt": null
-    },
-    {
-      "topic": "nature",
-      "source": "Wikipedia",
-      "title": "Korallenriff",
-      "url": "https://de.wikipedia.org/wiki/Korallenriff",
-      "publishedAt": null
-    },
-    {
-      "topic": "nature",
-      "source": "Wikipedia",
-      "title": "Blauwal",
-      "url": "https://de.wikipedia.org/wiki/Blauwal",
       "publishedAt": null
     }
   ]

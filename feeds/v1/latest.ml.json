@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "ml",
-  "updatedAt": "2026-12-26T10:30:59Z",
+  "updatedAt": "2026-12-26T11:25:17Z",
   "items": [
     {
       "topic": "technology",
@@ -203,6 +203,17 @@
     {
       "topic": "games",
       "source": "വിക്കിപീഡിയ",
+      "title": "പട്ടം",
+      "url": "https://ml.wikipedia.org/wiki/%E0%B4%AA%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B4%82",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "84452b8a1919b814661f18e1.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "വിക്കിപീഡിയ",
       "title": "ചെസ്സ്",
       "url": "https://ml.wikipedia.org/wiki/%E0%B4%9A%E0%B5%86%E0%B4%B8%E0%B5%8D%E0%B4%B8%E0%B5%8D",
       "publishedAt": null
@@ -212,13 +223,6 @@
       "source": "വിക്കിപീഡിയ",
       "title": "റൂബിക്സ് ക്യൂബ്",
       "url": "https://ml.wikipedia.org/wiki/%E0%B4%B1%E0%B5%82%E0%B4%AC%E0%B4%BF%E0%B4%95%E0%B5%8D%E0%B4%B8%E0%B5%8D_%E0%B4%95%E0%B5%8D%E0%B4%AF%E0%B5%82%E0%B4%AC%E0%B5%8D",
-      "publishedAt": null
-    },
-    {
-      "topic": "games",
-      "source": "വിക്കിപീഡിയ",
-      "title": "പട്ടം",
-      "url": "https://ml.wikipedia.org/wiki/%E0%B4%AA%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B4%82",
       "publishedAt": null
     },
     {

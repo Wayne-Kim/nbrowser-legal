@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "fil",
-  "updatedAt": "2026-12-26T10:30:59Z",
+  "updatedAt": "2026-12-26T11:25:17Z",
   "items": [
     {
       "topic": "technology",
@@ -212,15 +212,19 @@
     {
       "topic": "games",
       "source": "Wikipedia",
-      "title": "Ahedres",
-      "url": "https://tl.wikipedia.org/wiki/Ahedres",
-      "publishedAt": null
+      "title": "Tagu-taguan",
+      "url": "https://tl.wikipedia.org/wiki/Tagu-taguan",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "0ac3af77831d7da64a1dfed4.jpg"
+      }
     },
     {
       "topic": "games",
       "source": "Wikipedia",
-      "title": "Kubo ni Rubik",
-      "url": "https://tl.wikipedia.org/wiki/Kubo_ni_Rubik",
+      "title": "Ahedres",
+      "url": "https://tl.wikipedia.org/wiki/Ahedres",
       "publishedAt": null
     },
     {
@@ -410,7 +414,22 @@
       "source": "Wikipedia",
       "title": "Arkitektura",
       "url": "https://tl.wikipedia.org/wiki/Arkitektura",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3c136c0b58d253549d4254d0.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Lilok",
+      "url": "https://tl.wikipedia.org/wiki/Lilok",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ffcf125b9df199e6fca11331.jpg"
+      }
     },
     {
       "topic": "culture",
@@ -441,13 +460,6 @@
       "publishedAt": null
     },
     {
-      "topic": "culture",
-      "source": "Wikipedia",
-      "title": "Sayaw",
-      "url": "https://tl.wikipedia.org/wiki/Sayaw",
-      "publishedAt": null
-    },
-    {
       "topic": "books",
       "source": "Wikipedia",
       "title": "Aklat",
@@ -472,13 +484,6 @@
     {
       "topic": "books",
       "source": "Wikipedia",
-      "title": "William Shakespeare",
-      "url": "https://tl.wikipedia.org/wiki/William_Shakespeare",
-      "publishedAt": null
-    },
-    {
-      "topic": "books",
-      "source": "Wikipedia",
       "title": "Ang mga Pakikipagsapalaran ni Tom Sawyer",
       "url": "https://tl.wikipedia.org/wiki/Ang_mga_Pakikipagsapalaran_ni_Tom_Sawyer",
       "publishedAt": null,
@@ -497,6 +502,13 @@
         "source": "article",
         "file": "56ff9e42d68304613753c1d0.jpg"
       }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "William Shakespeare",
+      "url": "https://tl.wikipedia.org/wiki/William_Shakespeare",
+      "publishedAt": null
     },
     {
       "topic": "books",
@@ -577,6 +589,17 @@
     {
       "topic": "sports",
       "source": "Wikipedia",
+      "title": "Pagtatakbo",
+      "url": "https://tl.wikipedia.org/wiki/Pagtatakbo",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e0f900a0f5b4fb89f53ff09f.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
       "title": "Palarong Olimpiko",
       "url": "https://tl.wikipedia.org/wiki/Palarong_Olimpiko",
       "publishedAt": null
@@ -586,13 +609,6 @@
       "source": "Wikipedia",
       "title": "Futbol",
       "url": "https://tl.wikipedia.org/wiki/Futbol",
-      "publishedAt": null
-    },
-    {
-      "topic": "sports",
-      "source": "Wikipedia",
-      "title": "Pagtatakbo",
-      "url": "https://tl.wikipedia.org/wiki/Pagtatakbo",
       "publishedAt": null
     },
     {

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "sk",
-  "updatedAt": "2026-12-26T10:30:59Z",
+  "updatedAt": "2026-12-26T11:25:17Z",
   "items": [
     {
       "topic": "technology",
@@ -28,6 +28,28 @@
     {
       "topic": "technology",
       "source": "Wikipédia",
+      "title": "Fotovoltický článok",
+      "url": "https://sk.wikipedia.org/wiki/Fotovoltick%C3%BD_%C4%8Dl%C3%A1nok",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "926a8370b02d2d4e36f7cc30.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipédia",
+      "title": "Ďalekohľad",
+      "url": "https://sk.wikipedia.org/wiki/%C4%8Ealekoh%C4%BEad",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b7d27e3d41c0e11cd0b69758.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipédia",
       "title": "Počítač",
       "url": "https://sk.wikipedia.org/wiki/Po%C4%8D%C3%ADta%C4%8D",
       "publishedAt": null
@@ -42,13 +64,6 @@
     {
       "topic": "technology",
       "source": "Wikipédia",
-      "title": "Fotovoltický článok",
-      "url": "https://sk.wikipedia.org/wiki/Fotovoltick%C3%BD_%C4%8Dl%C3%A1nok",
-      "publishedAt": null
-    },
-    {
-      "topic": "technology",
-      "source": "Wikipédia",
       "title": "Elektromotor",
       "url": "https://sk.wikipedia.org/wiki/Elektromotor",
       "publishedAt": null
@@ -58,13 +73,6 @@
       "source": "Wikipédia",
       "title": "Smartfón",
       "url": "https://sk.wikipedia.org/wiki/Smartf%C3%B3n",
-      "publishedAt": null
-    },
-    {
-      "topic": "technology",
-      "source": "Wikipédia",
-      "title": "Bicykel",
-      "url": "https://sk.wikipedia.org/wiki/Bicykel",
       "publishedAt": null
     },
     {
@@ -169,6 +177,28 @@
     {
       "topic": "games",
       "source": "Wikipédia",
+      "title": "Hra (zábava)",
+      "url": "https://sk.wikipedia.org/wiki/Hra_(z%C3%A1bava)",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "acf74451995412fa1790a4f5.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipédia",
+      "title": "Hračka",
+      "url": "https://sk.wikipedia.org/wiki/Hra%C4%8Dka",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "7a38cd0828bfb6c81ea8c1f8.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipédia",
       "title": "Šach (hra)",
       "url": "https://sk.wikipedia.org/wiki/%C5%A0ach_(hra)",
       "publishedAt": null
@@ -199,20 +229,6 @@
       "source": "Wikipédia",
       "title": "Go",
       "url": "https://sk.wikipedia.org/wiki/Go",
-      "publishedAt": null
-    },
-    {
-      "topic": "games",
-      "source": "Wikipédia",
-      "title": "Madžong",
-      "url": "https://sk.wikipedia.org/wiki/Mad%C5%BEong",
-      "publishedAt": null
-    },
-    {
-      "topic": "games",
-      "source": "Wikipédia",
-      "title": "Hra (zábava)",
-      "url": "https://sk.wikipedia.org/wiki/Hra_(z%C3%A1bava)",
       "publishedAt": null
     },
     {
@@ -402,7 +418,22 @@
       "source": "Wikipédia",
       "title": "Sochárstvo",
       "url": "https://sk.wikipedia.org/wiki/Soch%C3%A1rstvo",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ffcf125b9df199e6fca11331.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipédia",
+      "title": "Opera",
+      "url": "https://sk.wikipedia.org/wiki/Opera",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "5f875a16a7139a4d5b68d9b7.jpg"
+      }
     },
     {
       "topic": "culture",
@@ -430,13 +461,6 @@
       "source": "Wikipédia",
       "title": "Maliarstvo",
       "url": "https://sk.wikipedia.org/wiki/Maliarstvo",
-      "publishedAt": null
-    },
-    {
-      "topic": "culture",
-      "source": "Wikipédia",
-      "title": "Umenie",
-      "url": "https://sk.wikipedia.org/wiki/Umenie",
       "publishedAt": null
     },
     {
@@ -497,13 +521,6 @@
     {
       "topic": "books",
       "source": "Wikipédia",
-      "title": "Kniha",
-      "url": "https://sk.wikipedia.org/wiki/Kniha",
-      "publishedAt": null
-    },
-    {
-      "topic": "books",
-      "source": "Wikipédia",
       "title": "Iliada",
       "url": "https://sk.wikipedia.org/wiki/Iliada",
       "publishedAt": null,
@@ -522,6 +539,13 @@
         "source": "article",
         "file": "0f1540c04660aa9328af8936.jpg"
       }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipédia",
+      "title": "Kniha",
+      "url": "https://sk.wikipedia.org/wiki/Kniha",
+      "publishedAt": null
     },
     {
       "topic": "sports",

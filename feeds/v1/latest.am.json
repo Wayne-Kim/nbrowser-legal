@@ -1,8 +1,30 @@
 {
   "version": 1,
   "language": "am",
-  "updatedAt": "2026-12-26T10:30:59Z",
+  "updatedAt": "2026-12-26T11:25:17Z",
   "items": [
+    {
+      "topic": "technology",
+      "source": "ውክፔዲያ",
+      "title": "መንኮራኩር",
+      "url": "https://am.wikipedia.org/wiki/%E1%88%98%E1%8A%95%E1%8A%AE%E1%88%AB%E1%8A%A9%E1%88%AD",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e7f43dc689f91374b00f7a4c.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "ውክፔዲያ",
+      "title": "ብስክሌት",
+      "url": "https://am.wikipedia.org/wiki/%E1%89%A5%E1%88%B5%E1%8A%AD%E1%88%8C%E1%89%B5",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a94d163da28a96551a19bf3a.jpg"
+      }
+    },
     {
       "topic": "technology",
       "source": "ውክፔዲያ",
@@ -29,20 +51,6 @@
       "source": "ውክፔዲያ",
       "title": "ሮቦት",
       "url": "https://am.wikipedia.org/wiki/%E1%88%AE%E1%89%A6%E1%89%B5",
-      "publishedAt": null
-    },
-    {
-      "topic": "technology",
-      "source": "ውክፔዲያ",
-      "title": "መንኮራኩር",
-      "url": "https://am.wikipedia.org/wiki/%E1%88%98%E1%8A%95%E1%8A%AE%E1%88%AB%E1%8A%A9%E1%88%AD",
-      "publishedAt": null
-    },
-    {
-      "topic": "technology",
-      "source": "ውክፔዲያ",
-      "title": "ብስክሌት",
-      "url": "https://am.wikipedia.org/wiki/%E1%89%A5%E1%88%B5%E1%8A%AD%E1%88%8C%E1%89%B5",
       "publishedAt": null
     },
     {
@@ -178,27 +186,6 @@
     {
       "topic": "travel",
       "source": "ውክፔዲያ",
-      "title": "ኢስታንቡል",
-      "url": "https://am.wikipedia.org/wiki/%E1%8A%A2%E1%88%B5%E1%89%B3%E1%8A%95%E1%89%A1%E1%88%8D",
-      "publishedAt": null
-    },
-    {
-      "topic": "travel",
-      "source": "ውክፔዲያ",
-      "title": "ፓሪስ",
-      "url": "https://am.wikipedia.org/wiki/%E1%8D%93%E1%88%AA%E1%88%B5",
-      "publishedAt": null
-    },
-    {
-      "topic": "travel",
-      "source": "ውክፔዲያ",
-      "title": "የቻይና ታላቅ ግድግዳ",
-      "url": "https://am.wikipedia.org/wiki/%E1%8B%A8%E1%89%BB%E1%8B%AD%E1%8A%93_%E1%89%B3%E1%88%8B%E1%89%85_%E1%8C%8D%E1%8B%B5%E1%8C%8D%E1%8B%B3",
-      "publishedAt": null
-    },
-    {
-      "topic": "travel",
-      "source": "ውክፔዲያ",
       "title": "አንኮር ዋት",
       "url": "https://am.wikipedia.org/wiki/%E1%8A%A0%E1%8A%95%E1%8A%AE%E1%88%AD_%E1%8B%8B%E1%89%B5",
       "publishedAt": null,
@@ -221,6 +208,27 @@
     {
       "topic": "travel",
       "source": "ውክፔዲያ",
+      "title": "ኢስታንቡል",
+      "url": "https://am.wikipedia.org/wiki/%E1%8A%A2%E1%88%B5%E1%89%B3%E1%8A%95%E1%89%A1%E1%88%8D",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "ውክፔዲያ",
+      "title": "ፓሪስ",
+      "url": "https://am.wikipedia.org/wiki/%E1%8D%93%E1%88%AA%E1%88%B5",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "ውክፔዲያ",
+      "title": "የቻይና ታላቅ ግድግዳ",
+      "url": "https://am.wikipedia.org/wiki/%E1%8B%A8%E1%89%BB%E1%8B%AD%E1%8A%93_%E1%89%B3%E1%88%8B%E1%89%85_%E1%8C%8D%E1%8B%B5%E1%8C%8D%E1%8B%B3",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "ውክፔዲያ",
       "title": "ኮሎሲየም",
       "url": "https://am.wikipedia.org/wiki/%E1%8A%AE%E1%88%8E%E1%88%B2%E1%8B%A8%E1%88%9D",
       "publishedAt": null
@@ -228,22 +236,52 @@
     {
       "topic": "food",
       "source": "ውክፔዲያ",
-      "title": "ቡና",
-      "url": "https://am.wikipedia.org/wiki/%E1%89%A1%E1%8A%93",
-      "publishedAt": null
+      "title": "ዳቦ",
+      "url": "https://am.wikipedia.org/wiki/%E1%8B%B3%E1%89%A6",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a020036ade7c966b80f76332.jpg"
+      }
     },
     {
       "topic": "food",
       "source": "ውክፔዲያ",
-      "title": "ሩዝ",
-      "url": "https://am.wikipedia.org/wiki/%E1%88%A9%E1%8B%9D",
-      "publishedAt": null
+      "title": "ቡና",
+      "url": "https://am.wikipedia.org/wiki/%E1%89%A1%E1%8A%93",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "31a3c9e28aa1d1cc2b5e0302.jpg"
+      }
     },
     {
       "topic": "food",
       "source": "ውክፔዲያ",
       "title": "ቸኮላታ",
       "url": "https://am.wikipedia.org/wiki/%E1%89%B8%E1%8A%AE%E1%88%8B%E1%89%B3",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "1fa0096816fdec029c906e0c.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "ውክፔዲያ",
+      "title": "ፒዛ",
+      "url": "https://am.wikipedia.org/wiki/%E1%8D%92%E1%8B%9B",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "23e4b0ee08e206c44d2331ec.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "ውክፔዲያ",
+      "title": "ሩዝ",
+      "url": "https://am.wikipedia.org/wiki/%E1%88%A9%E1%8B%9D",
       "publishedAt": null
     },
     {
@@ -259,24 +297,6 @@
       "title": "ሻይ",
       "url": "https://am.wikipedia.org/wiki/%E1%88%BB%E1%8B%AD",
       "publishedAt": null
-    },
-    {
-      "topic": "food",
-      "source": "ውክፔዲያ",
-      "title": "ፒዛ",
-      "url": "https://am.wikipedia.org/wiki/%E1%8D%92%E1%8B%9B",
-      "publishedAt": null
-    },
-    {
-      "topic": "food",
-      "source": "ውክፔዲያ",
-      "title": "ዳቦ",
-      "url": "https://am.wikipedia.org/wiki/%E1%8B%B3%E1%89%A6",
-      "publishedAt": null,
-      "preview": {
-        "source": "article",
-        "file": "a020036ade7c966b80f76332.jpg"
-      }
     },
     {
       "topic": "food",
@@ -299,6 +319,39 @@
     {
       "topic": "culture",
       "source": "ውክፔዲያ",
+      "title": "ቴያትር",
+      "url": "https://am.wikipedia.org/wiki/%E1%89%B4%E1%8B%AB%E1%89%B5%E1%88%AD",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "baf1fdabb389550a20a57e0f.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "ውክፔዲያ",
+      "title": "ስዕል",
+      "url": "https://am.wikipedia.org/wiki/%E1%88%B5%E1%8B%95%E1%88%8D",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "534298a3471f55712d188ec3.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "ውክፔዲያ",
+      "title": "ሙዚቃ",
+      "url": "https://am.wikipedia.org/wiki/%E1%88%99%E1%8B%9A%E1%89%83",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "25c6e5a1aa991fd0cb686b71.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "ውክፔዲያ",
       "title": "ሽመና",
       "url": "https://am.wikipedia.org/wiki/%E1%88%BD%E1%88%98%E1%8A%93",
       "publishedAt": null
@@ -313,22 +366,8 @@
     {
       "topic": "culture",
       "source": "ውክፔዲያ",
-      "title": "ስዕል",
-      "url": "https://am.wikipedia.org/wiki/%E1%88%B5%E1%8B%95%E1%88%8D",
-      "publishedAt": null
-    },
-    {
-      "topic": "culture",
-      "source": "ውክፔዲያ",
       "title": "ጊታር",
       "url": "https://am.wikipedia.org/wiki/%E1%8C%8A%E1%89%B3%E1%88%AD",
-      "publishedAt": null
-    },
-    {
-      "topic": "culture",
-      "source": "ውክፔዲያ",
-      "title": "ሙዚቃ",
-      "url": "https://am.wikipedia.org/wiki/%E1%88%99%E1%8B%9A%E1%89%83",
       "publishedAt": null
     },
     {
@@ -339,17 +378,6 @@
       "publishedAt": null
     },
     {
-      "topic": "culture",
-      "source": "ውክፔዲያ",
-      "title": "ቴያትር",
-      "url": "https://am.wikipedia.org/wiki/%E1%89%B4%E1%8B%AB%E1%89%B5%E1%88%AD",
-      "publishedAt": null,
-      "preview": {
-        "source": "article",
-        "file": "baf1fdabb389550a20a57e0f.jpg"
-      }
-    },
-    {
       "topic": "books",
       "source": "ውክፔዲያ",
       "title": "መዝገበ ዕውቀት",
@@ -358,6 +386,28 @@
       "preview": {
         "source": "article",
         "file": "27b1539bf62ff5f0e00ec4f4.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "ውክፔዲያ",
+      "title": "ኦዴሲያ",
+      "url": "https://am.wikipedia.org/wiki/%E1%8A%A6%E1%8B%B4%E1%88%B2%E1%8B%AB",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "18ac4b9bcd4faf0ced0b13c0.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "ውክፔዲያ",
+      "title": "ዶን ኪሖቴ",
+      "url": "https://am.wikipedia.org/wiki/%E1%8B%B6%E1%8A%95_%E1%8A%AA%E1%88%96%E1%89%B4",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "9d52096943433641f4ba528c.jpg"
       }
     },
     {
@@ -391,28 +441,6 @@
     {
       "topic": "books",
       "source": "ውክፔዲያ",
-      "title": "ኦዴሲያ",
-      "url": "https://am.wikipedia.org/wiki/%E1%8A%A6%E1%8B%B4%E1%88%B2%E1%8B%AB",
-      "publishedAt": null,
-      "preview": {
-        "source": "article",
-        "file": "18ac4b9bcd4faf0ced0b13c0.jpg"
-      }
-    },
-    {
-      "topic": "books",
-      "source": "ውክፔዲያ",
-      "title": "ዶን ኪሖቴ",
-      "url": "https://am.wikipedia.org/wiki/%E1%8B%B6%E1%8A%95_%E1%8A%AA%E1%88%96%E1%89%B4",
-      "publishedAt": null,
-      "preview": {
-        "source": "article",
-        "file": "9d52096943433641f4ba528c.jpg"
-      }
-    },
-    {
-      "topic": "books",
-      "source": "ውክፔዲያ",
       "title": "ሥነ ጽሑፍ",
       "url": "https://am.wikipedia.org/wiki/%E1%88%A5%E1%8A%90_%E1%8C%BD%E1%88%91%E1%8D%8D",
       "publishedAt": null
@@ -422,7 +450,11 @@
       "source": "ውክፔዲያ",
       "title": "የቅርጫት ኳስ",
       "url": "https://am.wikipedia.org/wiki/%E1%8B%A8%E1%89%85%E1%88%AD%E1%8C%AB%E1%89%B5_%E1%8A%B3%E1%88%B5",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "cd0ef4f77d7d132b4794a4a7.jpg"
+      }
     },
     {
       "topic": "sports",
@@ -436,7 +468,11 @@
       "source": "ውክፔዲያ",
       "title": "እግር ኳስ",
       "url": "https://am.wikipedia.org/wiki/%E1%8A%A5%E1%8C%8D%E1%88%AD_%E1%8A%B3%E1%88%B5",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "55477b0f20f68d975585cc15.jpg"
+      }
     },
     {
       "topic": "nature",
@@ -463,27 +499,6 @@
     {
       "topic": "nature",
       "source": "ውክፔዲያ",
-      "title": "ቀጭኔ",
-      "url": "https://am.wikipedia.org/wiki/%E1%89%80%E1%8C%AD%E1%8A%94",
-      "publishedAt": null
-    },
-    {
-      "topic": "nature",
-      "source": "ውክፔዲያ",
-      "title": "ዝሆን",
-      "url": "https://am.wikipedia.org/wiki/%E1%8B%9D%E1%88%86%E1%8A%95",
-      "publishedAt": null
-    },
-    {
-      "topic": "nature",
-      "source": "ውክፔዲያ",
-      "title": "ኦርኪድ",
-      "url": "https://am.wikipedia.org/wiki/%E1%8A%A6%E1%88%AD%E1%8A%AA%E1%8B%B5",
-      "publishedAt": null
-    },
-    {
-      "topic": "nature",
-      "source": "ውክፔዲያ",
       "title": "ታላቅ ፓንዳ",
       "url": "https://am.wikipedia.org/wiki/%E1%89%B3%E1%88%8B%E1%89%85_%E1%8D%93%E1%8A%95%E1%8B%B3",
       "publishedAt": null,
@@ -502,6 +517,27 @@
         "source": "article",
         "file": "e34bd111421d81a48b4350b4.jpg"
       }
+    },
+    {
+      "topic": "nature",
+      "source": "ውክፔዲያ",
+      "title": "ቀጭኔ",
+      "url": "https://am.wikipedia.org/wiki/%E1%89%80%E1%8C%AD%E1%8A%94",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "ውክፔዲያ",
+      "title": "ዝሆን",
+      "url": "https://am.wikipedia.org/wiki/%E1%8B%9D%E1%88%86%E1%8A%95",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "ውክፔዲያ",
+      "title": "ኦርኪድ",
+      "url": "https://am.wikipedia.org/wiki/%E1%8A%A6%E1%88%AD%E1%8A%AA%E1%8B%B5",
+      "publishedAt": null
     },
     {
       "topic": "nature",

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "sw",
-  "updatedAt": "2026-12-26T10:30:59Z",
+  "updatedAt": "2026-12-26T11:25:17Z",
   "items": [
     {
       "topic": "technology",
@@ -12,6 +12,28 @@
       "preview": {
         "source": "article",
         "file": "ac234af1aa4950890b6b712d.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Darubini",
+      "url": "https://sw.wikipedia.org/wiki/Darubini",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b3dcb9afb87ed99ffa491c0c.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Baisikeli",
+      "url": "https://sw.wikipedia.org/wiki/Baisikeli",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ddd9a7f223de6f17b6b4f454.jpg"
       }
     },
     {
@@ -47,20 +69,6 @@
       "source": "Wikipedia",
       "title": "Simujanja",
       "url": "https://sw.wikipedia.org/wiki/Simujanja",
-      "publishedAt": null
-    },
-    {
-      "topic": "technology",
-      "source": "Wikipedia",
-      "title": "Chomboanga",
-      "url": "https://sw.wikipedia.org/wiki/Chomboanga",
-      "publishedAt": null
-    },
-    {
-      "topic": "technology",
-      "source": "Wikipedia",
-      "title": "Kamera",
-      "url": "https://sw.wikipedia.org/wiki/Kamera",
       "publishedAt": null
     },
     {
@@ -160,6 +168,17 @@
     {
       "topic": "games",
       "source": "Wikipedia",
+      "title": "Karata",
+      "url": "https://sw.wikipedia.org/wiki/Karata",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "5f4d286c585aaeaf0af35878.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
       "title": "Backgammon",
       "url": "https://sw.wikipedia.org/wiki/Backgammon",
       "publishedAt": null
@@ -183,13 +202,6 @@
       "source": "Wikipedia",
       "title": "Dadu",
       "url": "https://sw.wikipedia.org/wiki/Dadu",
-      "publishedAt": null
-    },
-    {
-      "topic": "games",
-      "source": "Wikipedia",
-      "title": "Karata",
-      "url": "https://sw.wikipedia.org/wiki/Karata",
       "publishedAt": null
     },
     {
@@ -311,6 +323,17 @@
     {
       "topic": "food",
       "source": "Wikipedia",
+      "title": "Pasta",
+      "url": "https://sw.wikipedia.org/wiki/Pasta",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "7855f500cb4a742effc8753b.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
       "title": "Mkate",
       "url": "https://sw.wikipedia.org/wiki/Mkate",
       "publishedAt": null
@@ -334,13 +357,6 @@
       "source": "Wikipedia",
       "title": "Keki",
       "url": "https://sw.wikipedia.org/wiki/Keki",
-      "publishedAt": null
-    },
-    {
-      "topic": "food",
-      "source": "Wikipedia",
-      "title": "Pasta",
-      "url": "https://sw.wikipedia.org/wiki/Pasta",
       "publishedAt": null
     },
     {
@@ -368,13 +384,6 @@
     {
       "topic": "culture",
       "source": "Wikipedia",
-      "title": "Usanifu majengo",
-      "url": "https://sw.wikipedia.org/wiki/Usanifu_majengo",
-      "publishedAt": null
-    },
-    {
-      "topic": "culture",
-      "source": "Wikipedia",
       "title": "Piano",
       "url": "https://sw.wikipedia.org/wiki/Piano",
       "publishedAt": null,
@@ -393,6 +402,13 @@
         "source": "article",
         "file": "6a5b4abc728d826187b4d038.jpg"
       }
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Usanifu majengo",
+      "url": "https://sw.wikipedia.org/wiki/Usanifu_majengo",
+      "publishedAt": null
     },
     {
       "topic": "culture",
@@ -462,6 +478,17 @@
     {
       "topic": "books",
       "source": "Wikipedia",
+      "title": "Maktaba",
+      "url": "https://sw.wikipedia.org/wiki/Maktaba",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c5db011e9ae692a63e0b0518.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
       "title": "Kamusi",
       "url": "https://sw.wikipedia.org/wiki/Kamusi",
       "publishedAt": null
@@ -476,13 +503,6 @@
     {
       "topic": "books",
       "source": "Wikipedia",
-      "title": "Maktaba",
-      "url": "https://sw.wikipedia.org/wiki/Maktaba",
-      "publishedAt": null
-    },
-    {
-      "topic": "books",
-      "source": "Wikipedia",
       "title": "Alfu Lela U Lela",
       "url": "https://sw.wikipedia.org/wiki/Alfu_Lela_U_Lela",
       "publishedAt": null
@@ -492,14 +512,33 @@
       "source": "Wikipedia",
       "title": "Mpira wa miguu",
       "url": "https://sw.wikipedia.org/wiki/Mpira_wa_miguu",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "1b625c047aa6ee38f37393a1.jpg"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipedia",
       "title": "Baseball",
       "url": "https://sw.wikipedia.org/wiki/Baseball",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "8906b5e933e6c247ce9bfdcc.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Mpira wa kikapu",
+      "url": "https://sw.wikipedia.org/wiki/Mpira_wa_kikapu",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a58b6bdf478797573dbd20ad.jpg"
+      }
     },
     {
       "topic": "sports",
@@ -527,13 +566,6 @@
       "source": "Wikipedia",
       "title": "Michezo ya Olimpiki",
       "url": "https://sw.wikipedia.org/wiki/Michezo_ya_Olimpiki",
-      "publishedAt": null
-    },
-    {
-      "topic": "sports",
-      "source": "Wikipedia",
-      "title": "Mpira wa kikapu",
-      "url": "https://sw.wikipedia.org/wiki/Mpira_wa_kikapu",
       "publishedAt": null
     },
     {

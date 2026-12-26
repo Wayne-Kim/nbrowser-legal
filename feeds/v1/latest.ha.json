@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "ha",
-  "updatedAt": "2026-12-26T10:30:59Z",
+  "updatedAt": "2026-12-26T11:25:17Z",
   "items": [
     {
       "topic": "technology",
@@ -17,29 +17,41 @@
     {
       "topic": "technology",
       "source": "Wikipedia",
-      "title": "Saƙago",
-      "url": "https://ha.wikipedia.org/wiki/Sa%C6%99ago",
-      "publishedAt": null
-    },
-    {
-      "topic": "technology",
-      "source": "Wikipedia",
       "title": "Yanar gizo",
       "url": "https://ha.wikipedia.org/wiki/Yanar_gizo",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c0b4cbca95bd22b8f24ebcb0.jpg"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Komfuta",
       "url": "https://ha.wikipedia.org/wiki/Komfuta",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "35c512d20972596c50e613e8.jpg"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Keke",
       "url": "https://ha.wikipedia.org/wiki/Keke",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a22f8a8db2797ca340616560.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Saƙago",
+      "url": "https://ha.wikipedia.org/wiki/Sa%C6%99ago",
       "publishedAt": null
     },
     {
@@ -154,29 +166,41 @@
     {
       "topic": "games",
       "source": "Wikipedia",
-      "title": "Wasan allo",
-      "url": "https://ha.wikipedia.org/wiki/Wasan_allo",
-      "publishedAt": null
-    },
-    {
-      "topic": "games",
-      "source": "Wikipedia",
       "title": "Wasan Bidiyo",
       "url": "https://ha.wikipedia.org/wiki/Wasan_Bidiyo",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "99186d56aa9b1b4a3ff4ee9f.jpg"
+      }
     },
     {
       "topic": "games",
       "source": "Wikipedia",
       "title": "Toy (Abin Wasan Yara)",
       "url": "https://ha.wikipedia.org/wiki/Toy_(Abin_Wasan_Yara)",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "130d27f3f2eba7872942a05c.jpg"
+      }
     },
     {
       "topic": "games",
       "source": "Wikipedia",
       "title": "Wasa",
       "url": "https://ha.wikipedia.org/wiki/Wasa",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a655108db3441696f572f4e2.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Wasan allo",
+      "url": "https://ha.wikipedia.org/wiki/Wasan_allo",
       "publishedAt": null
     },
     {
@@ -299,6 +323,17 @@
     {
       "topic": "food",
       "source": "Wikipedia",
+      "title": "Kek",
+      "url": "https://ha.wikipedia.org/wiki/Kek",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "58fba805b4906ff89101337c.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
       "title": "Pizza",
       "url": "https://ha.wikipedia.org/wiki/Pizza",
       "publishedAt": null
@@ -323,17 +358,6 @@
       "title": "Cuku",
       "url": "https://ha.wikipedia.org/wiki/Cuku",
       "publishedAt": null
-    },
-    {
-      "topic": "food",
-      "source": "Wikipedia",
-      "title": "Kek",
-      "url": "https://ha.wikipedia.org/wiki/Kek",
-      "publishedAt": null,
-      "preview": {
-        "source": "article",
-        "file": "58fba805b4906ff89101337c.jpg"
-      }
     },
     {
       "topic": "culture",
@@ -393,23 +417,75 @@
     {
       "topic": "culture",
       "source": "Wikipedia",
-      "title": "Rawa",
-      "url": "https://ha.wikipedia.org/wiki/Rawa",
-      "publishedAt": null
-    },
-    {
-      "topic": "culture",
-      "source": "Wikipedia",
       "title": "Karatun zanen gine-gine",
       "url": "https://ha.wikipedia.org/wiki/Karatun_zanen_gine-gine",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "4e653cf713740f6e1dbfc3f9.jpg"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipedia",
       "title": "Tukwane",
       "url": "https://ha.wikipedia.org/wiki/Tukwane",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "00915a1f3fcc620c4ab88cbe.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Rawa",
+      "url": "https://ha.wikipedia.org/wiki/Rawa",
       "publishedAt": null
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Waƙa",
+      "url": "https://ha.wikipedia.org/wiki/Wa%C6%99a",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "6b10de111b3ccdbcbb1e0611.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Ƙagaggen Labari",
+      "url": "https://ha.wikipedia.org/wiki/%C6%98agaggen_Labari",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "5480cce2c429476348145e2b.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Littafi",
+      "url": "https://ha.wikipedia.org/wiki/Littafi",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "49f3825d54df8a18507c6e21.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Epic Poetry",
+      "url": "https://ha.wikipedia.org/wiki/Epic_Poetry",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3343ed779612473ac09e7f69.jpg"
+      }
     },
     {
       "topic": "books",
@@ -421,36 +497,8 @@
     {
       "topic": "books",
       "source": "Wikipedia",
-      "title": "Waƙa",
-      "url": "https://ha.wikipedia.org/wiki/Wa%C6%99a",
-      "publishedAt": null
-    },
-    {
-      "topic": "books",
-      "source": "Wikipedia",
       "title": "Adabi",
       "url": "https://ha.wikipedia.org/wiki/Adabi",
-      "publishedAt": null
-    },
-    {
-      "topic": "books",
-      "source": "Wikipedia",
-      "title": "Ƙagaggen Labari",
-      "url": "https://ha.wikipedia.org/wiki/%C6%98agaggen_Labari",
-      "publishedAt": null
-    },
-    {
-      "topic": "books",
-      "source": "Wikipedia",
-      "title": "Littafi",
-      "url": "https://ha.wikipedia.org/wiki/Littafi",
-      "publishedAt": null
-    },
-    {
-      "topic": "books",
-      "source": "Wikipedia",
-      "title": "Epic Poetry",
-      "url": "https://ha.wikipedia.org/wiki/Epic_Poetry",
       "publishedAt": null
     },
     {
@@ -503,15 +551,19 @@
     {
       "topic": "sports",
       "source": "Wikipedia",
-      "title": "Kungiyar Kwallon Kafa",
-      "url": "https://ha.wikipedia.org/wiki/Kungiyar_Kwallon_Kafa",
-      "publishedAt": null
+      "title": "Kwallon kwando",
+      "url": "https://ha.wikipedia.org/wiki/Kwallon_kwando",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "4418e504e676a1dd3e559df8.jpg"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipedia",
-      "title": "Kwallon kwando",
-      "url": "https://ha.wikipedia.org/wiki/Kwallon_kwando",
+      "title": "Kungiyar Kwallon Kafa",
+      "url": "https://ha.wikipedia.org/wiki/Kungiyar_Kwallon_Kafa",
       "publishedAt": null
     },
     {
@@ -520,6 +572,17 @@
       "title": "Gasar Olympic",
       "url": "https://ha.wikipedia.org/wiki/Gasar_Olympic",
       "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Malam buɗe littafi",
+      "url": "https://ha.wikipedia.org/wiki/Malam_bu%C9%97e_littafi",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "6c6c7e2b7d5253f4b6a355af.jpg"
+      }
     },
     {
       "topic": "nature",
@@ -545,16 +608,13 @@
     {
       "topic": "nature",
       "source": "Wikipedia",
-      "title": "Malam buɗe littafi",
-      "url": "https://ha.wikipedia.org/wiki/Malam_bu%C9%97e_littafi",
-      "publishedAt": null
-    },
-    {
-      "topic": "nature",
-      "source": "Wikipedia",
       "title": "Giwa",
       "url": "https://ha.wikipedia.org/wiki/Giwa",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "37a5a231d124e049400e17a2.jpg"
+      }
     }
   ]
 }

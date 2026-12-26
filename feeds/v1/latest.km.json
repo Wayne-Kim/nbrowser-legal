@@ -1,14 +1,40 @@
 {
   "version": 1,
   "language": "km",
-  "updatedAt": "2026-12-26T10:30:59Z",
+  "updatedAt": "2026-12-26T11:25:17Z",
   "items": [
     {
       "topic": "technology",
       "source": "វិគីភីឌា",
       "title": "កាមេរ៉ា",
       "url": "https://km.wikipedia.org/wiki/%E1%9E%80%E1%9E%B6%E1%9E%98%E1%9F%81%E1%9E%9A%E1%9F%89%E1%9E%B6",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e9562ba2c113c8358817c1b2.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "វិគីភីឌា",
+      "title": "យន្តហោះ",
+      "url": "https://km.wikipedia.org/wiki/%E1%9E%99%E1%9E%93%E1%9F%92%E1%9E%8F%E1%9E%A0%E1%9F%84%E1%9F%87",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "cd8006918d01888e98889994.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "វិគីភីឌា",
+      "title": "មីក្រូទស្សន៍",
+      "url": "https://km.wikipedia.org/wiki/%E1%9E%98%E1%9E%B8%E1%9E%80%E1%9F%92%E1%9E%9A%E1%9E%BC%E1%9E%91%E1%9E%9F%E1%9F%92%E1%9E%9F%E1%9E%93%E1%9F%8D",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c434c46804ffdc530048c976.jpg"
+      }
     },
     {
       "topic": "technology",
@@ -29,20 +55,6 @@
       "source": "វិគីភីឌា",
       "title": "ទូរស័ព្ទ",
       "url": "https://km.wikipedia.org/wiki/%E1%9E%91%E1%9E%BC%E1%9E%9A%E1%9E%9F%E1%9F%90%E1%9E%96%E1%9F%92%E1%9E%91",
-      "publishedAt": null
-    },
-    {
-      "topic": "technology",
-      "source": "វិគីភីឌា",
-      "title": "យន្តហោះ",
-      "url": "https://km.wikipedia.org/wiki/%E1%9E%99%E1%9E%93%E1%9F%92%E1%9E%8F%E1%9E%A0%E1%9F%84%E1%9F%87",
-      "publishedAt": null
-    },
-    {
-      "topic": "technology",
-      "source": "វិគីភីឌា",
-      "title": "មីក្រូទស្សន៍",
-      "url": "https://km.wikipedia.org/wiki/%E1%9E%98%E1%9E%B8%E1%9E%80%E1%9F%92%E1%9E%9A%E1%9E%BC%E1%9E%91%E1%9E%9F%E1%9F%92%E1%9E%9F%E1%9E%93%E1%9F%8D",
       "publishedAt": null
     },
     {
@@ -174,7 +186,11 @@
       "source": "វិគីភីឌា",
       "title": "ប៉ារីស",
       "url": "https://km.wikipedia.org/wiki/%E1%9E%94%E1%9F%89%E1%9E%B6%E1%9E%9A%E1%9E%B8%E1%9E%9F",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "cadf8a62958a6030a7ad2483.jpg"
+      }
     },
     {
       "topic": "travel",
@@ -297,6 +313,28 @@
     {
       "topic": "culture",
       "source": "វិគីភីឌា",
+      "title": "ល្ខោន",
+      "url": "https://km.wikipedia.org/wiki/%E1%9E%9B%E1%9F%92%E1%9E%81%E1%9F%84%E1%9E%93",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "baf1fdabb389550a20a57e0f.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "វិគីភីឌា",
+      "title": "សារមន្ទីរ",
+      "url": "https://km.wikipedia.org/wiki/%E1%9E%9F%E1%9E%B6%E1%9E%9A%E1%9E%98%E1%9E%93%E1%9F%92%E1%9E%91%E1%9E%B8%E1%9E%9A",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "303a1aaced935410ba4369a9.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "វិគីភីឌា",
       "title": "វប្បធម៌",
       "url": "https://km.wikipedia.org/wiki/%E1%9E%9C%E1%9E%94%E1%9F%92%E1%9E%94%E1%9E%92%E1%9E%98%E1%9F%8C",
       "publishedAt": null
@@ -328,24 +366,6 @@
       "title": "ភារតៈនាដយ័ម",
       "url": "https://km.wikipedia.org/wiki/%E1%9E%97%E1%9E%B6%E1%9E%9A%E1%9E%8F%E1%9F%88%E1%9E%93%E1%9E%B6%E1%9E%8A%E1%9E%99%E1%9F%90%E1%9E%98",
       "publishedAt": null
-    },
-    {
-      "topic": "culture",
-      "source": "វិគីភីឌា",
-      "title": "សារមន្ទីរ",
-      "url": "https://km.wikipedia.org/wiki/%E1%9E%9F%E1%9E%B6%E1%9E%9A%E1%9E%98%E1%9E%93%E1%9F%92%E1%9E%91%E1%9E%B8%E1%9E%9A",
-      "publishedAt": null
-    },
-    {
-      "topic": "culture",
-      "source": "វិគីភីឌា",
-      "title": "ល្ខោន",
-      "url": "https://km.wikipedia.org/wiki/%E1%9E%9B%E1%9F%92%E1%9E%81%E1%9F%84%E1%9E%93",
-      "publishedAt": null,
-      "preview": {
-        "source": "article",
-        "file": "baf1fdabb389550a20a57e0f.jpg"
-      }
     },
     {
       "topic": "books",
@@ -389,15 +409,19 @@
     {
       "topic": "sports",
       "source": "វិគីភីឌា",
-      "title": "កីឡាអូឡាំពិក",
-      "url": "https://km.wikipedia.org/wiki/%E1%9E%80%E1%9E%B8%E1%9E%A1%E1%9E%B6%E1%9E%A2%E1%9E%BC%E1%9E%A1%E1%9E%B6%E1%9F%86%E1%9E%96%E1%9E%B7%E1%9E%80",
-      "publishedAt": null
+      "title": "បាល់ទាត់",
+      "url": "https://km.wikipedia.org/wiki/%E1%9E%94%E1%9E%B6%E1%9E%9B%E1%9F%8B%E1%9E%91%E1%9E%B6%E1%9E%8F%E1%9F%8B",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "dede2016aed647125b681424.jpg"
+      }
     },
     {
       "topic": "sports",
       "source": "វិគីភីឌា",
-      "title": "បាល់ទាត់",
-      "url": "https://km.wikipedia.org/wiki/%E1%9E%94%E1%9E%B6%E1%9E%9B%E1%9F%8B%E1%9E%91%E1%9E%B6%E1%9E%8F%E1%9F%8B",
+      "title": "កីឡាអូឡាំពិក",
+      "url": "https://km.wikipedia.org/wiki/%E1%9E%80%E1%9E%B8%E1%9E%A1%E1%9E%B6%E1%9E%A2%E1%9E%BC%E1%9E%A1%E1%9E%B6%E1%9F%86%E1%9E%96%E1%9E%B7%E1%9E%80",
       "publishedAt": null
     },
     {
@@ -421,15 +445,19 @@
     {
       "topic": "nature",
       "source": "វិគីភីឌា",
-      "title": "ត្រីផ្សោតនៅកម្ពុជា",
-      "url": "https://km.wikipedia.org/wiki/%E1%9E%8F%E1%9F%92%E1%9E%9A%E1%9E%B8%E1%9E%95%E1%9F%92%E1%9E%9F%E1%9F%84%E1%9E%8F%E1%9E%93%E1%9F%85%E1%9E%80%E1%9E%98%E1%9F%92%E1%9E%96%E1%9E%BB%E1%9E%87%E1%9E%B6",
-      "publishedAt": null
+      "title": "គជសារ",
+      "url": "https://km.wikipedia.org/wiki/%E1%9E%82%E1%9E%87%E1%9E%9F%E1%9E%B6%E1%9E%9A",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "1080e811450db14b540395e9.jpg"
+      }
     },
     {
       "topic": "nature",
       "source": "វិគីភីឌា",
-      "title": "គជសារ",
-      "url": "https://km.wikipedia.org/wiki/%E1%9E%82%E1%9E%87%E1%9E%9F%E1%9E%B6%E1%9E%9A",
+      "title": "ត្រីផ្សោតនៅកម្ពុជា",
+      "url": "https://km.wikipedia.org/wiki/%E1%9E%8F%E1%9F%92%E1%9E%9A%E1%9E%B8%E1%9E%95%E1%9F%92%E1%9E%9F%E1%9F%84%E1%9E%8F%E1%9E%93%E1%9F%85%E1%9E%80%E1%9E%98%E1%9F%92%E1%9E%96%E1%9E%BB%E1%9E%87%E1%9E%B6",
       "publishedAt": null
     }
   ]

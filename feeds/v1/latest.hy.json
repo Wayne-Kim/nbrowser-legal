@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "hy",
-  "updatedAt": "2026-12-26T10:30:59Z",
+  "updatedAt": "2026-12-26T11:25:17Z",
   "items": [
     {
       "topic": "technology",
@@ -188,6 +188,28 @@
     {
       "topic": "games",
       "source": "Վիքիպեդիա",
+      "title": "Խաղ",
+      "url": "https://hy.wikipedia.org/wiki/%D4%BD%D5%A1%D5%B2",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a655108db3441696f572f4e2.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Վիքիպեդիա",
+      "title": "Խաղաքարտեր",
+      "url": "https://hy.wikipedia.org/wiki/%D4%BD%D5%A1%D5%B2%D5%A1%D6%84%D5%A1%D6%80%D5%BF%D5%A5%D6%80",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "d2398e0f4cef765d0426ed01.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Վիքիպեդիա",
       "title": "Համակարգչային խաղ",
       "url": "https://hy.wikipedia.org/wiki/%D5%80%D5%A1%D5%B4%D5%A1%D5%AF%D5%A1%D6%80%D5%A3%D5%B9%D5%A1%D5%B5%D5%AB%D5%B6_%D5%AD%D5%A1%D5%B2",
       "publishedAt": null
@@ -209,22 +231,8 @@
     {
       "topic": "games",
       "source": "Վիքիպեդիա",
-      "title": "Խաղ",
-      "url": "https://hy.wikipedia.org/wiki/%D4%BD%D5%A1%D5%B2",
-      "publishedAt": null
-    },
-    {
-      "topic": "games",
-      "source": "Վիքիպեդիա",
       "title": "Ռուբիկի խորանարդ",
       "url": "https://hy.wikipedia.org/wiki/%D5%8C%D5%B8%D6%82%D5%A2%D5%AB%D5%AF%D5%AB_%D5%AD%D5%B8%D6%80%D5%A1%D5%B6%D5%A1%D6%80%D5%A4",
-      "publishedAt": null
-    },
-    {
-      "topic": "games",
-      "source": "Վիքիպեդիա",
-      "title": "Մոնոպոլիա (խաղ)",
-      "url": "https://hy.wikipedia.org/wiki/%D5%84%D5%B8%D5%B6%D5%B8%D5%BA%D5%B8%D5%AC%D5%AB%D5%A1_(%D5%AD%D5%A1%D5%B2)",
       "publishedAt": null
     },
     {
@@ -439,6 +447,17 @@
     {
       "topic": "culture",
       "source": "Վիքիպեդիա",
+      "title": "Արվեստ",
+      "url": "https://hy.wikipedia.org/wiki/%D4%B1%D6%80%D5%BE%D5%A5%D5%BD%D5%BF",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f576192094b757011716efe5.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Վիքիպեդիա",
       "title": "Քանդակագործություն",
       "url": "https://hy.wikipedia.org/wiki/%D5%94%D5%A1%D5%B6%D5%A4%D5%A1%D5%AF%D5%A1%D5%A3%D5%B8%D6%80%D5%AE%D5%B8%D6%82%D5%A9%D5%B5%D5%B8%D6%82%D5%B6",
       "publishedAt": null
@@ -462,13 +481,6 @@
       "source": "Վիքիպեդիա",
       "title": "Ճարտարապետություն",
       "url": "https://hy.wikipedia.org/wiki/%D5%83%D5%A1%D6%80%D5%BF%D5%A1%D6%80%D5%A1%D5%BA%D5%A5%D5%BF%D5%B8%D6%82%D5%A9%D5%B5%D5%B8%D6%82%D5%B6",
-      "publishedAt": null
-    },
-    {
-      "topic": "culture",
-      "source": "Վիքիպեդիա",
-      "title": "Պար",
-      "url": "https://hy.wikipedia.org/wiki/%D5%8A%D5%A1%D6%80",
       "publishedAt": null
     },
     {
@@ -617,22 +629,30 @@
     {
       "topic": "sports",
       "source": "Վիքիպեդիա",
+      "title": "Ֆուտբոլ",
+      "url": "https://hy.wikipedia.org/wiki/%D5%96%D5%B8%D6%82%D5%BF%D5%A2%D5%B8%D5%AC",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "58dd1dea4ff028a250f35045.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Վիքիպեդիա",
+      "title": "Վոլեյբոլ",
+      "url": "https://hy.wikipedia.org/wiki/%D5%8E%D5%B8%D5%AC%D5%A5%D5%B5%D5%A2%D5%B8%D5%AC",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "1f7c81fceac44f35c0e8776d.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Վիքիպեդիա",
       "title": "Օլիմպիական խաղեր",
       "url": "https://hy.wikipedia.org/wiki/%D5%95%D5%AC%D5%AB%D5%B4%D5%BA%D5%AB%D5%A1%D5%AF%D5%A1%D5%B6_%D5%AD%D5%A1%D5%B2%D5%A5%D6%80",
-      "publishedAt": null
-    },
-    {
-      "topic": "sports",
-      "source": "Վիքիպեդիա",
-      "title": "Հեծանվավարություն",
-      "url": "https://hy.wikipedia.org/wiki/%D5%80%D5%A5%D5%AE%D5%A1%D5%B6%D5%BE%D5%A1%D5%BE%D5%A1%D6%80%D5%B8%D6%82%D5%A9%D5%B5%D5%B8%D6%82%D5%B6",
-      "publishedAt": null
-    },
-    {
-      "topic": "sports",
-      "source": "Վիքիպեդիա",
-      "title": "Նետաձգություն",
-      "url": "https://hy.wikipedia.org/wiki/%D5%86%D5%A5%D5%BF%D5%A1%D5%B1%D5%A3%D5%B8%D6%82%D5%A9%D5%B5%D5%B8%D6%82%D5%B6",
       "publishedAt": null
     },
     {
@@ -693,6 +713,17 @@
     {
       "topic": "nature",
       "source": "Վիքիպեդիա",
+      "title": "Խոնավ անտառներ",
+      "url": "https://hy.wikipedia.org/wiki/%D4%BD%D5%B8%D5%B6%D5%A1%D5%BE_%D5%A1%D5%B6%D5%BF%D5%A1%D5%BC%D5%B6%D5%A5%D6%80",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c2317755bef91c93965a3100.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Վիքիպեդիա",
       "title": "Ձյունահովազ",
       "url": "https://hy.wikipedia.org/wiki/%D5%81%D5%B5%D5%B8%D6%82%D5%B6%D5%A1%D5%B0%D5%B8%D5%BE%D5%A1%D5%A6",
       "publishedAt": null
@@ -702,13 +733,6 @@
       "source": "Վիքիպեդիա",
       "title": "Կապույտ կետ",
       "url": "https://hy.wikipedia.org/wiki/%D4%BF%D5%A1%D5%BA%D5%B8%D6%82%D5%B5%D5%BF_%D5%AF%D5%A5%D5%BF",
-      "publishedAt": null
-    },
-    {
-      "topic": "nature",
-      "source": "Վիքիպեդիա",
-      "title": "Վագր",
-      "url": "https://hy.wikipedia.org/wiki/%D5%8E%D5%A1%D5%A3%D6%80",
       "publishedAt": null
     }
   ]

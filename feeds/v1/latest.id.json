@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "id",
-  "updatedAt": "2026-12-26T10:51:22Z",
+  "updatedAt": "2026-12-26T11:25:17Z",
   "checkedAt": "2026-12-26T10:51:22Z",
   "items": [
     {
@@ -123,13 +123,6 @@
     {
       "topic": "science",
       "source": "Wikipedia",
-      "title": "Bintang",
-      "url": "https://id.wikipedia.org/wiki/Bintang",
-      "publishedAt": null
-    },
-    {
-      "topic": "science",
-      "source": "Wikipedia",
       "title": "Bulan",
       "url": "https://id.wikipedia.org/wiki/Bulan",
       "publishedAt": null,
@@ -181,6 +174,13 @@
         "source": "article",
         "file": "e136ac4c7b3b252bf54059a3.jpg"
       }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Bintang",
+      "url": "https://id.wikipedia.org/wiki/Bintang",
+      "publishedAt": null
     },
     {
       "topic": "science",
@@ -247,22 +247,30 @@
     {
       "topic": "games",
       "source": "Wikipedia",
+      "title": "Layang-layang",
+      "url": "https://id.wikipedia.org/wiki/Layang-layang",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "68fcb9aa8d8707b42173e264.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Permainan papan",
+      "url": "https://id.wikipedia.org/wiki/Permainan_papan",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c6201cbe8dc63d4d47fa14b3.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
       "title": "Igo",
       "url": "https://id.wikipedia.org/wiki/Igo",
-      "publishedAt": null
-    },
-    {
-      "topic": "games",
-      "source": "Wikipedia",
-      "title": "Kubus Rubik",
-      "url": "https://id.wikipedia.org/wiki/Kubus_Rubik",
-      "publishedAt": null
-    },
-    {
-      "topic": "games",
-      "source": "Wikipedia",
-      "title": "Monopoli (permainan)",
-      "url": "https://id.wikipedia.org/wiki/Monopoli_(permainan)",
       "publishedAt": null
     },
     {
@@ -334,15 +342,19 @@
     {
       "topic": "travel",
       "source": "Wikipedia",
-      "title": "Istanbul",
-      "url": "https://id.wikipedia.org/wiki/Istanbul",
-      "publishedAt": null
+      "title": "Angkor Wat",
+      "url": "https://id.wikipedia.org/wiki/Angkor_Wat",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "4e3dcc993e88520fe901a302.jpg"
+      }
     },
     {
       "topic": "travel",
       "source": "Wikipedia",
-      "title": "Paris",
-      "url": "https://id.wikipedia.org/wiki/Paris",
+      "title": "Istanbul",
+      "url": "https://id.wikipedia.org/wiki/Istanbul",
       "publishedAt": null
     },
     {
@@ -663,6 +675,17 @@
     {
       "topic": "sports",
       "source": "Wikipedia",
+      "title": "Tinju",
+      "url": "https://id.wikipedia.org/wiki/Tinju",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "224fc5dc50f5bb9f4b913354.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
       "title": "Olimpiade",
       "url": "https://id.wikipedia.org/wiki/Olimpiade",
       "publishedAt": null
@@ -672,13 +695,6 @@
       "source": "Wikipedia",
       "title": "Sepak bola",
       "url": "https://id.wikipedia.org/wiki/Sepak_bola",
-      "publishedAt": null
-    },
-    {
-      "topic": "sports",
-      "source": "Wikipedia",
-      "title": "Kriket",
-      "url": "https://id.wikipedia.org/wiki/Kriket",
       "publishedAt": null
     },
     {

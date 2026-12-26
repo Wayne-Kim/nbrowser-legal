@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "hu",
-  "updatedAt": "2026-12-26T10:30:59Z",
+  "updatedAt": "2026-12-26T11:25:17Z",
   "items": [
     {
       "topic": "technology",
@@ -17,15 +17,41 @@
     {
       "topic": "technology",
       "source": "Wikipédia",
-      "title": "Távcső",
-      "url": "https://hu.wikipedia.org/wiki/T%C3%A1vcs%C5%91",
-      "publishedAt": null
+      "title": "Internet",
+      "url": "https://hu.wikipedia.org/wiki/Internet",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "5d9c4112225b3a958ee88878.jpg"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipédia",
-      "title": "Internet",
-      "url": "https://hu.wikipedia.org/wiki/Internet",
+      "title": "Számítógép",
+      "url": "https://hu.wikipedia.org/wiki/Sz%C3%A1m%C3%ADt%C3%B3g%C3%A9p",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "893c8e179e5b7c44643c19a1.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipédia",
+      "title": "Telefonkészülék",
+      "url": "https://hu.wikipedia.org/wiki/Telefonk%C3%A9sz%C3%BCl%C3%A9k",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3ae4c08a833a1580bf8e188b.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipédia",
+      "title": "Távcső",
+      "url": "https://hu.wikipedia.org/wiki/T%C3%A1vcs%C5%91",
       "publishedAt": null
     },
     {
@@ -45,22 +71,8 @@
     {
       "topic": "technology",
       "source": "Wikipédia",
-      "title": "Számítógép",
-      "url": "https://hu.wikipedia.org/wiki/Sz%C3%A1m%C3%ADt%C3%B3g%C3%A9p",
-      "publishedAt": null
-    },
-    {
-      "topic": "technology",
-      "source": "Wikipédia",
       "title": "Légi jármű",
       "url": "https://hu.wikipedia.org/wiki/L%C3%A9gi_j%C3%A1rm%C5%B1",
-      "publishedAt": null
-    },
-    {
-      "topic": "technology",
-      "source": "Wikipédia",
-      "title": "Telefonkészülék",
-      "url": "https://hu.wikipedia.org/wiki/Telefonk%C3%A9sz%C3%BCl%C3%A9k",
       "publishedAt": null
     },
     {
@@ -187,15 +199,19 @@
     {
       "topic": "games",
       "source": "Wikipédia",
-      "title": "Go (játék)",
-      "url": "https://hu.wikipedia.org/wiki/Go_(j%C3%A1t%C3%A9k)",
-      "publishedAt": null
+      "title": "Rubik-kocka",
+      "url": "https://hu.wikipedia.org/wiki/Rubik-kocka",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c2e59baa4bb0cf070a375d83.jpg"
+      }
     },
     {
       "topic": "games",
       "source": "Wikipédia",
-      "title": "Rubik-kocka",
-      "url": "https://hu.wikipedia.org/wiki/Rubik-kocka",
+      "title": "Go (játék)",
+      "url": "https://hu.wikipedia.org/wiki/Go_(j%C3%A1t%C3%A9k)",
       "publishedAt": null
     },
     {
@@ -392,6 +408,28 @@
     {
       "topic": "culture",
       "source": "Wikipédia",
+      "title": "Színházművészet",
+      "url": "https://hu.wikipedia.org/wiki/Sz%C3%ADnh%C3%A1zm%C5%B1v%C3%A9szet",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a2627c92a905d5a28977b230.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipédia",
+      "title": "Szobrászat",
+      "url": "https://hu.wikipedia.org/wiki/Szobr%C3%A1szat",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "73f7ed898a12e2e45a8ffb35.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipédia",
       "title": "Hegedű",
       "url": "https://hu.wikipedia.org/wiki/Heged%C5%B1",
       "publishedAt": null
@@ -406,13 +444,6 @@
     {
       "topic": "culture",
       "source": "Wikipédia",
-      "title": "Színházművészet",
-      "url": "https://hu.wikipedia.org/wiki/Sz%C3%ADnh%C3%A1zm%C5%B1v%C3%A9szet",
-      "publishedAt": null
-    },
-    {
-      "topic": "culture",
-      "source": "Wikipédia",
       "title": "Zongora",
       "url": "https://hu.wikipedia.org/wiki/Zongora",
       "publishedAt": null
@@ -422,13 +453,6 @@
       "source": "Wikipédia",
       "title": "Gitár",
       "url": "https://hu.wikipedia.org/wiki/Git%C3%A1r",
-      "publishedAt": null
-    },
-    {
-      "topic": "culture",
-      "source": "Wikipédia",
-      "title": "Múzeum",
-      "url": "https://hu.wikipedia.org/wiki/M%C3%BAzeum",
       "publishedAt": null
     },
     {

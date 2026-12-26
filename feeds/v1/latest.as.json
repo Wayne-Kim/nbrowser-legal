@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "as",
-  "updatedAt": "2026-12-26T10:30:59Z",
+  "updatedAt": "2026-12-26T11:25:17Z",
   "items": [
     {
       "topic": "technology",
@@ -30,7 +30,11 @@
       "source": "অসমীয়া ৱিকিপিডিয়া",
       "title": "স্মাৰ্টফোন",
       "url": "https://as.wikipedia.org/wiki/%E0%A6%B8%E0%A7%8D%E0%A6%AE%E0%A6%BE%E0%A7%B0%E0%A7%8D%E0%A6%9F%E0%A6%AB%E0%A7%8B%E0%A6%A8",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "20d051e51bd905c2ee431146.jpg"
+      }
     },
     {
       "topic": "technology",
@@ -206,6 +210,17 @@
     {
       "topic": "games",
       "source": "অসমীয়া ৱিকিপিডিয়া",
+      "title": "খেলনা",
+      "url": "https://as.wikipedia.org/wiki/%E0%A6%96%E0%A7%87%E0%A6%B2%E0%A6%A8%E0%A6%BE",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "80b0cdef703f7153f097a2ce.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "অসমীয়া ৱিকিপিডিয়া",
       "title": "মন'পলি (খেল)",
       "url": "https://as.wikipedia.org/wiki/%E0%A6%AE%E0%A6%A8%27%E0%A6%AA%E0%A6%B2%E0%A6%BF_(%E0%A6%96%E0%A7%87%E0%A6%B2)",
       "publishedAt": null
@@ -215,13 +230,6 @@
       "source": "অসমীয়া ৱিকিপিডিয়া",
       "title": "দবা খেল",
       "url": "https://as.wikipedia.org/wiki/%E0%A6%A6%E0%A6%AC%E0%A6%BE_%E0%A6%96%E0%A7%87%E0%A6%B2",
-      "publishedAt": null
-    },
-    {
-      "topic": "games",
-      "source": "অসমীয়া ৱিকিপিডিয়া",
-      "title": "ৰুবিকৰ কিউব",
-      "url": "https://as.wikipedia.org/wiki/%E0%A7%B0%E0%A7%81%E0%A6%AC%E0%A6%BF%E0%A6%95%E0%A7%B0_%E0%A6%95%E0%A6%BF%E0%A6%89%E0%A6%AC",
       "publishedAt": null
     },
     {
@@ -273,7 +281,11 @@
       "source": "অসমীয়া ৱিকিপিডিয়া",
       "title": "এংকৰ ৱাট",
       "url": "https://as.wikipedia.org/wiki/%E0%A6%8F%E0%A6%82%E0%A6%95%E0%A7%B0_%E0%A7%B1%E0%A6%BE%E0%A6%9F",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "4e3dcc993e88520fe901a302.jpg"
+      }
     },
     {
       "topic": "travel",
@@ -365,15 +377,19 @@
     {
       "topic": "food",
       "source": "অসমীয়া ৱিকিপিডিয়া",
-      "title": "চাহ",
-      "url": "https://as.wikipedia.org/wiki/%E0%A6%9A%E0%A6%BE%E0%A6%B9",
-      "publishedAt": null
+      "title": "পনীৰ",
+      "url": "https://as.wikipedia.org/wiki/%E0%A6%AA%E0%A6%A8%E0%A7%80%E0%A7%B0",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "0880184158614201fbac5ad6.jpg"
+      }
     },
     {
       "topic": "food",
       "source": "অসমীয়া ৱিকিপিডিয়া",
-      "title": "কিমচি",
-      "url": "https://as.wikipedia.org/wiki/%E0%A6%95%E0%A6%BF%E0%A6%AE%E0%A6%9A%E0%A6%BF",
+      "title": "চাহ",
+      "url": "https://as.wikipedia.org/wiki/%E0%A6%9A%E0%A6%BE%E0%A6%B9",
       "publishedAt": null
     },
     {
@@ -549,15 +565,19 @@
     {
       "topic": "sports",
       "source": "অসমীয়া ৱিকিপিডিয়া",
-      "title": "অলিম্পিক",
-      "url": "https://as.wikipedia.org/wiki/%E0%A6%85%E0%A6%B2%E0%A6%BF%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%BF%E0%A6%95",
-      "publishedAt": null
+      "title": "বাস্কেটবল",
+      "url": "https://as.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A7%87%E0%A6%9F%E0%A6%AC%E0%A6%B2",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f836854502f4341a2a649b51.jpg"
+      }
     },
     {
       "topic": "sports",
       "source": "অসমীয়া ৱিকিপিডিয়া",
-      "title": "বাস্কেটবল",
-      "url": "https://as.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A7%87%E0%A6%9F%E0%A6%AC%E0%A6%B2",
+      "title": "অলিম্পিক",
+      "url": "https://as.wikipedia.org/wiki/%E0%A6%85%E0%A6%B2%E0%A6%BF%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%BF%E0%A6%95",
       "publishedAt": null
     },
     {
@@ -630,7 +650,11 @@
       "source": "অসমীয়া ৱিকিপিডিয়া",
       "title": "জলপ্ৰপাত",
       "url": "https://as.wikipedia.org/wiki/%E0%A6%9C%E0%A6%B2%E0%A6%AA%E0%A7%8D%E0%A7%B0%E0%A6%AA%E0%A6%BE%E0%A6%A4",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "fe4699bdc683e373588efbdb.jpg"
+      }
     },
     {
       "topic": "nature",

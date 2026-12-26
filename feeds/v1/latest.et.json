@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "et",
-  "updatedAt": "2026-12-26T10:30:59Z",
+  "updatedAt": "2026-12-26T11:25:17Z",
   "items": [
     {
       "topic": "technology",
@@ -23,6 +23,28 @@
       "preview": {
         "source": "article",
         "file": "90faf040f702691ca94afc4a.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Vikipeedia",
+      "title": "Arvuti",
+      "url": "https://et.wikipedia.org/wiki/Arvuti",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "03f8d9b0ba6cc178032856b8.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Vikipeedia",
+      "title": "Mikroskoop",
+      "url": "https://et.wikipedia.org/wiki/Mikroskoop",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "8cfc80a0642477fece3c8727.jpg"
       }
     },
     {
@@ -51,20 +73,6 @@
       "source": "Vikipeedia",
       "title": "Elektrimootor",
       "url": "https://et.wikipedia.org/wiki/Elektrimootor",
-      "publishedAt": null
-    },
-    {
-      "topic": "technology",
-      "source": "Vikipeedia",
-      "title": "Telefon",
-      "url": "https://et.wikipedia.org/wiki/Telefon",
-      "publishedAt": null
-    },
-    {
-      "topic": "technology",
-      "source": "Vikipeedia",
-      "title": "Teleskoop",
-      "url": "https://et.wikipedia.org/wiki/Teleskoop",
       "publishedAt": null
     },
     {
@@ -171,7 +179,33 @@
       "source": "Vikipeedia",
       "title": "Rubiku kuubik",
       "url": "https://et.wikipedia.org/wiki/Rubiku_kuubik",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c2e59baa4bb0cf070a375d83.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Vikipeedia",
+      "title": "Mängukaardid",
+      "url": "https://et.wikipedia.org/wiki/M%C3%A4ngukaardid",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "5abeeb1531e5617f49dd30a2.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Vikipeedia",
+      "title": "Mäng",
+      "url": "https://et.wikipedia.org/wiki/M%C3%A4ng",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ea79e5488fe1b8e8d8cfce5a.jpg"
+      }
     },
     {
       "topic": "games",
@@ -199,20 +233,6 @@
       "source": "Vikipeedia",
       "title": "Mänguasi",
       "url": "https://et.wikipedia.org/wiki/M%C3%A4nguasi",
-      "publishedAt": null
-    },
-    {
-      "topic": "games",
-      "source": "Vikipeedia",
-      "title": "Mängukaardid",
-      "url": "https://et.wikipedia.org/wiki/M%C3%A4ngukaardid",
-      "publishedAt": null
-    },
-    {
-      "topic": "games",
-      "source": "Vikipeedia",
-      "title": "Mäng",
-      "url": "https://et.wikipedia.org/wiki/M%C3%A4ng",
       "publishedAt": null
     },
     {
@@ -388,22 +408,30 @@
     {
       "topic": "culture",
       "source": "Vikipeedia",
-      "title": "Muusika",
-      "url": "https://et.wikipedia.org/wiki/Muusika",
-      "publishedAt": null
-    },
-    {
-      "topic": "culture",
-      "source": "Vikipeedia",
       "title": "Kunst",
       "url": "https://et.wikipedia.org/wiki/Kunst",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "7b1b38c56b6a19ced2b47ecd.jpg"
+      }
     },
     {
       "topic": "culture",
       "source": "Vikipeedia",
       "title": "Ooper",
       "url": "https://et.wikipedia.org/wiki/Ooper",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "513707f0cc3a93916b8c170e.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Vikipeedia",
+      "title": "Muusika",
+      "url": "https://et.wikipedia.org/wiki/Muusika",
       "publishedAt": null
     },
     {
@@ -532,6 +560,17 @@
     {
       "topic": "sports",
       "source": "Vikipeedia",
+      "title": "Korvpall",
+      "url": "https://et.wikipedia.org/wiki/Korvpall",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "7cb12c83b716fa08d2f5ddb6.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Vikipeedia",
       "title": "Nüüdisaegsed olümpiamängud",
       "url": "https://et.wikipedia.org/wiki/N%C3%BC%C3%BCdisaegsed_ol%C3%BCmpiam%C3%A4ngud",
       "publishedAt": null
@@ -541,13 +580,6 @@
       "source": "Vikipeedia",
       "title": "Kriket",
       "url": "https://et.wikipedia.org/wiki/Kriket",
-      "publishedAt": null
-    },
-    {
-      "topic": "sports",
-      "source": "Vikipeedia",
-      "title": "Korvpall",
-      "url": "https://et.wikipedia.org/wiki/Korvpall",
       "publishedAt": null
     },
     {
@@ -596,15 +628,30 @@
     {
       "topic": "nature",
       "source": "Vikipeedia",
-      "title": "Kaelkirjak",
-      "url": "https://et.wikipedia.org/wiki/Kaelkirjak",
-      "publishedAt": null
+      "title": "Vihmamets",
+      "url": "https://et.wikipedia.org/wiki/Vihmamets",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c2317755bef91c93965a3100.jpg"
+      }
     },
     {
       "topic": "nature",
       "source": "Vikipeedia",
-      "title": "Vihmamets",
-      "url": "https://et.wikipedia.org/wiki/Vihmamets",
+      "title": "Päevaliblikad",
+      "url": "https://et.wikipedia.org/wiki/P%C3%A4evaliblikad",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "651149ff2db23f0a8d953499.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Vikipeedia",
+      "title": "Kaelkirjak",
+      "url": "https://et.wikipedia.org/wiki/Kaelkirjak",
       "publishedAt": null
     },
     {
@@ -619,13 +666,6 @@
       "source": "Vikipeedia",
       "title": "Hiidpanda",
       "url": "https://et.wikipedia.org/wiki/Hiidpanda",
-      "publishedAt": null
-    },
-    {
-      "topic": "nature",
-      "source": "Vikipeedia",
-      "title": "Päevaliblikad",
-      "url": "https://et.wikipedia.org/wiki/P%C3%A4evaliblikad",
       "publishedAt": null
     },
     {

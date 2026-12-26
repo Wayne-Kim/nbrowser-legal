@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "te",
-  "updatedAt": "2026-12-26T10:30:59Z",
+  "updatedAt": "2026-12-26T11:25:17Z",
   "items": [
     {
       "topic": "technology",
@@ -130,13 +130,6 @@
     {
       "topic": "science",
       "source": "వికీపీడియా",
-      "title": "సూర్యుడు",
-      "url": "https://te.wikipedia.org/wiki/%E0%B0%B8%E0%B1%82%E0%B0%B0%E0%B1%8D%E0%B0%AF%E0%B1%81%E0%B0%A1%E0%B1%81",
-      "publishedAt": null
-    },
-    {
-      "topic": "science",
-      "source": "వికీపీడియా",
       "title": "గురుడు",
       "url": "https://te.wikipedia.org/wiki/%E0%B0%97%E0%B1%81%E0%B0%B0%E0%B1%81%E0%B0%A1%E0%B1%81",
       "publishedAt": null,
@@ -166,6 +159,13 @@
         "source": "article",
         "file": "8309b37bd0138c1f8ef6b96a.jpg"
       }
+    },
+    {
+      "topic": "science",
+      "source": "వికీపీడియా",
+      "title": "సూర్యుడు",
+      "url": "https://te.wikipedia.org/wiki/%E0%B0%B8%E0%B1%82%E0%B0%B0%E0%B1%8D%E0%B0%AF%E0%B1%81%E0%B0%A1%E0%B1%81",
+      "publishedAt": null
     },
     {
       "topic": "games",
@@ -214,6 +214,17 @@
     {
       "topic": "games",
       "source": "వికీపీడియా",
+      "title": "దాగుడు మూతలు (ఆట)",
+      "url": "https://te.wikipedia.org/wiki/%E0%B0%A6%E0%B0%BE%E0%B0%97%E0%B1%81%E0%B0%A1%E0%B1%81_%E0%B0%AE%E0%B1%82%E0%B0%A4%E0%B0%B2%E0%B1%81_(%E0%B0%86%E0%B0%9F)",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "0ac3af77831d7da64a1dfed4.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "వికీపీడియా",
       "title": "చదరంగం (ఆట)",
       "url": "https://te.wikipedia.org/wiki/%E0%B0%9A%E0%B0%A6%E0%B0%B0%E0%B0%82%E0%B0%97%E0%B0%82_(%E0%B0%86%E0%B0%9F)",
       "publishedAt": null
@@ -230,13 +241,6 @@
       "source": "వికీపీడియా",
       "title": "సుడోకు",
       "url": "https://te.wikipedia.org/wiki/%E0%B0%B8%E0%B1%81%E0%B0%A1%E0%B1%8B%E0%B0%95%E0%B1%81",
-      "publishedAt": null
-    },
-    {
-      "topic": "games",
-      "source": "వికీపీడియా",
-      "title": "గాలిపటం",
-      "url": "https://te.wikipedia.org/wiki/%E0%B0%97%E0%B0%BE%E0%B0%B2%E0%B0%BF%E0%B0%AA%E0%B0%9F%E0%B0%82",
       "publishedAt": null
     },
     {
@@ -308,15 +312,19 @@
     {
       "topic": "travel",
       "source": "వికీపీడియా",
-      "title": "తాజ్ మహల్",
-      "url": "https://te.wikipedia.org/wiki/%E0%B0%A4%E0%B0%BE%E0%B0%9C%E0%B1%8D_%E0%B0%AE%E0%B0%B9%E0%B0%B2%E0%B1%8D",
-      "publishedAt": null
+      "title": "క్యోటో",
+      "url": "https://te.wikipedia.org/wiki/%E0%B0%95%E0%B1%8D%E0%B0%AF%E0%B1%8B%E0%B0%9F%E0%B1%8B",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "0143b78947f094293b7d1596.jpg"
+      }
     },
     {
       "topic": "travel",
       "source": "వికీపీడియా",
-      "title": "వెనిస్",
-      "url": "https://te.wikipedia.org/wiki/%E0%B0%B5%E0%B1%86%E0%B0%A8%E0%B0%BF%E0%B0%B8%E0%B1%8D",
+      "title": "తాజ్ మహల్",
+      "url": "https://te.wikipedia.org/wiki/%E0%B0%A4%E0%B0%BE%E0%B0%9C%E0%B1%8D_%E0%B0%AE%E0%B0%B9%E0%B0%B2%E0%B1%8D",
       "publishedAt": null
     },
     {
@@ -328,6 +336,39 @@
       "preview": {
         "source": "article",
         "file": "09c80ada6f20ae81dcb74e85.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "వికీపీడియా",
+      "title": "తేనె",
+      "url": "https://te.wikipedia.org/wiki/%E0%B0%A4%E0%B1%87%E0%B0%A8%E0%B1%86",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "0cb1758ded46ff23206d13e2.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "వికీపీడియా",
+      "title": "చీజ్",
+      "url": "https://te.wikipedia.org/wiki/%E0%B0%9A%E0%B1%80%E0%B0%9C%E0%B1%8D",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "17084a278de526b3a9cb314b.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "వికీపీడియా",
+      "title": "బియ్యం",
+      "url": "https://te.wikipedia.org/wiki/%E0%B0%AC%E0%B0%BF%E0%B0%AF%E0%B1%8D%E0%B0%AF%E0%B0%82",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f7359c880eec56a741844a16.jpg"
       }
     },
     {
@@ -347,13 +388,6 @@
     {
       "topic": "food",
       "source": "వికీపీడియా",
-      "title": "తేనె",
-      "url": "https://te.wikipedia.org/wiki/%E0%B0%A4%E0%B1%87%E0%B0%A8%E0%B1%86",
-      "publishedAt": null
-    },
-    {
-      "topic": "food",
-      "source": "వికీపీడియా",
       "title": "పిజ్జా",
       "url": "https://te.wikipedia.org/wiki/%E0%B0%AA%E0%B0%BF%E0%B0%9C%E0%B1%8D%E0%B0%9C%E0%B0%BE",
       "publishedAt": null
@@ -361,22 +395,8 @@
     {
       "topic": "food",
       "source": "వికీపీడియా",
-      "title": "చీజ్",
-      "url": "https://te.wikipedia.org/wiki/%E0%B0%9A%E0%B1%80%E0%B0%9C%E0%B1%8D",
-      "publishedAt": null
-    },
-    {
-      "topic": "food",
-      "source": "వికీపీడియా",
       "title": "పెరుగు",
       "url": "https://te.wikipedia.org/wiki/%E0%B0%AA%E0%B1%86%E0%B0%B0%E0%B1%81%E0%B0%97%E0%B1%81",
-      "publishedAt": null
-    },
-    {
-      "topic": "food",
-      "source": "వికీపీడియా",
-      "title": "తేనీరు",
-      "url": "https://te.wikipedia.org/wiki/%E0%B0%A4%E0%B1%87%E0%B0%A8%E0%B1%80%E0%B0%B0%E0%B1%81",
       "publishedAt": null
     },
     {
@@ -655,6 +675,17 @@
     {
       "topic": "nature",
       "source": "వికీపీడియా",
+      "title": "ధృవపు ఎలుగుబంటి",
+      "url": "https://te.wikipedia.org/wiki/%E0%B0%A7%E0%B1%83%E0%B0%B5%E0%B0%AA%E0%B1%81_%E0%B0%8E%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%AC%E0%B0%82%E0%B0%9F%E0%B0%BF",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "137f4994f6d474831f31d36a.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "వికీపీడియా",
       "title": "పులి",
       "url": "https://te.wikipedia.org/wiki/%E0%B0%AA%E0%B1%81%E0%B0%B2%E0%B0%BF",
       "publishedAt": null
@@ -678,13 +709,6 @@
       "source": "వికీపీడియా",
       "title": "సీతాకోకచిలుక",
       "url": "https://te.wikipedia.org/wiki/%E0%B0%B8%E0%B1%80%E0%B0%A4%E0%B0%BE%E0%B0%95%E0%B1%8B%E0%B0%95%E0%B0%9A%E0%B0%BF%E0%B0%B2%E0%B1%81%E0%B0%95",
-      "publishedAt": null
-    },
-    {
-      "topic": "nature",
-      "source": "వికీపీడియా",
-      "title": "జలపాతం",
-      "url": "https://te.wikipedia.org/wiki/%E0%B0%9C%E0%B0%B2%E0%B0%AA%E0%B0%BE%E0%B0%A4%E0%B0%82",
       "publishedAt": null
     }
   ]

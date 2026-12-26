@@ -32,6 +32,10 @@ CDNS = {
     'indomgb.s3.amazonaws.com', 'cdn.prod.www.spiegel.de', 's.france24.com',
     'i.blogs.es', 'media.loom-app.com', 'imgu.web.nhk', 'img.4gamers.com.tw',
     'img.technews.tw', 'img.ithome.com', 'img1.ithome.com', 'cdn8.futura-sciences.com',
+    'wp-assets.orangepage.net', 'former-cdn.cinra.net', 'cdn2.tuoitre.vn',
+    'trthaberstatic.cdn.wp.trt.com.tr', 'i.nefisyemektarifleri.com',
+    'media.ixbt.com', 'images.stopgame.ru', 'newcdn.igromania.ru',
+    'ynet-pic1.yit.co.il', 'ynet-pic2.yit.co.il',
     *(f'img{n}.yna.co.kr' for n in range(10)),
 }
 MAX_HTML = 2 * 1024 * 1024
