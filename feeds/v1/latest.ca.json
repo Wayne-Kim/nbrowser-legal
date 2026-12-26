@@ -1,0 +1,739 @@
+{
+  "version": 1,
+  "language": "ca",
+  "updatedAt": "2026-12-26T10:30:59Z",
+  "items": [
+    {
+      "topic": "technology",
+      "source": "Viquipèdia",
+      "title": "Nau espacial",
+      "url": "https://ca.wikipedia.org/wiki/Nau_espacial",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "fa010e0fd08b1f050ebde418.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Viquipèdia",
+      "title": "Telèfon intel·ligent",
+      "url": "https://ca.wikipedia.org/wiki/Tel%C3%A8fon_intel%C2%B7ligent",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "01005bdc34418df6ffaa9d75.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Viquipèdia",
+      "title": "Telèfon",
+      "url": "https://ca.wikipedia.org/wiki/Tel%C3%A8fon",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f1651b4c84c810060bf10384.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Viquipèdia",
+      "title": "Microscopi",
+      "url": "https://ca.wikipedia.org/wiki/Microscopi",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "52e0324a7f27f72dfe14eeb4.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Viquipèdia",
+      "title": "Impremta",
+      "url": "https://ca.wikipedia.org/wiki/Impremta",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Viquipèdia",
+      "title": "Ordinador",
+      "url": "https://ca.wikipedia.org/wiki/Ordinador",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Viquipèdia",
+      "title": "Robot",
+      "url": "https://ca.wikipedia.org/wiki/Robot",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Viquipèdia",
+      "title": "Internet",
+      "url": "https://ca.wikipedia.org/wiki/Internet",
+      "publishedAt": null
+    },
+    {
+      "topic": "science",
+      "source": "Viquipèdia",
+      "title": "Sol",
+      "url": "https://ca.wikipedia.org/wiki/Sol",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "6df1b991d17a09f3e37a92ff.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Viquipèdia",
+      "title": "Lluna",
+      "url": "https://ca.wikipedia.org/wiki/Lluna",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ed92f5e37e2cff26fd156864.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Viquipèdia",
+      "title": "Mart (planeta)",
+      "url": "https://ca.wikipedia.org/wiki/Mart_(planeta)",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f8eab215aac4a69cefae567c.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Viquipèdia",
+      "title": "Galàxia",
+      "url": "https://ca.wikipedia.org/wiki/Gal%C3%A0xia",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "060408907cbbf39021da20f0.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Viquipèdia",
+      "title": "Tornado",
+      "url": "https://ca.wikipedia.org/wiki/Tornado",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "744db8bf84bc46ce9f557877.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Viquipèdia",
+      "title": "Júpiter (planeta)",
+      "url": "https://ca.wikipedia.org/wiki/J%C3%BApiter_(planeta)",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "818a3e5d34b5ff952e721abf.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Viquipèdia",
+      "title": "Gravetat",
+      "url": "https://ca.wikipedia.org/wiki/Gravetat",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "39d51bfef853df0422916b4f.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Viquipèdia",
+      "title": "Aurora polar",
+      "url": "https://ca.wikipedia.org/wiki/Aurora_polar",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e136ac4c7b3b252bf54059a3.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Viquipèdia",
+      "title": "Cartes de joc",
+      "url": "https://ca.wikipedia.org/wiki/Cartes_de_joc",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "1ef7df0156b8a1d42932ce91.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Viquipèdia",
+      "title": "Jocs",
+      "url": "https://ca.wikipedia.org/wiki/Jocs",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "0ac87812d36bcd8e749f2c22.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Viquipèdia",
+      "title": "Backgammon",
+      "url": "https://ca.wikipedia.org/wiki/Backgammon",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "6c20d18f05895c2cd886e290.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Viquipèdia",
+      "title": "Dau",
+      "url": "https://ca.wikipedia.org/wiki/Dau",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "947bbe6a019b105e24a5daae.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Viquipèdia",
+      "title": "Joc de cartes",
+      "url": "https://ca.wikipedia.org/wiki/Joc_de_cartes",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "7d7fc2c37cd73f96fc939c90.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Viquipèdia",
+      "title": "Joc d'habilitat mental",
+      "url": "https://ca.wikipedia.org/wiki/Joc_d%27habilitat_mental",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e9409fbd25b4dc8b0104e471.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Viquipèdia",
+      "title": "Fet i amagar",
+      "url": "https://ca.wikipedia.org/wiki/Fet_i_amagar",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "4f435b443615bef9a6ecc2b7.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Viquipèdia",
+      "title": "Mahjong",
+      "url": "https://ca.wikipedia.org/wiki/Mahjong",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "8aebf3045dfdab53cdf7dede.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Viquipèdia",
+      "title": "Machu Picchu",
+      "url": "https://ca.wikipedia.org/wiki/Machu_Picchu",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "28cf4287cc305f0e923baa4d.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Viquipèdia",
+      "title": "Colosseu",
+      "url": "https://ca.wikipedia.org/wiki/Colosseu",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "2b8c70c543f74f106e3685d3.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Viquipèdia",
+      "title": "Piràmides de Guiza",
+      "url": "https://ca.wikipedia.org/wiki/Pir%C3%A0mides_de_Guiza",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "95dacb4ac6aa93adafadc78c.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Viquipèdia",
+      "title": "Himàlaia",
+      "url": "https://ca.wikipedia.org/wiki/Him%C3%A0laia",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "abf8e94495c86a711e154ce9.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Viquipèdia",
+      "title": "Gran Canyó",
+      "url": "https://ca.wikipedia.org/wiki/Gran_Cany%C3%B3",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "0eb5d1fd569d547d6181f77d.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Viquipèdia",
+      "title": "París",
+      "url": "https://ca.wikipedia.org/wiki/Par%C3%ADs",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "Viquipèdia",
+      "title": "Taj Mahal",
+      "url": "https://ca.wikipedia.org/wiki/Taj_Mahal",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "Viquipèdia",
+      "title": "Mont Fuji",
+      "url": "https://ca.wikipedia.org/wiki/Mont_Fuji",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "Viquipèdia",
+      "title": "Cafè",
+      "url": "https://ca.wikipedia.org/wiki/Caf%C3%A8",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b8ac11f2452db8dc50348010.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Viquipèdia",
+      "title": "Xocolata",
+      "url": "https://ca.wikipedia.org/wiki/Xocolata",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a12c12be5c8cdc1f2c410810.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Viquipèdia",
+      "title": "Mel",
+      "url": "https://ca.wikipedia.org/wiki/Mel",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "644ee54d9c226a6fb71ab85e.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Viquipèdia",
+      "title": "Te",
+      "url": "https://ca.wikipedia.org/wiki/Te",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "89fc1ec06e932c4e3e098366.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Viquipèdia",
+      "title": "Sushi",
+      "url": "https://ca.wikipedia.org/wiki/Sushi",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a668210fed3e8dba1b69aa18.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Viquipèdia",
+      "title": "Kimtxi",
+      "url": "https://ca.wikipedia.org/wiki/Kimtxi",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "622a7dd54c118b126fcaaeda.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Viquipèdia",
+      "title": "Pastís",
+      "url": "https://ca.wikipedia.org/wiki/Past%C3%ADs",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "58fba805b4906ff89101337c.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Viquipèdia",
+      "title": "Sopa",
+      "url": "https://ca.wikipedia.org/wiki/Sopa",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "8785a6ba20a5eb8ea38258f9.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Viquipèdia",
+      "title": "Pintura",
+      "url": "https://ca.wikipedia.org/wiki/Pintura",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "8e5e508c8d75e4adadea1714.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Viquipèdia",
+      "title": "Cal·ligrafia",
+      "url": "https://ca.wikipedia.org/wiki/Cal%C2%B7ligrafia",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b05a7f0631b77dc6516ce090.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Viquipèdia",
+      "title": "Dansa",
+      "url": "https://ca.wikipedia.org/wiki/Dansa",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "0721e131c4fced312d697da5.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Viquipèdia",
+      "title": "Òpera",
+      "url": "https://ca.wikipedia.org/wiki/%C3%92pera",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "d4902abae899c7e30ac5ddda.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Viquipèdia",
+      "title": "Art",
+      "url": "https://ca.wikipedia.org/wiki/Art",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Viquipèdia",
+      "title": "Escultura",
+      "url": "https://ca.wikipedia.org/wiki/Escultura",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Viquipèdia",
+      "title": "Música",
+      "url": "https://ca.wikipedia.org/wiki/M%C3%BAsica",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Viquipèdia",
+      "title": "Museu",
+      "url": "https://ca.wikipedia.org/wiki/Museu",
+      "publishedAt": null
+    },
+    {
+      "topic": "books",
+      "source": "Viquipèdia",
+      "title": "Mahabharata",
+      "url": "https://ca.wikipedia.org/wiki/Mahabharata",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f73a243293d9dd25ae33bd76.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Viquipèdia",
+      "title": "William Shakespeare",
+      "url": "https://ca.wikipedia.org/wiki/William_Shakespeare",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b41735d1ca926490b74dd882.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Viquipèdia",
+      "title": "Les mil i una nits",
+      "url": "https://ca.wikipedia.org/wiki/Les_mil_i_una_nits",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "74df054fc50bb5f853966cda.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Viquipèdia",
+      "title": "Ilíada",
+      "url": "https://ca.wikipedia.org/wiki/Il%C3%ADada",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "7081dd509277cdde3a8db8bd.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Viquipèdia",
+      "title": "Odissea",
+      "url": "https://ca.wikipedia.org/wiki/Odissea",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e1caf020ca9a2d34b4210790.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Viquipèdia",
+      "title": "El Quixot",
+      "url": "https://ca.wikipedia.org/wiki/El_Quixot",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "9d52096943433641f4ba528c.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Viquipèdia",
+      "title": "El Petit Príncep",
+      "url": "https://ca.wikipedia.org/wiki/El_Petit_Pr%C3%ADncep",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "6a7eacf6217f4c381ac23002.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Viquipèdia",
+      "title": "Hamlet",
+      "url": "https://ca.wikipedia.org/wiki/Hamlet",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3b3cb5e9e1ec01c1f7756db7.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Viquipèdia",
+      "title": "Beisbol",
+      "url": "https://ca.wikipedia.org/wiki/Beisbol",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "1729f85b3c18003e35f86969.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Viquipèdia",
+      "title": "Criquet",
+      "url": "https://ca.wikipedia.org/wiki/Criquet",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ec4f57a67c4bb992057fe4b8.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Viquipèdia",
+      "title": "Tennis",
+      "url": "https://ca.wikipedia.org/wiki/Tennis",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a631f4590a35fdc5db48c370.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Viquipèdia",
+      "title": "Tennis de taula",
+      "url": "https://ca.wikipedia.org/wiki/Tennis_de_taula",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "2591d05f914149b4baae06c1.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Viquipèdia",
+      "title": "Gimnàstica",
+      "url": "https://ca.wikipedia.org/wiki/Gimn%C3%A0stica",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "1bfbc632c15800c8a1275780.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Viquipèdia",
+      "title": "Carrera a peu",
+      "url": "https://ca.wikipedia.org/wiki/Carrera_a_peu",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "efddc23ccd2ab0728ce6a2de.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Viquipèdia",
+      "title": "Jocs Olímpics",
+      "url": "https://ca.wikipedia.org/wiki/Jocs_Ol%C3%ADmpics",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Viquipèdia",
+      "title": "Boxa",
+      "url": "https://ca.wikipedia.org/wiki/Boxa",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Viquipèdia",
+      "title": "Panda gegant",
+      "url": "https://ca.wikipedia.org/wiki/Panda_gegant",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "0f957005f792802b38638405.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Viquipèdia",
+      "title": "Os polar",
+      "url": "https://ca.wikipedia.org/wiki/Os_polar",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3bbb22fdde7125a10fbf13d8.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Viquipèdia",
+      "title": "Rorqual blau",
+      "url": "https://ca.wikipedia.org/wiki/Rorqual_blau",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "1b7717a937bd44ac4089a01e.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Viquipèdia",
+      "title": "Colibrís",
+      "url": "https://ca.wikipedia.org/wiki/Colibr%C3%ADs",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b65ba5f792abbcb9272e8992.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Viquipèdia",
+      "title": "Tigre",
+      "url": "https://ca.wikipedia.org/wiki/Tigre",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3c101f6a212961ce04434851.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Viquipèdia",
+      "title": "Sequoia costanera",
+      "url": "https://ca.wikipedia.org/wiki/Sequoia_costanera",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e092abe4e87598608497a027.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Viquipèdia",
+      "title": "Orquídies",
+      "url": "https://ca.wikipedia.org/wiki/Orqu%C3%ADdies",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Viquipèdia",
+      "title": "Elefants",
+      "url": "https://ca.wikipedia.org/wiki/Elefants",
+      "publishedAt": null
+    }
+  ]
+}

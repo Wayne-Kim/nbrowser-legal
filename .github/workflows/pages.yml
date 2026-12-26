@@ -14,18 +14,26 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     permissions:
       contents: write
     steps:
       - uses: actions/checkout@v7.0.1
         with:
           ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.14'
+      - name: Check feed publisher
+        run: |
+          python3 -m pip install -r scripts/requirements.txt
+          python3 -m unittest discover -s scripts
       - name: Refresh the public feed
         if: github.event_name != 'push'
         run: |
           python3 scripts/publish_feed.py
-          git add feeds/v1/latest.json
+          python3 -m unittest discover -s scripts -k PublishedPreviewTests
+          git add feeds/v1
           if ! git diff --cached --quiet; then
             git -c user.name='github-actions[bot]' \
                 -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \

@@ -1,0 +1,849 @@
+{
+  "version": 1,
+  "language": "it",
+  "updatedAt": "2026-12-26T10:50:39Z",
+  "checkedAt": "2026-12-26T10:50:39Z",
+  "items": [
+    {
+      "topic": "sports",
+      "title": "Serie B: il derby campano Avellino-Juve Stabia apre il 19mo turno",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/26/serie-b-il-derby-campano-avellino-juve-stabia-apre-il-19mo-turno_ad0d44f0-a065-44f4-ac80-e4c31b846e42.html",
+      "publishedAt": "2026-12-26T10:28:57Z",
+      "preview": {
+        "file": "3e5f015badd7613e4e837edb.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "La Premier League in campo per il Boxing Day",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/26/la-premier-league-in-campo-per-il-boxing-day_7a8d2a4d-e0a8-48d3-8e42-a0c1cab93ac1.html",
+      "publishedAt": "2026-12-26T10:17:41Z",
+      "preview": {
+        "file": "7104f90f750bb35ebf9e0c10.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Basket: Nba, LeBron torna in casa dei Lakers da avversario e tifosi lo fischiano",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/sport/basket/2026/12/26/basket-nba-lebron-torna-in-casa-dei-lakers-da-avversario-e-tifosi-lo-fischiano_983d50fe-57f3-40d4-984a-a146252270ce.html",
+      "publishedAt": "2026-12-26T10:04:24Z",
+      "preview": {
+        "file": "3c719feda07e6e9301417062.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Massimiliano Caiazzo attore dell'anno a Capri, Hollywood",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/26/massimiliano-caiazzo-attore-dellanno-a-capri-hollywood_6e9832a2-8a7a-48a8-8144-26b52d5ee5cc.html",
+      "publishedAt": "2026-12-26T09:55:42Z",
+      "preview": {
+        "file": "b9127304afe2759042827d2b.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "E' morto il musicista Sergio Bernetti",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/26/e-morto-il-musicista-sergio-bernetti_29100573-5d4b-4669-8907-30807a299421.html",
+      "publishedAt": "2026-12-26T09:40:26Z",
+      "preview": {
+        "file": "621738c9af0eda5a79cf3060.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Vasco Rossi: 'Buon divertimento a tutti e buon 2027, l'anno del Giubileo Rock'",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/cultura/2026/12/25/vasco-rossi-buon-divertimento-a-tutti-e-buon-2027-lanno-del-giubileo_015be01e-1a62-4084-96bc-5587c656d18b.html",
+      "publishedAt": "2026-12-25T17:01:26Z",
+      "preview": {
+        "file": "e08005b39d7e7908e5ef39a5.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Intelligenza artificiale, Altman propone una nuova agenzia Usa per la sicurezza",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/24/intelligenza-artificiale-altman-propone-una-nuova-agenzia-usa-per-la-sicurezza_abd7b4f2-78c4-4fee-bddf-183ec91dad3c.html",
+      "publishedAt": "2026-12-24T17:04:43Z",
+      "preview": {
+        "file": "84b1584c7231e1883d060ebf.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Tribunale ordina a Meta di interrompere la vendita degli occhiali smart nei Paesi Bassi",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/24/corte-ordina-a-meta-di-interrompere-la-vendita-degli-occhiali-smart-nei-paesi_0a10a57d-fc3f-40f6-9d0d-5ae94b525692.html",
+      "publishedAt": "2026-12-24T14:40:44Z",
+      "preview": {
+        "file": "30ad23672f4e5723d19008d0.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Anthropic introdurrà restrizioni nella ricerca con l'intelligenza artificiale",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/24/anthropic-introdurra-restrizioni-nella-ricerca-con-lintelligenza-artificiale_590a4061-8487-4376-92c8-c5ad12560593.html",
+      "publishedAt": "2026-12-24T10:43:46Z",
+      "preview": {
+        "file": "92200d1ba1573325ca1faced.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Natale con la Superluna più spettacolare dal 2018",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/24/natale-con-la-superluna-piu-grandee-spettacolare-dal-2018-_864a169c-6a7d-478c-a436-81b1a8a02b30.html",
+      "publishedAt": "2026-12-24T09:02:11Z",
+      "preview": {
+        "file": "e98cfb505646fcc6aed27517.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Il cervello delle donne è più resiliente ai cambiamenti dell'età",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/canale_scienza/notizie/biotech/2026/12/24/il-cervello-delle-donne-e-piu-resiliente-ai-cambiamenti-delleta_845feee5-2417-407d-8459-eb7949ab012e.html",
+      "publishedAt": "2026-12-24T07:40:29Z",
+      "preview": {
+        "file": "ad7d171b03032d51fb86eda7.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Rinviato a gennaio il lancio del satellite meteo europeo Metop Sg-B1",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/24/rinviato-a-gennaio-il-lancio-del-satellite-meteo-europeo-metop-sg-b1_afc940a4-7602-40bf-a71d-4e760655b746.html",
+      "publishedAt": "2026-12-24T07:38:45Z",
+      "preview": {
+        "file": "7e599595778acbd9de1e2597.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "10 classici PlayStation Plus aggiunti nel 2026 che vale la pena riscoprire",
+      "source": "PlayStation.Blog Italia",
+      "url": "https://blog.it.playstation.com/2026/12/22/10-classici-playstation-plus-aggiunti-nel-2026-che-vale-la-pena-riscoprire/",
+      "publishedAt": "2026-12-22T16:01:52Z",
+      "preview": {
+        "file": "20313a62e0294e95ec85a73c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "Mega Man: Dual Override arriva il 23 aprile 2027 per PS5 e PS4",
+      "source": "PlayStation.Blog Italia",
+      "url": "https://blog.it.playstation.com/2026/12/22/mega-man-dual-override-arriva-il-23-aprile-2027-per-ps5-e-ps4/",
+      "publishedAt": "2026-12-22T14:18:57Z",
+      "preview": {
+        "file": "1a45dc4a0053ade54a11d2eb.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "Intervista per il 25° anniversario di Final Fantasy X",
+      "source": "PlayStation.Blog Italia",
+      "url": "https://blog.it.playstation.com/2026/12/22/intervista-per-il-25-anniversario-di-final-fantasy-x/",
+      "publishedAt": "2026-12-22T10:25:04Z",
+      "preview": {
+        "file": "7e84f8ad04da662802c8ad03.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Cella solare",
+      "url": "https://it.wikipedia.org/wiki/Cella_solare",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "90faf040f702691ca94afc4a.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Internet",
+      "url": "https://it.wikipedia.org/wiki/Internet",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Computer",
+      "url": "https://it.wikipedia.org/wiki/Computer",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Bicicletta",
+      "url": "https://it.wikipedia.org/wiki/Bicicletta",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Telefono",
+      "url": "https://it.wikipedia.org/wiki/Telefono",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Smartphone",
+      "url": "https://it.wikipedia.org/wiki/Smartphone",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Microscopio",
+      "url": "https://it.wikipedia.org/wiki/Microscopio",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Robot",
+      "url": "https://it.wikipedia.org/wiki/Robot",
+      "publishedAt": null
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Stella",
+      "url": "https://it.wikipedia.org/wiki/Stella",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "d8608ba16f7137eb0ccb5dbe.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Sole",
+      "url": "https://it.wikipedia.org/wiki/Sole",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "6df1b991d17a09f3e37a92ff.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Giove (astronomia)",
+      "url": "https://it.wikipedia.org/wiki/Giove_(astronomia)",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "818a3e5d34b5ff952e721abf.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Luna",
+      "url": "https://it.wikipedia.org/wiki/Luna",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ed92f5e37e2cff26fd156864.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Galassia",
+      "url": "https://it.wikipedia.org/wiki/Galassia",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "060408907cbbf39021da20f0.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Saturno (astronomia)",
+      "url": "https://it.wikipedia.org/wiki/Saturno_(astronomia)",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3ebdbf512dd5dcf18a188b95.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Interazione gravitazionale",
+      "url": "https://it.wikipedia.org/wiki/Interazione_gravitazionale",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "39d51bfef853df0422916b4f.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Aurora polare",
+      "url": "https://it.wikipedia.org/wiki/Aurora_polare",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e136ac4c7b3b252bf54059a3.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Backgammon",
+      "url": "https://it.wikipedia.org/wiki/Backgammon",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "6c20d18f05895c2cd886e290.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Scacchi",
+      "url": "https://it.wikipedia.org/wiki/Scacchi",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Videogioco",
+      "url": "https://it.wikipedia.org/wiki/Videogioco",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Cubo di Rubik",
+      "url": "https://it.wikipedia.org/wiki/Cubo_di_Rubik",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Go (gioco)",
+      "url": "https://it.wikipedia.org/wiki/Go_(gioco)",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Monopoly",
+      "url": "https://it.wikipedia.org/wiki/Monopoly",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Mah Jong",
+      "url": "https://it.wikipedia.org/wiki/Mah_Jong",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Carte da gioco",
+      "url": "https://it.wikipedia.org/wiki/Carte_da_gioco",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Venezia",
+      "url": "https://it.wikipedia.org/wiki/Venezia",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "2aa163bd45d615ce22e7dca7.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Torre Eiffel",
+      "url": "https://it.wikipedia.org/wiki/Torre_Eiffel",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e0d42602da34ded22050b3f9.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Machu Picchu",
+      "url": "https://it.wikipedia.org/wiki/Machu_Picchu",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3d576e9a83890d2ca1e00ae4.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Grande muraglia cinese",
+      "url": "https://it.wikipedia.org/wiki/Grande_muraglia_cinese",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "1b028f679ba90a7db9ddef8a.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Himalaya",
+      "url": "https://it.wikipedia.org/wiki/Himalaya",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "abf8e94495c86a711e154ce9.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Istanbul",
+      "url": "https://it.wikipedia.org/wiki/Istanbul",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Parigi",
+      "url": "https://it.wikipedia.org/wiki/Parigi",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Everest",
+      "url": "https://it.wikipedia.org/wiki/Everest",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Pasta",
+      "url": "https://it.wikipedia.org/wiki/Pasta",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a376a98082cb61064466cf49.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Riso (alimento)",
+      "url": "https://it.wikipedia.org/wiki/Riso_(alimento)",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "31281de5c5082cab8e8019fe.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Miele",
+      "url": "https://it.wikipedia.org/wiki/Miele",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "644ee54d9c226a6fb71ab85e.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Cioccolato",
+      "url": "https://it.wikipedia.org/wiki/Cioccolato",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Caffè",
+      "url": "https://it.wikipedia.org/wiki/Caff%C3%A8",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Pizza",
+      "url": "https://it.wikipedia.org/wiki/Pizza",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Tè",
+      "url": "https://it.wikipedia.org/wiki/T%C3%A8",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Kimchi",
+      "url": "https://it.wikipedia.org/wiki/Kimchi",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Musica",
+      "url": "https://it.wikipedia.org/wiki/Musica",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "271802d5add39a4def4a5288.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Chitarra",
+      "url": "https://it.wikipedia.org/wiki/Chitarra",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b8b808aa3ad0b7c3c1b141cf.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Pittura",
+      "url": "https://it.wikipedia.org/wiki/Pittura",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "156db340bce6a220d7131fb4.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Calligrafia",
+      "url": "https://it.wikipedia.org/wiki/Calligrafia",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b05a7f0631b77dc6516ce090.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Pianoforte",
+      "url": "https://it.wikipedia.org/wiki/Pianoforte",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Violino",
+      "url": "https://it.wikipedia.org/wiki/Violino",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Danza",
+      "url": "https://it.wikipedia.org/wiki/Danza",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Architettura",
+      "url": "https://it.wikipedia.org/wiki/Architettura",
+      "publishedAt": null
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Don Chisciotte della Mancia",
+      "url": "https://it.wikipedia.org/wiki/Don_Chisciotte_della_Mancia",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "9d52096943433641f4ba528c.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Enciclopedia",
+      "url": "https://it.wikipedia.org/wiki/Enciclopedia",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "27b1539bf62ff5f0e00ec4f4.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Iliade",
+      "url": "https://it.wikipedia.org/wiki/Iliade",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "7081dd509277cdde3a8db8bd.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Mahābhārata",
+      "url": "https://it.wikipedia.org/wiki/Mah%C4%81bh%C4%81rata",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f73a243293d9dd25ae33bd76.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Orgoglio e pregiudizio",
+      "url": "https://it.wikipedia.org/wiki/Orgoglio_e_pregiudizio",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f4bfb2c62e25b37945a62188.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Il piccolo principe",
+      "url": "https://it.wikipedia.org/wiki/Il_piccolo_principe",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "6a7eacf6217f4c381ac23002.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Le avventure di Tom Sawyer",
+      "url": "https://it.wikipedia.org/wiki/Le_avventure_di_Tom_Sawyer",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e19446970167d945e3aef1b2.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Letteratura",
+      "url": "https://it.wikipedia.org/wiki/Letteratura",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c17e0322948d32aa6e4cce05.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Pugilato",
+      "url": "https://it.wikipedia.org/wiki/Pugilato",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "abbae66ae414b62e9a37186d.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Pallacanestro",
+      "url": "https://it.wikipedia.org/wiki/Pallacanestro",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "be34082414b9f408a7df560d.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Tennistavolo",
+      "url": "https://it.wikipedia.org/wiki/Tennistavolo",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "2591d05f914149b4baae06c1.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Tennis",
+      "url": "https://it.wikipedia.org/wiki/Tennis",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "80762af64317f561b53cd4f8.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Ciclismo",
+      "url": "https://it.wikipedia.org/wiki/Ciclismo",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "bff71381c5b98cacb5deca69.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Ginnastica",
+      "url": "https://it.wikipedia.org/wiki/Ginnastica",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "1bfbc632c15800c8a1275780.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Calcio (sport)",
+      "url": "https://it.wikipedia.org/wiki/Calcio_(sport)",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Giochi olimpici",
+      "url": "https://it.wikipedia.org/wiki/Giochi_olimpici",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Panthera tigris",
+      "url": "https://it.wikipedia.org/wiki/Panthera_tigris",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e8ecbff3e67f62d74814b997.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Ursus maritimus",
+      "url": "https://it.wikipedia.org/wiki/Ursus_maritimus",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3bbb22fdde7125a10fbf13d8.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Panthera uncia",
+      "url": "https://it.wikipedia.org/wiki/Panthera_uncia",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b79ad9b4a9b23f984d05329a.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Ailuropoda melanoleuca",
+      "url": "https://it.wikipedia.org/wiki/Ailuropoda_melanoleuca",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f925448a5bfce7c71a5b1a93.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Delfino",
+      "url": "https://it.wikipedia.org/wiki/Delfino",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "2e381781c7a2642b2d83f2bb.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Trochilidae",
+      "url": "https://it.wikipedia.org/wiki/Trochilidae",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "45260083d22c2005643f555f.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Farfalla",
+      "url": "https://it.wikipedia.org/wiki/Farfalla",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e34bd111421d81a48b4350b4.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Barriera corallina",
+      "url": "https://it.wikipedia.org/wiki/Barriera_corallina",
+      "publishedAt": null
+    }
+  ]
+}

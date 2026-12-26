@@ -1,0 +1,707 @@
+{
+  "version": 1,
+  "language": "az",
+  "updatedAt": "2026-12-26T10:30:59Z",
+  "items": [
+    {
+      "topic": "technology",
+      "source": "Vikipediya",
+      "title": "Dəmiryol nəqliyyatı",
+      "url": "https://az.wikipedia.org/wiki/D%C9%99miryol_n%C9%99qliyyat%C4%B1",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "9cdb5b9003eb15691cd5f5fe.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Vikipediya",
+      "title": "Telefon",
+      "url": "https://az.wikipedia.org/wiki/Telefon",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ac234af1aa4950890b6b712d.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Vikipediya",
+      "title": "Hava gəmisi",
+      "url": "https://az.wikipedia.org/wiki/Hava_g%C9%99misi",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b1c4a192b8e57543ab334414.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Vikipediya",
+      "title": "Kosmik gəmi",
+      "url": "https://az.wikipedia.org/wiki/Kosmik_g%C9%99mi",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "7c7b1c9fb6217b93924e6861.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Vikipediya",
+      "title": "Kompüter",
+      "url": "https://az.wikipedia.org/wiki/Komp%C3%BCter",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Vikipediya",
+      "title": "İnternet",
+      "url": "https://az.wikipedia.org/wiki/%C4%B0nternet",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Vikipediya",
+      "title": "Teleskop",
+      "url": "https://az.wikipedia.org/wiki/Teleskop",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Vikipediya",
+      "title": "Velosiped",
+      "url": "https://az.wikipedia.org/wiki/Velosiped",
+      "publishedAt": null
+    },
+    {
+      "topic": "science",
+      "source": "Vikipediya",
+      "title": "Mars",
+      "url": "https://az.wikipedia.org/wiki/Mars",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "80e92e5998abb0492c96cd81.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Vikipediya",
+      "title": "Yer",
+      "url": "https://az.wikipedia.org/wiki/Yer",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "15f3bfa58311aea6b0e74065.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Vikipediya",
+      "title": "Saturn (planet)",
+      "url": "https://az.wikipedia.org/wiki/Saturn_(planet)",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3ebdbf512dd5dcf18a188b95.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Vikipediya",
+      "title": "Günəş",
+      "url": "https://az.wikipedia.org/wiki/G%C3%BCn%C9%99%C5%9F",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "6df1b991d17a09f3e37a92ff.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Vikipediya",
+      "title": "Süd Yolu",
+      "url": "https://az.wikipedia.org/wiki/S%C3%BCd_Yolu",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "695d294c9fad5d8e9d3b2b67.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Vikipediya",
+      "title": "Ulduz",
+      "url": "https://az.wikipedia.org/wiki/Ulduz",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "37a99c48e4c2c88c795577a9.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Vikipediya",
+      "title": "Cazibə qüvvəsi",
+      "url": "https://az.wikipedia.org/wiki/Cazib%C9%99_q%C3%BCvv%C9%99si",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "4a7d74c6991ab7b6ce297da7.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Vikipediya",
+      "title": "Ay",
+      "url": "https://az.wikipedia.org/wiki/Ay",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Vikipediya",
+      "title": "Şahmat",
+      "url": "https://az.wikipedia.org/wiki/%C5%9Eahmat",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3766bc89a3b5cae50e80a18d.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Vikipediya",
+      "title": "Madjonq",
+      "url": "https://az.wikipedia.org/wiki/Madjonq",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "14ab2d25daf2d023f2719ad0.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Vikipediya",
+      "title": "Nərd",
+      "url": "https://az.wikipedia.org/wiki/N%C9%99rd",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "6c20d18f05895c2cd886e290.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Vikipediya",
+      "title": "Çərpələng",
+      "url": "https://az.wikipedia.org/wiki/%C3%87%C9%99rp%C9%99l%C9%99ng",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c3dc00619cee1ca4a58952b3.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Vikipediya",
+      "title": "Oyuncaq",
+      "url": "https://az.wikipedia.org/wiki/Oyuncaq",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Vikipediya",
+      "title": "Qo",
+      "url": "https://az.wikipedia.org/wiki/Qo",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Vikipediya",
+      "title": "Videooyun",
+      "url": "https://az.wikipedia.org/wiki/Videooyun",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Vikipediya",
+      "title": "Oyun kartları",
+      "url": "https://az.wikipedia.org/wiki/Oyun_kartlar%C4%B1",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "Vikipediya",
+      "title": "Everest",
+      "url": "https://az.wikipedia.org/wiki/Everest",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a3dc31b9941354bd53d60175.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Vikipediya",
+      "title": "Böyük Kanyon",
+      "url": "https://az.wikipedia.org/wiki/B%C3%B6y%C3%BCk_Kanyon",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "0eb5d1fd569d547d6181f77d.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Vikipediya",
+      "title": "Eyfel qülləsi",
+      "url": "https://az.wikipedia.org/wiki/Eyfel_q%C3%BCll%C9%99si",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e0d42602da34ded22050b3f9.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Vikipediya",
+      "title": "Maçu Piçu",
+      "url": "https://az.wikipedia.org/wiki/Ma%C3%A7u_Pi%C3%A7u",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ad97ad465ea73cc18d101e60.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Vikipediya",
+      "title": "Böyük Çin səddi",
+      "url": "https://az.wikipedia.org/wiki/B%C3%B6y%C3%BCk_%C3%87in_s%C9%99ddi",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "1b028f679ba90a7db9ddef8a.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Vikipediya",
+      "title": "Anqkor-Vat",
+      "url": "https://az.wikipedia.org/wiki/Anqkor-Vat",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "7fa66197f3d028e14201a0ec.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Vikipediya",
+      "title": "Himalay",
+      "url": "https://az.wikipedia.org/wiki/Himalay",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "009638d5fc5606b07f466f28.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Vikipediya",
+      "title": "İstanbul",
+      "url": "https://az.wikipedia.org/wiki/%C4%B0stanbul",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "Vikipediya",
+      "title": "Pizza",
+      "url": "https://az.wikipedia.org/wiki/Pizza",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "cb68dc2cb3fc1d9775014394.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Vikipediya",
+      "title": "Şokolad",
+      "url": "https://az.wikipedia.org/wiki/%C5%9Eokolad",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a12c12be5c8cdc1f2c410810.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Vikipediya",
+      "title": "Qəhvə",
+      "url": "https://az.wikipedia.org/wiki/Q%C9%99hv%C9%99",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b8ac11f2452db8dc50348010.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Vikipediya",
+      "title": "Suşi",
+      "url": "https://az.wikipedia.org/wiki/Su%C5%9Fi",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "bf2a5f3d653aaf809101e2dd.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Vikipediya",
+      "title": "Kimçi",
+      "url": "https://az.wikipedia.org/wiki/Kim%C3%A7i",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "622a7dd54c118b126fcaaeda.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Vikipediya",
+      "title": "Karri",
+      "url": "https://az.wikipedia.org/wiki/Karri",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3b3c5ff450734dcceae8d6d2.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Vikipediya",
+      "title": "Düyü (qida)",
+      "url": "https://az.wikipedia.org/wiki/D%C3%BCy%C3%BC_(qida)",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "31281de5c5082cab8e8019fe.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Vikipediya",
+      "title": "Bal",
+      "url": "https://az.wikipedia.org/wiki/Bal",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Vikipediya",
+      "title": "Teatr",
+      "url": "https://az.wikipedia.org/wiki/Teatr",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "baf1fdabb389550a20a57e0f.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Vikipediya",
+      "title": "İncəsənət",
+      "url": "https://az.wikipedia.org/wiki/%C4%B0nc%C9%99s%C9%99n%C9%99t",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c140dc64866dafe996195cfd.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Vikipediya",
+      "title": "Rəssamlıq",
+      "url": "https://az.wikipedia.org/wiki/R%C9%99ssaml%C4%B1q",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "7527038f73b90b930479c32f.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Vikipediya",
+      "title": "Dulusçuluq",
+      "url": "https://az.wikipedia.org/wiki/Dulus%C3%A7uluq",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Vikipediya",
+      "title": "Musiqi",
+      "url": "https://az.wikipedia.org/wiki/Musiqi",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Vikipediya",
+      "title": "Opera",
+      "url": "https://az.wikipedia.org/wiki/Opera",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Vikipediya",
+      "title": "Gitara",
+      "url": "https://az.wikipedia.org/wiki/Gitara",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Vikipediya",
+      "title": "Xəttatlıq",
+      "url": "https://az.wikipedia.org/wiki/X%C9%99ttatl%C4%B1q",
+      "publishedAt": null
+    },
+    {
+      "topic": "books",
+      "source": "Vikipediya",
+      "title": "Vilyam Şekspir",
+      "url": "https://az.wikipedia.org/wiki/Vilyam_%C5%9Eekspir",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b41735d1ca926490b74dd882.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Vikipediya",
+      "title": "Mahabharata",
+      "url": "https://az.wikipedia.org/wiki/Mahabharata",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f73a243293d9dd25ae33bd76.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Vikipediya",
+      "title": "Balaca şahzadə",
+      "url": "https://az.wikipedia.org/wiki/Balaca_%C5%9Fahzad%C9%99",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "6a7eacf6217f4c381ac23002.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Vikipediya",
+      "title": "Ensiklopediya",
+      "url": "https://az.wikipedia.org/wiki/Ensiklopediya",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "fee614b45d0863461d435a27.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Vikipediya",
+      "title": "Ramayana",
+      "url": "https://az.wikipedia.org/wiki/Ramayana",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3ddd97550b765b2938fae23e.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Vikipediya",
+      "title": "Min bir gecə",
+      "url": "https://az.wikipedia.org/wiki/Min_bir_gec%C9%99",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "74df054fc50bb5f853966cda.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Vikipediya",
+      "title": "Odisseya",
+      "url": "https://az.wikipedia.org/wiki/Odisseya",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "18ac4b9bcd4faf0ced0b13c0.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Vikipediya",
+      "title": "Hamlet",
+      "url": "https://az.wikipedia.org/wiki/Hamlet",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f4ce48eb89fa7c7b15045be7.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Vikipediya",
+      "title": "Tennis",
+      "url": "https://az.wikipedia.org/wiki/Tennis",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a631f4590a35fdc5db48c370.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Vikipediya",
+      "title": "Stolüstü tennis",
+      "url": "https://az.wikipedia.org/wiki/Stol%C3%BCst%C3%BC_tennis",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "2591d05f914149b4baae06c1.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Vikipediya",
+      "title": "Beysbol",
+      "url": "https://az.wikipedia.org/wiki/Beysbol",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3d386ed7d828b4744b61de78.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Vikipediya",
+      "title": "Voleybol",
+      "url": "https://az.wikipedia.org/wiki/Voleybol",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Vikipediya",
+      "title": "Olimpiya oyunları",
+      "url": "https://az.wikipedia.org/wiki/Olimpiya_oyunlar%C4%B1",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Vikipediya",
+      "title": "Futbol",
+      "url": "https://az.wikipedia.org/wiki/Futbol",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Vikipediya",
+      "title": "Basketbol",
+      "url": "https://az.wikipedia.org/wiki/Basketbol",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Vikipediya",
+      "title": "Boks",
+      "url": "https://az.wikipedia.org/wiki/Boks",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Vikipediya",
+      "title": "Pələng",
+      "url": "https://az.wikipedia.org/wiki/P%C9%99l%C9%99ng",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3c101f6a212961ce04434851.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Vikipediya",
+      "title": "Ağ ayı",
+      "url": "https://az.wikipedia.org/wiki/A%C4%9F_ay%C4%B1",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3bbb22fdde7125a10fbf13d8.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Vikipediya",
+      "title": "Ailuropoda melanoleuca",
+      "url": "https://az.wikipedia.org/wiki/Ailuropoda_melanoleuca",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "0f957005f792802b38638405.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Vikipediya",
+      "title": "Həmişəyaşıl sekvoya",
+      "url": "https://az.wikipedia.org/wiki/H%C9%99mi%C5%9F%C9%99ya%C5%9F%C4%B1l_sekvoya",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e092abe4e87598608497a027.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Vikipediya",
+      "title": "Göy balina",
+      "url": "https://az.wikipedia.org/wiki/G%C3%B6y_balina",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "1b7717a937bd44ac4089a01e.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Vikipediya",
+      "title": "Kolibrilər",
+      "url": "https://az.wikipedia.org/wiki/Kolibril%C9%99r",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "cafcaf61c8c49a34c92808e2.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Vikipediya",
+      "title": "Səhləbkimilər",
+      "url": "https://az.wikipedia.org/wiki/S%C9%99hl%C9%99bkimil%C9%99r",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Vikipediya",
+      "title": "İrbis",
+      "url": "https://az.wikipedia.org/wiki/%C4%B0rbis",
+      "publishedAt": null
+    }
+  ]
+}

@@ -1,158 +1,191 @@
-"""Build the public NBrowser link feed from publisher RSS feeds."""
+"""Publish separate Discover editions and per-article images."""
 
+import argparse
 import json
-import sys
+import re
+from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime, timedelta, timezone
-from email.utils import parsedate_to_datetime
-from html import unescape
+from datetime import datetime, timezone
 from http.client import HTTPException
+from itertools import zip_longest
 from pathlib import Path
-from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
-from urllib.request import Request, urlopen
-from xml.etree import ElementTree
+from urllib.parse import urlsplit
+
+from bs4 import BeautifulSoup, ParserRejectedMarkup
+
+if __package__:
+    from . import article_previews as previews
+    from .sources import (CATALOGS, KOREA, PUBLISHERS, SUPPLEMENTS, clean_url, declared_language,
+                          matches_language, read_source, timestamp)
+else:
+    import article_previews as previews
+    from sources import (CATALOGS, KOREA, PUBLISHERS, SUPPLEMENTS, clean_url, declared_language,
+                         matches_language, read_source, timestamp)
 
 FEED_PATH = Path(__file__).resolve().parents[1] / 'feeds/v1/latest.json'
 FEED_LIMIT = 120
 TOPIC_LIMIT = 12
-MAX_RSS_BYTES = 2 * 1024 * 1024
-KOREA = timezone(timedelta(hours=9))
-SOURCES = (
-    ('technology', '삼성전자 뉴스룸', 'https://news.samsung.com/kr/feed',
-     {'news.samsung.com'}),
-    ('technology', 'GitHub Changelog', 'https://github.blog/changelog/feed/',
-     {'github.blog', 'blog.github.com'}),
-    ('science', 'NASA', 'https://www.nasa.gov/news-release/feed/',
-     {'www.nasa.gov', 'science.nasa.gov'}),
-    ('science', 'ESA', 'https://www.esa.int/rssfeed/Our_Activities/Space_Science',
-     {'www.esa.int'}),
-    ('science', 'Ars Technica', 'https://arstechnica.com/science/feed/',
-     {'arstechnica.com'}),
-    ('games', 'PlayStation.Blog 한국어', 'https://blog.ko.playstation.com/feed/',
-     {'blog.ko.playstation.com'}),
-    ('games', 'PlayStation.Blog', 'https://blog.playstation.com/feed/',
-     {'blog.playstation.com'}),
-    ('games', 'Xbox Wire', 'https://news.xbox.com/en-us/feed/',
-     {'news.xbox.com'}),
-    ('travel', 'The Guardian (영문)', 'https://www.theguardian.com/travel/rss',
-     {'www.theguardian.com'}),
-    ('food', 'Smitten Kitchen (영문)', 'https://smittenkitchen.com/feed/',
-     {'smittenkitchen.com'}),
-    ('culture', '연합뉴스', 'https://www.yna.co.kr/rss/culture.xml',
-     {'www.yna.co.kr'}),
-    ('books', 'Literary Hub (영문)', 'https://lithub.com/feed/',
-     {'lithub.com'}),
-    ('sports', '연합뉴스', 'https://www.yna.co.kr/rss/sports.xml',
-     {'www.yna.co.kr'}),
-    ('nature', 'Mongabay (영문)', 'https://news.mongabay.com/feed/',
-     {'news.mongabay.com'}),
-)
-TOPICS = set(source[0] for source in SOURCES)
+TOPICS = {source[0] for source in CATALOGS['ko']}
 
 
-def timestamp(date):
-    return date.astimezone(timezone.utc).isoformat(timespec='seconds').replace('+00:00', 'Z')
+def feed_path(language):
+    # Keep the original public path Korean even on phones predating language support.
+    return FEED_PATH if language == 'ko' else FEED_PATH.with_name(f'latest.{language}.json')
 
 
-def clean_url(value, hosts):
-    try:
-        url = urlsplit(value.strip())
-        if (url.scheme != 'https' or url.hostname not in hosts or url.username
-                or url.password or url.port not in (None, 443)):
-            return None
-        query = urlencode([
-            (key, value) for key, value in parse_qsl(url.query, keep_blank_values=True)
-            if not key.lower().startswith('utm_') and key.lower() not in {'fbclid', 'gclid'}
-        ])
-        result = urlunsplit(('https', url.hostname, url.path or '/', query, ''))
-        return result if len(result) <= 2048 and not any(char.isspace() for char in result) else None
-    except ValueError:
-        return None
-
-
-def read_source(source, now):
-    topic, name, rss_url, hosts = source
-    request = Request(rss_url, headers={'User-Agent': 'NBrowser-Discover/1.0'})
-    try:
-        with urlopen(request, timeout=15) as response:
-            data = response.read(MAX_RSS_BYTES + 1)
-        if len(data) > MAX_RSS_BYTES:
-            raise ValueError('feed exceeds size limit')
-        root = ElementTree.fromstring(data)
-        items = []
-        for entry in root.findall('./channel/item'):
-            title = ' '.join(unescape(entry.findtext('title', '')).split())[:150]
-            url = clean_url(entry.findtext('link', ''), hosts)
-            if not title or not url:
-                continue
-            try:
-                date = parsedate_to_datetime(entry.findtext('pubDate', ''))
-            except (ValueError, OverflowError):
-                continue
-            if date.tzinfo is None or date > now + timedelta(minutes=5):
-                continue
-            items.append({
-                'topic': topic, 'title': title, 'source': name, 'url': url,
-                'publishedAt': timestamp(date),
-            })
-        if not items:
-            raise ValueError('no valid entries')
-    except (OSError, HTTPException, ValueError, ElementTree.ParseError) as error:
-        print(f'{name}: {error}', file=sys.stderr)
-        return []
-    print(f'{name}: {len(items)} entries')
-    return items
-
-
-def select_recent(items):
-    seen = set()
-    counts = dict.fromkeys(TOPICS, 0)
-    selected = []
-    for item in sorted(items, key=lambda item: item['publishedAt'], reverse=True):
-        topic, url = item['topic'], item['url']
-        if url not in seen and counts[topic] < TOPIC_LIMIT:
-            seen.add(url)
-            counts[topic] += 1
-            selected.append(item)
-            if len(selected) == FEED_LIMIT:
+def select_recent(items, limit=TOPIC_LIMIT):
+    # Give slow, specialist publications room alongside faster news wires.
+    by_topic = defaultdict(lambda: defaultdict(list))
+    unique = {}
+    for item in sorted(items, key=lambda i: i['publishedAt'], reverse=True):
+        if item['url'] in unique:
+            continue
+        unique[item['url']] = item
+        by_topic[item['topic']][item['source']].append(item)
+    selected = set()
+    for publications in by_topic.values():
+        count = 0
+        titles = set()
+        for row in zip_longest(*publications.values()):
+            for item in row:
+                if not item or count == limit:
+                    continue
+                key = re.sub(r'\W+', '', item['title']).casefold()
+                if key in titles:
+                    continue
+                titles.add(key)
+                selected.add(item['url'])
+                count += 1
+            if count == limit:
                 break
-    return selected
+    return [item for url, item in unique.items() if url in selected][:FEED_LIMIT]
 
 
-def main():
-    previous = json.loads(FEED_PATH.read_text(encoding='utf-8')) if FEED_PATH.exists() else None
+def belongs_to(item, language):
+    parts = urlsplit(item['url'])
+    edition = {
+        'news.samsung.com': '/kr/', 'www.greenpeace.org': '/korea/',
+        'www.kasi.re.kr': '/kor/', 'news.xbox.com': '/en-us/',
+        'www.france24.com': f'/{language}/',
+    }.get(parts.hostname)
+    if edition and not parts.path.startswith(edition):
+        return False
+    return matches_language(item['title'], language) and any(
+        item['topic'] == topic and item['source'] == name and clean_url(item['url'], hosts) == item['url']
+        for topic, name, _, hosts in PUBLISHERS[language]
+    )
+
+
+def confirmed_page(item, language):
+    """Require a matching original edition before listing a new story."""
+    try:
+        html = previews.download(item['url'], previews.MAX_HTML, 'text/html')
+        page = BeautifulSoup(html, 'html.parser')
+        declared = declared_language((page.html or {}).get('lang', ''))
+        if declared != language:
+            return None
+        title = page.select_one('meta[property="og:title"][content]')
+        title = title['content'] if title else page.title.get_text() if page.title else ''
+        if matches_language(title, language) and not re.search(
+                r'페이지를 찾을 수 없|삭제된 게시|page not found|^404\b', title, flags=re.I):
+            return html
+    except (OSError, HTTPException, ValueError, ParserRejectedMarkup, RecursionError):
+        pass
+    return None
+
+
+def verified_selection(fresh, previous, language, limit=TOPIC_LIMIT):
+    # Only fetch selected new pages. Reuse them for the image pass and avoid
+    # dropping confirmed stories during a temporary outage at a publisher.
+    known = {item['url'] for item in previous}
+    pages = {}
+    pool = fresh + previous
+    with ThreadPoolExecutor(max_workers=5) as workers:
+        for _ in range(3):
+            selected = select_recent(pool, limit)
+            pending = [item for item in selected if item['url'] not in known and item['url'] not in pages]
+            if not pending:
+                break
+            results = workers.map(lambda item: confirmed_page(item, language), pending)
+            for item, html in zip(pending, results):
+                pages[item['url']] = html
+            pool = [item for item in pool if pages.get(item['url'], True)]
+    return select_recent([item for item in pool if item['url'] in known or pages.get(item['url'])], limit), pages
+
+
+def main(previews_only=False, illustration=None, language='ko'):
+    path = feed_path(language)
+    previous = json.loads(path.read_text(encoding='utf-8')) if path.exists() else None
     now = datetime.now(timezone.utc)
-    with ThreadPoolExecutor(max_workers=len(SOURCES)) as pool:
-        batches = list(pool.map(lambda source: read_source(source, now), SOURCES))
-    if not any(batches):
-        raise SystemExit('Every source failed. The last published feed is still available.')
-
-    items = [item for batch in batches for item in batch]
-    if previous:
-        items.extend(previous['items'])
-    items = select_recent(items)
-    if not previous and {item['topic'] for item in items} != TOPICS:
-        raise SystemExit('The first publication must contain each topic.')
+    # Mixed v1 snapshots are never a source of stories in a localized edition.
+    if previous and previous.get('language') != language:
+        previous = None
+    old_items = previous['items'] if previous else []
+    # The regional feeds combine news with deliberately undated, attributed
+    # reading selections. Never re-scrape or overwrite those thumbnails.
+    regional = language in SUPPLEMENTS
+    readings = [i for i in old_items if i.get('publishedAt') is None] if regional else []
+    if regional and {i['topic'] for i in readings} != TOPICS:
+        raise SystemExit(f'Missing reading selections for {language}.')
+    news = [i for i in old_items if i.get('publishedAt')] if regional else old_items
+    folder = path.parent / 'previews'
+    if illustration:
+        previews.register_illustration(news, folder, *illustration)
+        previews_only = True
+    pages = {}
+    if previews_only:
+        if not previous:
+            raise SystemExit('No published feed to enrich.')
+        items = [dict(item) for item in news]
+    else:
+        with ThreadPoolExecutor(max_workers=6) as pool:
+            batches = list(pool.map(lambda source: read_source(source, now), PUBLISHERS[language]))
+        fresh = [item for batch in batches for item in batch if belongs_to(item, language)]
+        if not fresh and regional:
+            print(f'No current {language} reporting. Kept the previous edition.')
+            return
+        if not fresh:
+            raise SystemExit(f'All {language} sources failed. Kept the last edition.')
+        previous_items = [dict(i) for i in news if belongs_to(i, language)]
+        items, pages = verified_selection(fresh, previous_items, language, 3 if regional else TOPIC_LIMIT)
+    if not previews_only and {item['topic'] for item in items + readings} != TOPICS:
+        raise SystemExit(f'The {language} edition must contain each topic.')
+    hosts = set.union(*(source[3] for source in PUBLISHERS[language]))
+    previews.add_previews(items, news, folder, hosts, pages)
+    items.extend(readings)
     checked_at = timestamp(now)
     content_changed = not previous or items != previous['items']
     if not content_changed:
         last_check = previous.get('checkedAt')
         today = now.astimezone(KOREA).date()
-        if last_check and datetime.fromisoformat(last_check).astimezone(KOREA).date() == today:
-            print('The public feed is up to date.')
+        if previews_only or last_check and datetime.fromisoformat(last_check).astimezone(KOREA).date() == today:
+            print(f'The {language} edition is up to date.')
             return
     feed = {
         'version': 1,
+        'language': language,
         'updatedAt': checked_at if content_changed else previous['updatedAt'],
-        'checkedAt': checked_at,
+        'checkedAt': previous.get('checkedAt', checked_at) if previews_only else checked_at,
         'items': items,
     }
-    FEED_PATH.parent.mkdir(parents=True, exist_ok=True)
-    temporary = FEED_PATH.with_suffix('.tmp')
+    temporary = path.with_suffix('.tmp')
     temporary.write_text(json.dumps(feed, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-    temporary.replace(FEED_PATH)
-    print(f'Ready to publish {len(items)} links.' if content_changed else 'Recorded the daily source check.')
+    temporary.replace(path)
+    # A file can also be used by a different language edition.
+    shared = [item for other in path.parent.glob('latest*.json') if other != path
+              for item in json.loads(other.read_text(encoding='utf-8'))['items']]
+    previews.retire_photos(old_items, items + shared, folder)
+    print(f'Published {len(items)} {language} links.' if content_changed else 'Recorded the daily source check.')
 
 
 if __name__ == '__main__':
-    main()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--language', choices=sorted(PUBLISHERS), help='Refresh one edition')
+    parser.add_argument('--previews-only', action='store_true', help='Keep the current articles and RSS check time')
+    parser.add_argument('--illustration', nargs=2, metavar=('ARTICLE_URL', 'IMAGE'),
+                        help='Register reviewed art for one current article and refresh previews only')
+    args = parser.parse_args()
+    if args.illustration and not args.language:
+        parser.error('Choose --language when registering an illustration.')
+    for lang in [args.language] if args.language else PUBLISHERS:
+        main(args.previews_only, args.illustration, lang)

@@ -1,0 +1,687 @@
+{
+  "version": 1,
+  "language": "da",
+  "updatedAt": "2026-12-26T10:30:59Z",
+  "items": [
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Trykpresse",
+      "url": "https://da.wikipedia.org/wiki/Trykpresse",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "dd057435df59833391b39821.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Smartphone",
+      "url": "https://da.wikipedia.org/wiki/Smartphone",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "01005bdc34418df6ffaa9d75.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Cykel",
+      "url": "https://da.wikipedia.org/wiki/Cykel",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Kamera",
+      "url": "https://da.wikipedia.org/wiki/Kamera",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Elektromotor",
+      "url": "https://da.wikipedia.org/wiki/Elektromotor",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Solcelle",
+      "url": "https://da.wikipedia.org/wiki/Solcelle",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Kikkert",
+      "url": "https://da.wikipedia.org/wiki/Kikkert",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Telefon",
+      "url": "https://da.wikipedia.org/wiki/Telefon",
+      "publishedAt": null
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Jorden",
+      "url": "https://da.wikipedia.org/wiki/Jorden",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "15f3bfa58311aea6b0e74065.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Solen",
+      "url": "https://da.wikipedia.org/wiki/Solen",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ba870c8f867a67653b875819.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Tornado",
+      "url": "https://da.wikipedia.org/wiki/Tornado",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "744db8bf84bc46ce9f557877.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Mars (planet)",
+      "url": "https://da.wikipedia.org/wiki/Mars_(planet)",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "84cddf0126ec052a53de8800.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Mælkevejen",
+      "url": "https://da.wikipedia.org/wiki/M%C3%A6lkevejen",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "8309b37bd0138c1f8ef6b96a.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Galakse",
+      "url": "https://da.wikipedia.org/wiki/Galakse",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "060408907cbbf39021da20f0.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Polarlys",
+      "url": "https://da.wikipedia.org/wiki/Polarlys",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e136ac4c7b3b252bf54059a3.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Jupiter (planet)",
+      "url": "https://da.wikipedia.org/wiki/Jupiter_(planet)",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "1a8bea083268ce61784a0f28.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Backgammon",
+      "url": "https://da.wikipedia.org/wiki/Backgammon",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "6c20d18f05895c2cd886e290.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Computerspil",
+      "url": "https://da.wikipedia.org/wiki/Computerspil",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "783bb8645672b5446fae5aed.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Drage (snorholdt)",
+      "url": "https://da.wikipedia.org/wiki/Drage_(snorholdt)",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "4ab270b2a7520ca58e4eff18.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Spil (leg)",
+      "url": "https://da.wikipedia.org/wiki/Spil_(leg)",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ca88247c5eefa5a4c7062db2.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Spilleterning",
+      "url": "https://da.wikipedia.org/wiki/Spilleterning",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "947bbe6a019b105e24a5daae.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Skak",
+      "url": "https://da.wikipedia.org/wiki/Skak",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Rubiks terning",
+      "url": "https://da.wikipedia.org/wiki/Rubiks_terning",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Mahjong",
+      "url": "https://da.wikipedia.org/wiki/Mahjong",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Angkor Wat",
+      "url": "https://da.wikipedia.org/wiki/Angkor_Wat",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "7fa66197f3d028e14201a0ec.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Mount Everest",
+      "url": "https://da.wikipedia.org/wiki/Mount_Everest",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "387ba5ada1bd0743046c391a.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Machu Picchu",
+      "url": "https://da.wikipedia.org/wiki/Machu_Picchu",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3d576e9a83890d2ca1e00ae4.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Pyramidekomplekset med sfinksen ved Giza",
+      "url": "https://da.wikipedia.org/wiki/Pyramidekomplekset_med_sfinksen_ved_Giza",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "95dacb4ac6aa93adafadc78c.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Kyoto",
+      "url": "https://da.wikipedia.org/wiki/Kyoto",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "18ed16cc76f8d325be40594c.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Paris",
+      "url": "https://da.wikipedia.org/wiki/Paris",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Colosseum",
+      "url": "https://da.wikipedia.org/wiki/Colosseum",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Venedig",
+      "url": "https://da.wikipedia.org/wiki/Venedig",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Kaffe",
+      "url": "https://da.wikipedia.org/wiki/Kaffe",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a374cbd41e54b7849590132f.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Chokolade",
+      "url": "https://da.wikipedia.org/wiki/Chokolade",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "09c80ada6f20ae81dcb74e85.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Honning",
+      "url": "https://da.wikipedia.org/wiki/Honning",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "644ee54d9c226a6fb71ab85e.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Pizza",
+      "url": "https://da.wikipedia.org/wiki/Pizza",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "cb68dc2cb3fc1d9775014394.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Suppe",
+      "url": "https://da.wikipedia.org/wiki/Suppe",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "73a1260eb93383193f279499.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Brød",
+      "url": "https://da.wikipedia.org/wiki/Br%C3%B8d",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Te",
+      "url": "https://da.wikipedia.org/wiki/Te",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Pasta",
+      "url": "https://da.wikipedia.org/wiki/Pasta",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Opera",
+      "url": "https://da.wikipedia.org/wiki/Opera",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "d4902abae899c7e30ac5ddda.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Teater",
+      "url": "https://da.wikipedia.org/wiki/Teater",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "baf1fdabb389550a20a57e0f.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Guitar",
+      "url": "https://da.wikipedia.org/wiki/Guitar",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b8b808aa3ad0b7c3c1b141cf.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Kunst",
+      "url": "https://da.wikipedia.org/wiki/Kunst",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Maleri",
+      "url": "https://da.wikipedia.org/wiki/Maleri",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Violin",
+      "url": "https://da.wikipedia.org/wiki/Violin",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Arkitektur",
+      "url": "https://da.wikipedia.org/wiki/Arkitektur",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Dans",
+      "url": "https://da.wikipedia.org/wiki/Dans",
+      "publishedAt": null
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "William Shakespeare",
+      "url": "https://da.wikipedia.org/wiki/William_Shakespeare",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b41735d1ca926490b74dd882.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Encyklopædi",
+      "url": "https://da.wikipedia.org/wiki/Encyklop%C3%A6di",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "fee614b45d0863461d435a27.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Stolthed og fordom",
+      "url": "https://da.wikipedia.org/wiki/Stolthed_og_fordom",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f4bfb2c62e25b37945a62188.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Litteratur",
+      "url": "https://da.wikipedia.org/wiki/Litteratur",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c17e0322948d32aa6e4cce05.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Hamlet",
+      "url": "https://da.wikipedia.org/wiki/Hamlet",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "624084e1c73a30fff2410545.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Iliaden",
+      "url": "https://da.wikipedia.org/wiki/Iliaden",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "959077172187bb65fdad7c90.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Don Quijote",
+      "url": "https://da.wikipedia.org/wiki/Don_Quijote",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "9d52096943433641f4ba528c.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Den lille prins",
+      "url": "https://da.wikipedia.org/wiki/Den_lille_prins",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "6a7eacf6217f4c381ac23002.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Baseball",
+      "url": "https://da.wikipedia.org/wiki/Baseball",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3d386ed7d828b4744b61de78.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Cykling",
+      "url": "https://da.wikipedia.org/wiki/Cykling",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "bff71381c5b98cacb5deca69.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Gymnastik",
+      "url": "https://da.wikipedia.org/wiki/Gymnastik",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "1bfbc632c15800c8a1275780.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Fodbold",
+      "url": "https://da.wikipedia.org/wiki/Fodbold",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Olympiske lege",
+      "url": "https://da.wikipedia.org/wiki/Olympiske_lege",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Bueskydning",
+      "url": "https://da.wikipedia.org/wiki/Bueskydning",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Basketball",
+      "url": "https://da.wikipedia.org/wiki/Basketball",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Cricket",
+      "url": "https://da.wikipedia.org/wiki/Cricket",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Tiger",
+      "url": "https://da.wikipedia.org/wiki/Tiger",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "10a9809f043f2bd09402c1b7.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Panda",
+      "url": "https://da.wikipedia.org/wiki/Panda",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "0f957005f792802b38638405.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Blåhval",
+      "url": "https://da.wikipedia.org/wiki/Bl%C3%A5hval",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "dd4e4d145a7dd115cc57763d.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Rødtræ",
+      "url": "https://da.wikipedia.org/wiki/R%C3%B8dtr%C3%A6",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "7f4226c41d95995881fe949d.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Kolibrier",
+      "url": "https://da.wikipedia.org/wiki/Kolibrier",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "45260083d22c2005643f555f.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Koralrev",
+      "url": "https://da.wikipedia.org/wiki/Koralrev",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Regnskov",
+      "url": "https://da.wikipedia.org/wiki/Regnskov",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Dagsommerfugle",
+      "url": "https://da.wikipedia.org/wiki/Dagsommerfugle",
+      "publishedAt": null
+    }
+  ]
+}

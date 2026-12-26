@@ -1,0 +1,671 @@
+{
+  "version": 1,
+  "language": "ms",
+  "updatedAt": "2026-12-26T10:30:59Z",
+  "items": [
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Pesawat",
+      "url": "https://ms.wikipedia.org/wiki/Pesawat",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "55902558998ab756262b8508.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Kapal angkasa lepas",
+      "url": "https://ms.wikipedia.org/wiki/Kapal_angkasa_lepas",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "fa010e0fd08b1f050ebde418.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Mesin cetak",
+      "url": "https://ms.wikipedia.org/wiki/Mesin_cetak",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "dd057435df59833391b39821.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Teleskop",
+      "url": "https://ms.wikipedia.org/wiki/Teleskop",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Telefon",
+      "url": "https://ms.wikipedia.org/wiki/Telefon",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Komputer",
+      "url": "https://ms.wikipedia.org/wiki/Komputer",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Motor elektrik",
+      "url": "https://ms.wikipedia.org/wiki/Motor_elektrik",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Basikal",
+      "url": "https://ms.wikipedia.org/wiki/Basikal",
+      "publishedAt": null
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Bumi",
+      "url": "https://ms.wikipedia.org/wiki/Bumi",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "6626c911b1783c927f0e8311.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Bima Sakti",
+      "url": "https://ms.wikipedia.org/wiki/Bima_Sakti",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "8309b37bd0138c1f8ef6b96a.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Matahari",
+      "url": "https://ms.wikipedia.org/wiki/Matahari",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "7154c2ff51d70f6a1168ab5a.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Zuhal",
+      "url": "https://ms.wikipedia.org/wiki/Zuhal",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ade5aa0b4c2467eae4d2b228.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Graviti",
+      "url": "https://ms.wikipedia.org/wiki/Graviti",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "39d51bfef853df0422916b4f.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Sistem Suria",
+      "url": "https://ms.wikipedia.org/wiki/Sistem_Suria",
+      "publishedAt": null
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Bulan",
+      "url": "https://ms.wikipedia.org/wiki/Bulan",
+      "publishedAt": null
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Gerhana matahari",
+      "url": "https://ms.wikipedia.org/wiki/Gerhana_matahari",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Layang-layang",
+      "url": "https://ms.wikipedia.org/wiki/Layang-layang",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c3dc00619cee1ca4a58952b3.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Backgammon",
+      "url": "https://ms.wikipedia.org/wiki/Backgammon",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "6c20d18f05895c2cd886e290.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Sorok-sorok",
+      "url": "https://ms.wikipedia.org/wiki/Sorok-sorok",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "4f435b443615bef9a6ecc2b7.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Sudoku",
+      "url": "https://ms.wikipedia.org/wiki/Sudoku",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Dadu",
+      "url": "https://ms.wikipedia.org/wiki/Dadu",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Kiub Rubik",
+      "url": "https://ms.wikipedia.org/wiki/Kiub_Rubik",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Daun terup",
+      "url": "https://ms.wikipedia.org/wiki/Daun_terup",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Catur",
+      "url": "https://ms.wikipedia.org/wiki/Catur",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Menara Eiffel",
+      "url": "https://ms.wikipedia.org/wiki/Menara_Eiffel",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "9d706d35cbce5c9745e42109.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Tembok Besar China",
+      "url": "https://ms.wikipedia.org/wiki/Tembok_Besar_China",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "1b028f679ba90a7db9ddef8a.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Gunung Everest",
+      "url": "https://ms.wikipedia.org/wiki/Gunung_Everest",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a3dc31b9941354bd53d60175.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Machu Picchu",
+      "url": "https://ms.wikipedia.org/wiki/Machu_Picchu",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3d576e9a83890d2ca1e00ae4.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Grand Canyon",
+      "url": "https://ms.wikipedia.org/wiki/Grand_Canyon",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "0eb5d1fd569d547d6181f77d.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Angkor Wat",
+      "url": "https://ms.wikipedia.org/wiki/Angkor_Wat",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "7fa66197f3d028e14201a0ec.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Kompleks piramid Giza",
+      "url": "https://ms.wikipedia.org/wiki/Kompleks_piramid_Giza",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c8cb65840567c918c091dfde.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Himalaya",
+      "url": "https://ms.wikipedia.org/wiki/Himalaya",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "abf8e94495c86a711e154ce9.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Sup",
+      "url": "https://ms.wikipedia.org/wiki/Sup",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "58579ac2b6ead2117d6da010.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Madu",
+      "url": "https://ms.wikipedia.org/wiki/Madu",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "644ee54d9c226a6fb71ab85e.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Kopi",
+      "url": "https://ms.wikipedia.org/wiki/Kopi",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b8ac11f2452db8dc50348010.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Roti",
+      "url": "https://ms.wikipedia.org/wiki/Roti",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a020036ade7c966b80f76332.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Coklat",
+      "url": "https://ms.wikipedia.org/wiki/Coklat",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "09c80ada6f20ae81dcb74e85.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Kek",
+      "url": "https://ms.wikipedia.org/wiki/Kek",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ae520cef441cf500051042af.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Teh",
+      "url": "https://ms.wikipedia.org/wiki/Teh",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Yogurt",
+      "url": "https://ms.wikipedia.org/wiki/Yogurt",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Opera",
+      "url": "https://ms.wikipedia.org/wiki/Opera",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c75b782a7aac4f0bc920a390.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Seni khat",
+      "url": "https://ms.wikipedia.org/wiki/Seni_khat",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a5c66f7c699eb2b3b8715511.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Teater",
+      "url": "https://ms.wikipedia.org/wiki/Teater",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "baf1fdabb389550a20a57e0f.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Gitar",
+      "url": "https://ms.wikipedia.org/wiki/Gitar",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Seni",
+      "url": "https://ms.wikipedia.org/wiki/Seni",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Muzium",
+      "url": "https://ms.wikipedia.org/wiki/Muzium",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Seni bina",
+      "url": "https://ms.wikipedia.org/wiki/Seni_bina",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Piano",
+      "url": "https://ms.wikipedia.org/wiki/Piano",
+      "publishedAt": null
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Puisi",
+      "url": "https://ms.wikipedia.org/wiki/Puisi",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "46d9acb4ec07f4347894a3db.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "William Shakespeare",
+      "url": "https://ms.wikipedia.org/wiki/William_Shakespeare",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b41735d1ca926490b74dd882.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Hamlet",
+      "url": "https://ms.wikipedia.org/wiki/Hamlet",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f4ce48eb89fa7c7b15045be7.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Pengembaraan Tom Sawyer",
+      "url": "https://ms.wikipedia.org/wiki/Pengembaraan_Tom_Sawyer",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e19446970167d945e3aef1b2.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Iliás",
+      "url": "https://ms.wikipedia.org/wiki/Ili%C3%A1s",
+      "publishedAt": null
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Odýsseia",
+      "url": "https://ms.wikipedia.org/wiki/Od%C3%BDsseia",
+      "publishedAt": null
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Ramayana",
+      "url": "https://ms.wikipedia.org/wiki/Ramayana",
+      "publishedAt": null
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Mahabharata",
+      "url": "https://ms.wikipedia.org/wiki/Mahabharata",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Bola tampar",
+      "url": "https://ms.wikipedia.org/wiki/Bola_tampar",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "6129a2d4ea608f9123c22314.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Kriket",
+      "url": "https://ms.wikipedia.org/wiki/Kriket",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "862914403f5159ffa7f10cd9.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Lumba basikal",
+      "url": "https://ms.wikipedia.org/wiki/Lumba_basikal",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "1f3e513704e0e0a53f972bdf.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Tinju",
+      "url": "https://ms.wikipedia.org/wiki/Tinju",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Badminton",
+      "url": "https://ms.wikipedia.org/wiki/Badminton",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Besbol",
+      "url": "https://ms.wikipedia.org/wiki/Besbol",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Sukan Olimpik",
+      "url": "https://ms.wikipedia.org/wiki/Sukan_Olimpik",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Bola sepak",
+      "url": "https://ms.wikipedia.org/wiki/Bola_sepak",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Harimau",
+      "url": "https://ms.wikipedia.org/wiki/Harimau",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "38b5d82983fbe6ede074d747.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Lumba-lumba",
+      "url": "https://ms.wikipedia.org/wiki/Lumba-lumba",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "2e381781c7a2642b2d83f2bb.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Beruang kutub",
+      "url": "https://ms.wikipedia.org/wiki/Beruang_kutub",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3bbb22fdde7125a10fbf13d8.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Paus biru",
+      "url": "https://ms.wikipedia.org/wiki/Paus_biru",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c7bed6eb88a2adbab662791a.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Harimau bintang salji",
+      "url": "https://ms.wikipedia.org/wiki/Harimau_bintang_salji",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "36aea57e08497cb85ca3bee6.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Gajah",
+      "url": "https://ms.wikipedia.org/wiki/Gajah",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Kupu-kupu",
+      "url": "https://ms.wikipedia.org/wiki/Kupu-kupu",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Zirafah",
+      "url": "https://ms.wikipedia.org/wiki/Zirafah",
+      "publishedAt": null
+    }
+  ]
+}

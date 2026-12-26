@@ -1,0 +1,711 @@
+{
+  "version": 1,
+  "language": "uk",
+  "updatedAt": "2026-12-26T10:30:59Z",
+  "items": [
+    {
+      "topic": "technology",
+      "source": "Вікіпедія",
+      "title": "Смартфон",
+      "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%BC%D0%B0%D1%80%D1%82%D1%84%D0%BE%D0%BD",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "01005bdc34418df6ffaa9d75.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Вікіпедія",
+      "title": "Повітряне судно",
+      "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%BE%D0%B2%D1%96%D1%82%D1%80%D1%8F%D0%BD%D0%B5_%D1%81%D1%83%D0%B4%D0%BD%D0%BE",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f48718a960a2f9a8381d5539.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Вікіпедія",
+      "title": "Телефон",
+      "url": "https://uk.wikipedia.org/wiki/%D0%A2%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f1651b4c84c810060bf10384.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Вікіпедія",
+      "title": "Електродвигун",
+      "url": "https://uk.wikipedia.org/wiki/%D0%95%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%B4%D0%B2%D0%B8%D0%B3%D1%83%D0%BD",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "324203935d3cf5d8556e756a.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Вікіпедія",
+      "title": "Залізничний транспорт",
+      "url": "https://uk.wikipedia.org/wiki/%D0%97%D0%B0%D0%BB%D1%96%D0%B7%D0%BD%D0%B8%D1%87%D0%BD%D0%B8%D0%B9_%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BF%D0%BE%D1%80%D1%82",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "53dd7dcc56d729f5c9674b17.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Вікіпедія",
+      "title": "Фотоелемент",
+      "url": "https://uk.wikipedia.org/wiki/%D0%A4%D0%BE%D1%82%D0%BE%D0%B5%D0%BB%D0%B5%D0%BC%D0%B5%D0%BD%D1%82",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "90faf040f702691ca94afc4a.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Вікіпедія",
+      "title": "Мікроскоп",
+      "url": "https://uk.wikipedia.org/wiki/%D0%9C%D1%96%D0%BA%D1%80%D0%BE%D1%81%D0%BA%D0%BE%D0%BF",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "52e0324a7f27f72dfe14eeb4.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Вікіпедія",
+      "title": "Телескоп",
+      "url": "https://uk.wikipedia.org/wiki/%D0%A2%D0%B5%D0%BB%D0%B5%D1%81%D0%BA%D0%BE%D0%BF",
+      "publishedAt": null
+    },
+    {
+      "topic": "science",
+      "source": "Вікіпедія",
+      "title": "Місяць (супутник)",
+      "url": "https://uk.wikipedia.org/wiki/%D0%9C%D1%96%D1%81%D1%8F%D1%86%D1%8C_(%D1%81%D1%83%D0%BF%D1%83%D1%82%D0%BD%D0%B8%D0%BA)",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ed92f5e37e2cff26fd156864.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Вікіпедія",
+      "title": "Сонце",
+      "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%BE%D0%BD%D1%86%D0%B5",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "7154c2ff51d70f6a1168ab5a.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Вікіпедія",
+      "title": "Марс (планета)",
+      "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%B0%D1%80%D1%81_(%D0%BF%D0%BB%D0%B0%D0%BD%D0%B5%D1%82%D0%B0)",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "80e92e5998abb0492c96cd81.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Вікіпедія",
+      "title": "Земля",
+      "url": "https://uk.wikipedia.org/wiki/%D0%97%D0%B5%D0%BC%D0%BB%D1%8F",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "15f3bfa58311aea6b0e74065.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Вікіпедія",
+      "title": "Юпітер (планета)",
+      "url": "https://uk.wikipedia.org/wiki/%D0%AE%D0%BF%D1%96%D1%82%D0%B5%D1%80_(%D0%BF%D0%BB%D0%B0%D0%BD%D0%B5%D1%82%D0%B0)",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "818a3e5d34b5ff952e721abf.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Вікіпедія",
+      "title": "Галактика",
+      "url": "https://uk.wikipedia.org/wiki/%D0%93%D0%B0%D0%BB%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "060408907cbbf39021da20f0.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Вікіпедія",
+      "title": "Зоря",
+      "url": "https://uk.wikipedia.org/wiki/%D0%97%D0%BE%D1%80%D1%8F",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "37a99c48e4c2c88c795577a9.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Вікіпедія",
+      "title": "Чумацький Шлях",
+      "url": "https://uk.wikipedia.org/wiki/%D0%A7%D1%83%D0%BC%D0%B0%D1%86%D1%8C%D0%BA%D0%B8%D0%B9_%D0%A8%D0%BB%D1%8F%D1%85",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "695d294c9fad5d8e9d3b2b67.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Вікіпедія",
+      "title": "Шахи",
+      "url": "https://uk.wikipedia.org/wiki/%D0%A8%D0%B0%D1%85%D0%B8",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "d3b837d34dd3fcb0b710a309.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Вікіпедія",
+      "title": "Маджонг",
+      "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%B0%D0%B4%D0%B6%D0%BE%D0%BD%D0%B3",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "8aebf3045dfdab53cdf7dede.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Вікіпедія",
+      "title": "Короткі нарди",
+      "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D1%80%D0%BE%D1%82%D0%BA%D1%96_%D0%BD%D0%B0%D1%80%D0%B4%D0%B8",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "6c20d18f05895c2cd886e290.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Вікіпедія",
+      "title": "Гра",
+      "url": "https://uk.wikipedia.org/wiki/%D0%93%D1%80%D0%B0",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ca88247c5eefa5a4c7062db2.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Вікіпедія",
+      "title": "Іграшка",
+      "url": "https://uk.wikipedia.org/wiki/%D0%86%D0%B3%D1%80%D0%B0%D1%88%D0%BA%D0%B0",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "59c05e6f49749aa330b04ac0.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Вікіпедія",
+      "title": "Повітряний змій",
+      "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%BE%D0%B2%D1%96%D1%82%D1%80%D1%8F%D0%BD%D0%B8%D0%B9_%D0%B7%D0%BC%D1%96%D0%B9",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c3dc00619cee1ca4a58952b3.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Вікіпедія",
+      "title": "Гральні кісточки",
+      "url": "https://uk.wikipedia.org/wiki/%D0%93%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%96_%D0%BA%D1%96%D1%81%D1%82%D0%BE%D1%87%D0%BA%D0%B8",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f15e4a8a0991a5095e2cd233.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Вікіпедія",
+      "title": "Картярська гра",
+      "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D1%82%D1%8F%D1%80%D1%81%D1%8C%D0%BA%D0%B0_%D0%B3%D1%80%D0%B0",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "44187b2b7dc97b368cab11ea.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Вікіпедія",
+      "title": "Еверест",
+      "url": "https://uk.wikipedia.org/wiki/%D0%95%D0%B2%D0%B5%D1%80%D0%B5%D1%81%D1%82",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "12e27510af395e15cde72867.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Вікіпедія",
+      "title": "Піраміди Гізи",
+      "url": "https://uk.wikipedia.org/wiki/%D0%9F%D1%96%D1%80%D0%B0%D0%BC%D1%96%D0%B4%D0%B8_%D0%93%D1%96%D0%B7%D0%B8",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "95dacb4ac6aa93adafadc78c.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Вікіпедія",
+      "title": "Гімалаї",
+      "url": "https://uk.wikipedia.org/wiki/%D0%93%D1%96%D0%BC%D0%B0%D0%BB%D0%B0%D1%97",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a3dc31b9941354bd53d60175.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Вікіпедія",
+      "title": "Мачу-Пікчу",
+      "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%B0%D1%87%D1%83-%D0%9F%D1%96%D0%BA%D1%87%D1%83",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3d576e9a83890d2ca1e00ae4.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Вікіпедія",
+      "title": "Великий каньйон",
+      "url": "https://uk.wikipedia.org/wiki/%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B0%D0%BD%D1%8C%D0%B9%D0%BE%D0%BD",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "0eb5d1fd569d547d6181f77d.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Вікіпедія",
+      "title": "Париж",
+      "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B0%D1%80%D0%B8%D0%B6",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "Вікіпедія",
+      "title": "Стамбул",
+      "url": "https://uk.wikipedia.org/wiki/%D0%A1%D1%82%D0%B0%D0%BC%D0%B1%D1%83%D0%BB",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "Вікіпедія",
+      "title": "Колізей",
+      "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BB%D1%96%D0%B7%D0%B5%D0%B9",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "Вікіпедія",
+      "title": "Кава",
+      "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%B0%D0%B2%D0%B0",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b8ac11f2452db8dc50348010.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Вікіпедія",
+      "title": "Шоколад",
+      "url": "https://uk.wikipedia.org/wiki/%D0%A8%D0%BE%D0%BA%D0%BE%D0%BB%D0%B0%D0%B4",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "09c80ada6f20ae81dcb74e85.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Вікіпедія",
+      "title": "Макаронні вироби",
+      "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%BE%D0%BD%D0%BD%D1%96_%D0%B2%D0%B8%D1%80%D0%BE%D0%B1%D0%B8",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a376a98082cb61064466cf49.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Вікіпедія",
+      "title": "Суші",
+      "url": "https://uk.wikipedia.org/wiki/%D0%A1%D1%83%D1%88%D1%96",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a668210fed3e8dba1b69aa18.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Вікіпедія",
+      "title": "Кімчі",
+      "url": "https://uk.wikipedia.org/wiki/%D0%9A%D1%96%D0%BC%D1%87%D1%96",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "622a7dd54c118b126fcaaeda.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Вікіпедія",
+      "title": "Карі (страва)",
+      "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D1%96_(%D1%81%D1%82%D1%80%D0%B0%D0%B2%D0%B0)",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3b3c5ff450734dcceae8d6d2.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Вікіпедія",
+      "title": "Чай",
+      "url": "https://uk.wikipedia.org/wiki/%D0%A7%D0%B0%D0%B9",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "Вікіпедія",
+      "title": "Мед",
+      "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%B5%D0%B4",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Вікіпедія",
+      "title": "Архітектура",
+      "url": "https://uk.wikipedia.org/wiki/%D0%90%D1%80%D1%85%D1%96%D1%82%D0%B5%D0%BA%D1%82%D1%83%D1%80%D0%B0",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "235c50b325ee99150ba721cb.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Вікіпедія",
+      "title": "Мистецтво",
+      "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%B8%D1%81%D1%82%D0%B5%D1%86%D1%82%D0%B2%D0%BE",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c140dc64866dafe996195cfd.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Вікіпедія",
+      "title": "Опера",
+      "url": "https://uk.wikipedia.org/wiki/%D0%9E%D0%BF%D0%B5%D1%80%D0%B0",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "d4902abae899c7e30ac5ddda.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Вікіпедія",
+      "title": "Театр",
+      "url": "https://uk.wikipedia.org/wiki/%D0%A2%D0%B5%D0%B0%D1%82%D1%80",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "1a6a4a7086f47f6cb034afee.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Вікіпедія",
+      "title": "Танець",
+      "url": "https://uk.wikipedia.org/wiki/%D0%A2%D0%B0%D0%BD%D0%B5%D1%86%D1%8C",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "0721e131c4fced312d697da5.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Вікіпедія",
+      "title": "Музика",
+      "url": "https://uk.wikipedia.org/wiki/%D0%9C%D1%83%D0%B7%D0%B8%D0%BA%D0%B0",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Вікіпедія",
+      "title": "Живопис",
+      "url": "https://uk.wikipedia.org/wiki/%D0%96%D0%B8%D0%B2%D0%BE%D0%BF%D0%B8%D1%81",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Вікіпедія",
+      "title": "Скрипка",
+      "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%BA%D1%80%D0%B8%D0%BF%D0%BA%D0%B0",
+      "publishedAt": null
+    },
+    {
+      "topic": "books",
+      "source": "Вікіпедія",
+      "title": "Гордість і упередження",
+      "url": "https://uk.wikipedia.org/wiki/%D0%93%D0%BE%D1%80%D0%B4%D1%96%D1%81%D1%82%D1%8C_%D1%96_%D1%83%D0%BF%D0%B5%D1%80%D0%B5%D0%B4%D0%B6%D0%B5%D0%BD%D0%BD%D1%8F",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f4bfb2c62e25b37945a62188.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Вікіпедія",
+      "title": "Магабгарата",
+      "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%B0%D0%B3%D0%B0%D0%B1%D0%B3%D0%B0%D1%80%D0%B0%D1%82%D0%B0",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f73a243293d9dd25ae33bd76.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Вікіпедія",
+      "title": "Казка",
+      "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%B0%D0%B7%D0%BA%D0%B0",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "d724ff5b597118225e9afffa.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Вікіпедія",
+      "title": "Книжка",
+      "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0",
+      "publishedAt": null
+    },
+    {
+      "topic": "books",
+      "source": "Вікіпедія",
+      "title": "Маленький принц",
+      "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%B0%D0%BB%D0%B5%D0%BD%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D1%80%D0%B8%D0%BD%D1%86",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "6a7eacf6217f4c381ac23002.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Вікіпедія",
+      "title": "Література",
+      "url": "https://uk.wikipedia.org/wiki/%D0%9B%D1%96%D1%82%D0%B5%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B0",
+      "publishedAt": null
+    },
+    {
+      "topic": "books",
+      "source": "Вікіпедія",
+      "title": "Пригоди Тома Соєра",
+      "url": "https://uk.wikipedia.org/wiki/%D0%9F%D1%80%D0%B8%D0%B3%D0%BE%D0%B4%D0%B8_%D0%A2%D0%BE%D0%BC%D0%B0_%D0%A1%D0%BE%D1%94%D1%80%D0%B0",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e19446970167d945e3aef1b2.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Вікіпедія",
+      "title": "Поезія",
+      "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%BE%D0%B5%D0%B7%D1%96%D1%8F",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Вікіпедія",
+      "title": "Крикет",
+      "url": "https://uk.wikipedia.org/wiki/%D0%9A%D1%80%D0%B8%D0%BA%D0%B5%D1%82",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "862914403f5159ffa7f10cd9.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Вікіпедія",
+      "title": "Бейсбол",
+      "url": "https://uk.wikipedia.org/wiki/%D0%91%D0%B5%D0%B9%D1%81%D0%B1%D0%BE%D0%BB",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Вікіпедія",
+      "title": "Теніс",
+      "url": "https://uk.wikipedia.org/wiki/%D0%A2%D0%B5%D0%BD%D1%96%D1%81",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Вікіпедія",
+      "title": "Олімпійські ігри",
+      "url": "https://uk.wikipedia.org/wiki/%D0%9E%D0%BB%D1%96%D0%BC%D0%BF%D1%96%D0%B9%D1%81%D1%8C%D0%BA%D1%96_%D1%96%D0%B3%D1%80%D0%B8",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Вікіпедія",
+      "title": "Футбол",
+      "url": "https://uk.wikipedia.org/wiki/%D0%A4%D1%83%D1%82%D0%B1%D0%BE%D0%BB",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Вікіпедія",
+      "title": "Баскетбол",
+      "url": "https://uk.wikipedia.org/wiki/%D0%91%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Вікіпедія",
+      "title": "Настільний теніс",
+      "url": "https://uk.wikipedia.org/wiki/%D0%9D%D0%B0%D1%81%D1%82%D1%96%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9_%D1%82%D0%B5%D0%BD%D1%96%D1%81",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Вікіпедія",
+      "title": "Волейбол",
+      "url": "https://uk.wikipedia.org/wiki/%D0%92%D0%BE%D0%BB%D0%B5%D0%B9%D0%B1%D0%BE%D0%BB",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Вікіпедія",
+      "title": "Колібрієві",
+      "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BB%D1%96%D0%B1%D1%80%D1%96%D1%94%D0%B2%D1%96",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "45260083d22c2005643f555f.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Вікіпедія",
+      "title": "Ведмідь білий",
+      "url": "https://uk.wikipedia.org/wiki/%D0%92%D0%B5%D0%B4%D0%BC%D1%96%D0%B4%D1%8C_%D0%B1%D1%96%D0%BB%D0%B8%D0%B9",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e1b9a503a90c00f3dc19e01b.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Вікіпедія",
+      "title": "Тигр",
+      "url": "https://uk.wikipedia.org/wiki/%D0%A2%D0%B8%D0%B3%D1%80",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "38b5d82983fbe6ede074d747.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Вікіпедія",
+      "title": "Велика панда",
+      "url": "https://uk.wikipedia.org/wiki/%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%B0_%D0%BF%D0%B0%D0%BD%D0%B4%D0%B0",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f925448a5bfce7c71a5b1a93.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Вікіпедія",
+      "title": "Кит синій",
+      "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%B8%D1%82_%D1%81%D0%B8%D0%BD%D1%96%D0%B9",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "dd4e4d145a7dd115cc57763d.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Вікіпедія",
+      "title": "Зозулинцеві",
+      "url": "https://uk.wikipedia.org/wiki/%D0%97%D0%BE%D0%B7%D1%83%D0%BB%D0%B8%D0%BD%D1%86%D0%B5%D0%B2%D1%96",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Вікіпедія",
+      "title": "Дощовий ліс",
+      "url": "https://uk.wikipedia.org/wiki/%D0%94%D0%BE%D1%89%D0%BE%D0%B2%D0%B8%D0%B9_%D0%BB%D1%96%D1%81",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Вікіпедія",
+      "title": "Жирафа",
+      "url": "https://uk.wikipedia.org/wiki/%D0%96%D0%B8%D1%80%D0%B0%D1%84%D0%B0",
+      "publishedAt": null
+    }
+  ]
+}

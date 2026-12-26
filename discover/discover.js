@@ -1,22 +1,25 @@
 const list = document.querySelector('#feed');
 const status = document.querySelector('#feed-status');
 const topics = document.querySelector('fieldset');
-const formatDate = new Intl.DateTimeFormat('ko-KR', { timeZone: 'Asia/Seoul' });
-const topicLabels = new Map([
-  ['technology', '기술'],
-  ['science', '과학·우주'],
-  ['games', '게임'],
-  ['travel', '여행'],
-  ['food', '요리'],
-  ['culture', '문화·예술'],
-  ['books', '책'],
-  ['sports', '스포츠'],
-  ['nature', '자연·환경'],
-]);
+const edition = document.querySelector('#edition');
+const languages = new URLSearchParams(location.search).get('lang');
 
-function render(feed) {
+// Show every selected topic once before adding the next story from a wire.
+function mixTopics(items) {
+  const counts = new Map();
+  const rounds = [];
+  for (const item of items) {
+    const index = counts.get(item.topic) || 0;
+    (rounds[index] ??= []).push(item);
+    counts.set(item.topic, index + 1);
+  }
+  return rounds.flat();
+}
+
+function render(feed, labels) {
+  const formatDate = new Intl.DateTimeFormat(labels.locale, { dateStyle: 'medium' });
   const topic = topics.querySelector(':checked').value;
-  const items = feed.items.filter(item => topic === 'all' || item.topic === topic);
+  const items = topic === 'all' ? mixTopics(feed.items) : feed.items.filter(item => item.topic === topic);
   const rows = items.map((item, index) => {
     const row = document.createElement('li');
     const link = document.createElement('a');
@@ -24,28 +27,41 @@ function render(feed) {
     const title = document.createElement('strong');
     const metadata = document.createElement('small');
     link.href = item.url;
+    link.referrerPolicy = 'no-referrer';
     copy.className = 'article-copy';
-    const topicLabel = topicLabels.get(item.topic);
-    if (topicLabel) {
+    const topicLabel = labels[item.topic];
+    const file = item.preview?.file;
+    const details = item.source + (item.publishedAt ? ' · ' + formatDate.format(new Date(item.publishedAt)) : '');
+    metadata.textContent = details;
+    if (typeof file === 'string' && /^[a-f0-9]{24}\.jpg$/.test(file) &&
+        ['og', 'article', 'generated'].includes(item.preview.source)) {
       const preview = document.createElement('img');
       preview.className = 'article-preview';
-      preview.src = 'images/' + item.topic + '.jpg';
+      preview.addEventListener('error', () => {
+        preview.remove();
+        metadata.textContent = details;
+        row.classList.remove('featured');
+        link.classList.remove('has-preview');
+      }, { once: true });
       preview.alt = '';
       preview.width = 768;
       preview.height = 512;
       preview.decoding = 'async';
       preview.loading = index === 0 ? 'eager' : 'lazy';
+      if (item.preview.source === 'generated') metadata.textContent += ' · ' + labels.aiArt;
       if (index === 0) preview.fetchPriority = 'high';
-      const category = document.createElement('span');
-      category.className = 'article-topic';
-      category.textContent = topicLabel;
+      preview.src = '../feeds/v1/previews/' + file;
       if (index === 0) row.className = 'featured';
       link.className = 'has-preview';
       link.append(preview);
+    }
+    if (topicLabel) {
+      const category = document.createElement('span');
+      category.className = 'article-topic';
+      category.textContent = topicLabel;
       copy.append(category);
     }
     title.textContent = item.title;
-    metadata.textContent = item.source + ' · ' + formatDate.format(new Date(item.publishedAt));
     copy.append(title, metadata);
     link.append(copy);
     row.append(link);
@@ -53,19 +69,73 @@ function render(feed) {
   });
   list.replaceChildren(...rows);
   status.textContent = rows.length
-    ? '갱신 ' + formatDate.format(new Date(feed.updatedAt))
-    : '이 주제에 표시할 글이 없습니다.';
+    ? labels.updated.replace('{0}', formatDate.format(new Date(feed.updatedAt)))
+    : labels.noArticles;
 }
 
-fetch('../feeds/v1/latest.json', { credentials: 'omit' })
-  .then(response => {
-    if (!response.ok) throw new Error('Feed request failed');
-    return response.json();
-  })
-  .then(feed => {
-    if (feed.version !== 1 || !Array.isArray(feed.items)) throw new Error('Invalid feed');
+async function readJSON(url) {
+  const response = await fetch(url, { credentials: 'omit' });
+  if (!response.ok) throw new Error('Download failed');
+  return response.json();
+}
+
+function chooseLanguage(catalog) {
+  for (const tag of [languages, ...(navigator.languages || [navigator.language])]) {
+    if (!tag) continue;
+    const parts = tag.toLowerCase().replaceAll('_', '-').split('-');
+    let code = parts[0];
+    if (code === 'zh' || code === 'yue') {
+      code = !parts.includes('hans') && (code === 'yue' || parts.some(p => ['hant','tw','hk','mo'].includes(p))) ? 'zh-Hant' : 'zh-Hans';
+    } else if (code === 'no') code = 'nb';
+    else if (code === 'tl') code = 'fil';
+    else if (code === 'iw') code = 'he';
+    else if (code === 'in') code = 'id';
+    else if (code === 'ji') code = 'yi';
+    if (Object.hasOwn(catalog, code)) return code;
+  }
+  return 'en';
+}
+
+async function start() {
+  const catalog = await readJSON('languages.json');
+  const language = chooseLanguage(catalog);
+  const labels = catalog[language];
+  document.documentElement.lang = labels.locale;
+  document.documentElement.dir = ['ar','fa','he','ur','ps','sd','yi'].includes(language) ? 'rtl' : 'ltr';
+  if (language !== 'ko') document.title = labels.discover + ' | NBrowser';
+  document.querySelector('h1').textContent = labels.heading || labels.discover;
+  const introduction = document.querySelector('main > p');
+  introduction.textContent = labels.intro || '';
+  introduction.hidden = !labels.intro;
+  document.querySelector('meta[name="description"]').content = labels.intro || labels.interests;
+  topics.querySelector('legend').textContent = labels.interests;
+  for (const input of topics.querySelectorAll('input')) {
+    input.nextElementSibling.textContent = labels[input.value];
+  }
+  document.querySelector('#support').textContent = labels.support;
+  document.querySelector('footer a').textContent = labels.privacy;
+  status.textContent = labels.loadingArticles;
+  edition.ariaLabel = labels.language;
+  edition.replaceChildren(...Object.entries(catalog).map(([code, page]) => {
+    const option = new Option(page.name, code, false, code === language);
+    option.lang = page.locale;
+    return option;
+  }));
+  edition.addEventListener('change', () => {
+    const url = new URL(location.href);
+    url.searchParams.set('lang', edition.value);
+    location.assign(url.href);
+  });
+  try {
+    const path = language === 'ko' ? 'latest.json' : 'latest.' + language + '.json';
+    const feed = await readJSON('../feeds/v1/' + path);
+    if (feed.version !== 1 || feed.language !== language || !Array.isArray(feed.items)) throw new Error('Invalid feed');
+    const categories = new Set([...topics.querySelectorAll('input')].map(input => input.value));
+    categories.delete('all');
     feed.items = feed.items.filter(item => {
-      if (typeof item?.url !== 'string') return false;
+      if (typeof item?.url !== 'string' || typeof item.title !== 'string' || !categories.has(item.topic)) return false;
+      if (language === 'ko' && !/[가-힣].*[가-힣]/.test(item.title)) return false;
+      if (language === 'en' && (/[가-힣]/.test(item.title) || !/[a-z]/i.test(item.title))) return false;
       try {
         const url = new URL(item.url);
         return url.protocol === 'https:' && !url.username && !url.password;
@@ -73,9 +143,18 @@ fetch('../feeds/v1/latest.json', { credentials: 'omit' })
         return false;
       }
     });
-    render(feed);
-    topics.addEventListener('change', () => render(feed));
-  })
-  .catch(() => {
-    status.textContent = '글을 불러오지 못했습니다. 페이지를 새로고침해 주세요.';
-  });
+    if (feed.items.some(item => !item.publishedAt && item.preview)) {
+      const credits = document.createElement('a');
+      credits.href = 'credits.html';
+      credits.textContent = 'Wikimedia Commons · CC';
+      document.querySelector('footer').append(credits);
+    }
+    render(feed, labels);
+    topics.addEventListener('change', () => render(feed, labels));
+  } catch {
+    status.textContent = labels.articleError;
+  }
+}
+start().catch(() => {
+  status.textContent = '목록을 불러오지 못했습니다. / Unable to load articles.';
+});

@@ -1,0 +1,683 @@
+{
+  "version": 1,
+  "language": "is",
+  "updatedAt": "2026-12-26T10:30:59Z",
+  "items": [
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Tölva",
+      "url": "https://is.wikipedia.org/wiki/T%C3%B6lva",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "fa48e74da9926c7a0a89f2fd.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Rafmótor",
+      "url": "https://is.wikipedia.org/wiki/Rafm%C3%B3tor",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "05c2e99726ae258430e829c3.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Snjallsími",
+      "url": "https://is.wikipedia.org/wiki/Snjalls%C3%ADmi",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "01005bdc34418df6ffaa9d75.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Lestarsamgöngur",
+      "url": "https://is.wikipedia.org/wiki/Lestarsamg%C3%B6ngur",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "9cdb5b9003eb15691cd5f5fe.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Sólarsella",
+      "url": "https://is.wikipedia.org/wiki/S%C3%B3larsella",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Reiðhjól",
+      "url": "https://is.wikipedia.org/wiki/Rei%C3%B0hj%C3%B3l",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Internetið",
+      "url": "https://is.wikipedia.org/wiki/Interneti%C3%B0",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Loftfar",
+      "url": "https://is.wikipedia.org/wiki/Loftfar",
+      "publishedAt": null
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Jörðin",
+      "url": "https://is.wikipedia.org/wiki/J%C3%B6r%C3%B0in",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "15f3bfa58311aea6b0e74065.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Sólin",
+      "url": "https://is.wikipedia.org/wiki/S%C3%B3lin",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "6df1b991d17a09f3e37a92ff.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Tunglið",
+      "url": "https://is.wikipedia.org/wiki/Tungli%C3%B0",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ed92f5e37e2cff26fd156864.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Satúrnus (reikistjarna)",
+      "url": "https://is.wikipedia.org/wiki/Sat%C3%BArnus_(reikistjarna)",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "4c1313ae2115e31473ecae57.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Júpíter (reikistjarna)",
+      "url": "https://is.wikipedia.org/wiki/J%C3%BAp%C3%ADter_(reikistjarna)",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "547d4fdd6e25ff8118b9d227.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Skýstrokkur",
+      "url": "https://is.wikipedia.org/wiki/Sk%C3%BDstrokkur",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "744db8bf84bc46ce9f557877.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Stjörnuþoka",
+      "url": "https://is.wikipedia.org/wiki/Stj%C3%B6rnu%C3%BEoka",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "060408907cbbf39021da20f0.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Vetrarbrautin",
+      "url": "https://is.wikipedia.org/wiki/Vetrarbrautin",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "7d165af75033ed57ce63d721.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Kotra",
+      "url": "https://is.wikipedia.org/wiki/Kotra",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "6c20d18f05895c2cd886e290.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Gó",
+      "url": "https://is.wikipedia.org/wiki/G%C3%B3",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "0b97ea2df107c95d3de0d332.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Flugdreki",
+      "url": "https://is.wikipedia.org/wiki/Flugdreki",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c3dc00619cee1ca4a58952b3.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Spil (leikur)",
+      "url": "https://is.wikipedia.org/wiki/Spil_(leikur)",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "44187b2b7dc97b368cab11ea.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Spilateningur",
+      "url": "https://is.wikipedia.org/wiki/Spilateningur",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f15e4a8a0991a5095e2cd233.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Skák",
+      "url": "https://is.wikipedia.org/wiki/Sk%C3%A1k",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Tölvuleikur",
+      "url": "https://is.wikipedia.org/wiki/T%C3%B6lvuleikur",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Borðspil",
+      "url": "https://is.wikipedia.org/wiki/Bor%C3%B0spil",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "París",
+      "url": "https://is.wikipedia.org/wiki/Par%C3%ADs",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a41234a7f01677df74a1cd73.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Everestfjall",
+      "url": "https://is.wikipedia.org/wiki/Everestfjall",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a3dc31b9941354bd53d60175.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Angkor Wat",
+      "url": "https://is.wikipedia.org/wiki/Angkor_Wat",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e1d78b8461eb2790a65890b4.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Machu Picchu",
+      "url": "https://is.wikipedia.org/wiki/Machu_Picchu",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3d576e9a83890d2ca1e00ae4.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Himalajafjöll",
+      "url": "https://is.wikipedia.org/wiki/Himalajafj%C3%B6ll",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "abf8e94495c86a711e154ce9.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Pýramídarnir í Gísa",
+      "url": "https://is.wikipedia.org/wiki/P%C3%BDram%C3%ADdarnir_%C3%AD_G%C3%ADsa",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "95dacb4ac6aa93adafadc78c.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Istanbúl",
+      "url": "https://is.wikipedia.org/wiki/Istanb%C3%BAl",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Kínamúrinn",
+      "url": "https://is.wikipedia.org/wiki/K%C3%ADnam%C3%BArinn",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Kaffi",
+      "url": "https://is.wikipedia.org/wiki/Kaffi",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b8ac11f2452db8dc50348010.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Pitsa",
+      "url": "https://is.wikipedia.org/wiki/Pitsa",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "cb68dc2cb3fc1d9775014394.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Súkkulaði",
+      "url": "https://is.wikipedia.org/wiki/S%C3%BAkkula%C3%B0i",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "09c80ada6f20ae81dcb74e85.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Karrí",
+      "url": "https://is.wikipedia.org/wiki/Karr%C3%AD",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3b3c5ff450734dcceae8d6d2.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Hrísgrjón",
+      "url": "https://is.wikipedia.org/wiki/Hr%C3%ADsgrj%C3%B3n",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "96ba86306f69a312d3017e27.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Hunang",
+      "url": "https://is.wikipedia.org/wiki/Hunang",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "644ee54d9c226a6fb71ab85e.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Sushi",
+      "url": "https://is.wikipedia.org/wiki/Sushi",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "bf2a5f3d653aaf809101e2dd.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Pasta",
+      "url": "https://is.wikipedia.org/wiki/Pasta",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Málverk",
+      "url": "https://is.wikipedia.org/wiki/M%C3%A1lverk",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "156db340bce6a220d7131fb4.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Leiklist",
+      "url": "https://is.wikipedia.org/wiki/Leiklist",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "baf1fdabb389550a20a57e0f.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "List",
+      "url": "https://is.wikipedia.org/wiki/List",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Fiðla",
+      "url": "https://is.wikipedia.org/wiki/Fi%C3%B0la",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Píanó",
+      "url": "https://is.wikipedia.org/wiki/P%C3%ADan%C3%B3",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Byggingarlist",
+      "url": "https://is.wikipedia.org/wiki/Byggingarlist",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Tónlist",
+      "url": "https://is.wikipedia.org/wiki/T%C3%B3nlist",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Ópera",
+      "url": "https://is.wikipedia.org/wiki/%C3%93pera",
+      "publishedAt": null
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "William Shakespeare",
+      "url": "https://is.wikipedia.org/wiki/William_Shakespeare",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b41735d1ca926490b74dd882.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Hamlet",
+      "url": "https://is.wikipedia.org/wiki/Hamlet",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f4ce48eb89fa7c7b15045be7.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Ilíonskviða",
+      "url": "https://is.wikipedia.org/wiki/Il%C3%ADonskvi%C3%B0a",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "bb94ca0181517aad1315c84f.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Mahabarata",
+      "url": "https://is.wikipedia.org/wiki/Mahabarata",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f73a243293d9dd25ae33bd76.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Ódysseifskviða",
+      "url": "https://is.wikipedia.org/wiki/%C3%93dysseifskvi%C3%B0a",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "18ac4b9bcd4faf0ced0b13c0.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Ljóðlist",
+      "url": "https://is.wikipedia.org/wiki/Lj%C3%B3%C3%B0list",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "46d9acb4ec07f4347894a3db.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Söguljóð",
+      "url": "https://is.wikipedia.org/wiki/S%C3%B6gulj%C3%B3%C3%B0",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "eabb2dc4a3dbd8e07a54b40f.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Sagan af Tuma litla",
+      "url": "https://is.wikipedia.org/wiki/Sagan_af_Tuma_litla",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e19446970167d945e3aef1b2.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Blak",
+      "url": "https://is.wikipedia.org/wiki/Blak",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "6129a2d4ea608f9123c22314.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Körfuknattleikur",
+      "url": "https://is.wikipedia.org/wiki/K%C3%B6rfuknattleikur",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Knattspyrna",
+      "url": "https://is.wikipedia.org/wiki/Knattspyrna",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Ólympíuleikarnir",
+      "url": "https://is.wikipedia.org/wiki/%C3%93lymp%C3%ADuleikarnir",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Bogfimi",
+      "url": "https://is.wikipedia.org/wiki/Bogfimi",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Fimleikar",
+      "url": "https://is.wikipedia.org/wiki/Fimleikar",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Hnefaleikar",
+      "url": "https://is.wikipedia.org/wiki/Hnefaleikar",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Krikket",
+      "url": "https://is.wikipedia.org/wiki/Krikket",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Tígrisdýr",
+      "url": "https://is.wikipedia.org/wiki/T%C3%ADgrisd%C3%BDr",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "4811d994424fd63fb2c6ab0c.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Strandrauðviður",
+      "url": "https://is.wikipedia.org/wiki/Strandrau%C3%B0vi%C3%B0ur",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "7f4226c41d95995881fe949d.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Ísbjörn",
+      "url": "https://is.wikipedia.org/wiki/%C3%8Dsbj%C3%B6rn",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Steypireyður",
+      "url": "https://is.wikipedia.org/wiki/Steypirey%C3%B0ur",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Gíraffi",
+      "url": "https://is.wikipedia.org/wiki/G%C3%ADraffi",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Snjóhlébarði",
+      "url": "https://is.wikipedia.org/wiki/Snj%C3%B3hl%C3%A9bar%C3%B0i",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Pandabjörn",
+      "url": "https://is.wikipedia.org/wiki/Pandabj%C3%B6rn",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Fíll",
+      "url": "https://is.wikipedia.org/wiki/F%C3%ADll",
+      "publishedAt": null
+    }
+  ]
+}

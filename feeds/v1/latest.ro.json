@@ -1,0 +1,707 @@
+{
+  "version": 1,
+  "language": "ro",
+  "updatedAt": "2026-12-26T10:30:59Z",
+  "items": [
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Celulă solară",
+      "url": "https://ro.wikipedia.org/wiki/Celul%C4%83_solar%C4%83",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "90faf040f702691ca94afc4a.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Navă spațială",
+      "url": "https://ro.wikipedia.org/wiki/Nav%C4%83_spa%C8%9Bial%C4%83",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "7a308bd228e01d2657ff88ec.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Presă de tipărit",
+      "url": "https://ro.wikipedia.org/wiki/Pres%C4%83_de_tip%C4%83rit",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "dd057435df59833391b39821.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Calculator",
+      "url": "https://ro.wikipedia.org/wiki/Calculator",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Internet",
+      "url": "https://ro.wikipedia.org/wiki/Internet",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Motor electric",
+      "url": "https://ro.wikipedia.org/wiki/Motor_electric",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Smartphone",
+      "url": "https://ro.wikipedia.org/wiki/Smartphone",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Bicicletă",
+      "url": "https://ro.wikipedia.org/wiki/Biciclet%C4%83",
+      "publishedAt": null
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Luna",
+      "url": "https://ro.wikipedia.org/wiki/Luna",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ed92f5e37e2cff26fd156864.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Pământ",
+      "url": "https://ro.wikipedia.org/wiki/P%C4%83m%C3%A2nt",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "6626c911b1783c927f0e8311.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Calea Lactee",
+      "url": "https://ro.wikipedia.org/wiki/Calea_Lactee",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "695d294c9fad5d8e9d3b2b67.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Soare",
+      "url": "https://ro.wikipedia.org/wiki/Soare",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "6df1b991d17a09f3e37a92ff.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Saturn",
+      "url": "https://ro.wikipedia.org/wiki/Saturn",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3ebdbf512dd5dcf18a188b95.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Jupiter",
+      "url": "https://ro.wikipedia.org/wiki/Jupiter",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "94faf0a4dad34ce375a7bfab.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Galaxie",
+      "url": "https://ro.wikipedia.org/wiki/Galaxie",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "060408907cbbf39021da20f0.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Stea",
+      "url": "https://ro.wikipedia.org/wiki/Stea",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Go (joc)",
+      "url": "https://ro.wikipedia.org/wiki/Go_(joc)",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "0b97ea2df107c95d3de0d332.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "De-a v-ați ascunselea",
+      "url": "https://ro.wikipedia.org/wiki/De-a_v-a%C8%9Bi_ascunselea",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "4f435b443615bef9a6ecc2b7.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Zmeu (dispozitiv de zbor)",
+      "url": "https://ro.wikipedia.org/wiki/Zmeu_(dispozitiv_de_zbor)",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "4ab270b2a7520ca58e4eff18.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Șah",
+      "url": "https://ro.wikipedia.org/wiki/%C8%98ah",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Sudoku",
+      "url": "https://ro.wikipedia.org/wiki/Sudoku",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Cubul Rubik",
+      "url": "https://ro.wikipedia.org/wiki/Cubul_Rubik",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Joc video",
+      "url": "https://ro.wikipedia.org/wiki/Joc_video",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Carte de joc",
+      "url": "https://ro.wikipedia.org/wiki/Carte_de_joc",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Paris",
+      "url": "https://ro.wikipedia.org/wiki/Paris",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a41234a7f01677df74a1cd73.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Turnul Eiffel",
+      "url": "https://ro.wikipedia.org/wiki/Turnul_Eiffel",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "9d706d35cbce5c9745e42109.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Angkor Wat",
+      "url": "https://ro.wikipedia.org/wiki/Angkor_Wat",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e41086e2ddbf46f7d321f070.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Machu Picchu",
+      "url": "https://ro.wikipedia.org/wiki/Machu_Picchu",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3d576e9a83890d2ca1e00ae4.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Piramidele din Giza",
+      "url": "https://ro.wikipedia.org/wiki/Piramidele_din_Giza",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c8cb65840567c918c091dfde.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Taj Mahal",
+      "url": "https://ro.wikipedia.org/wiki/Taj_Mahal",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "2ab7360ee55ac05402063431.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Marele Canion",
+      "url": "https://ro.wikipedia.org/wiki/Marele_Canion",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "0eb5d1fd569d547d6181f77d.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Istanbul",
+      "url": "https://ro.wikipedia.org/wiki/Istanbul",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Ciocolată",
+      "url": "https://ro.wikipedia.org/wiki/Ciocolat%C4%83",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a12c12be5c8cdc1f2c410810.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Sushi",
+      "url": "https://ro.wikipedia.org/wiki/Sushi",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "43e620f5abe6fcda82f59d1b.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Orez",
+      "url": "https://ro.wikipedia.org/wiki/Orez",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "31281de5c5082cab8e8019fe.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Curry",
+      "url": "https://ro.wikipedia.org/wiki/Curry",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3b3c5ff450734dcceae8d6d2.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Cafea",
+      "url": "https://ro.wikipedia.org/wiki/Cafea",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Ceai",
+      "url": "https://ro.wikipedia.org/wiki/Ceai",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Miere",
+      "url": "https://ro.wikipedia.org/wiki/Miere",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Pizza",
+      "url": "https://ro.wikipedia.org/wiki/Pizza",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Arhitectură",
+      "url": "https://ro.wikipedia.org/wiki/Arhitectur%C4%83",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "235c50b325ee99150ba721cb.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Chitară",
+      "url": "https://ro.wikipedia.org/wiki/Chitar%C4%83",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b8b808aa3ad0b7c3c1b141cf.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Vioară",
+      "url": "https://ro.wikipedia.org/wiki/Vioar%C4%83",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "aab79c58044f92faf19a6e26.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Operă",
+      "url": "https://ro.wikipedia.org/wiki/Oper%C4%83",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c75b782a7aac4f0bc920a390.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Pictură",
+      "url": "https://ro.wikipedia.org/wiki/Pictur%C4%83",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Pian",
+      "url": "https://ro.wikipedia.org/wiki/Pian",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Artă",
+      "url": "https://ro.wikipedia.org/wiki/Art%C4%83",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Olărit",
+      "url": "https://ro.wikipedia.org/wiki/Ol%C4%83rit",
+      "publishedAt": null
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Hamlet",
+      "url": "https://ro.wikipedia.org/wiki/Hamlet",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3b3cb5e9e1ec01c1f7756db7.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Odiseea",
+      "url": "https://ro.wikipedia.org/wiki/Odiseea",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e1caf020ca9a2d34b4210790.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "William Shakespeare",
+      "url": "https://ro.wikipedia.org/wiki/William_Shakespeare",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b41735d1ca926490b74dd882.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Mândrie și prejudecată",
+      "url": "https://ro.wikipedia.org/wiki/M%C3%A2ndrie_%C8%99i_prejudecat%C4%83",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f4bfb2c62e25b37945a62188.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Don Quijote de La Mancha",
+      "url": "https://ro.wikipedia.org/wiki/Don_Quijote_de_La_Mancha",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "9d52096943433641f4ba528c.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Epopee",
+      "url": "https://ro.wikipedia.org/wiki/Epopee",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "eabb2dc4a3dbd8e07a54b40f.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Poezie",
+      "url": "https://ro.wikipedia.org/wiki/Poezie",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "46d9acb4ec07f4347894a3db.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Aventurile lui Tom Sawyer",
+      "url": "https://ro.wikipedia.org/wiki/Aventurile_lui_Tom_Sawyer",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e19446970167d945e3aef1b2.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Crichet",
+      "url": "https://ro.wikipedia.org/wiki/Crichet",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "862914403f5159ffa7f10cd9.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Tenis",
+      "url": "https://ro.wikipedia.org/wiki/Tenis",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "182b45bf4e2f20b15ad460d2.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Tenis de masă",
+      "url": "https://ro.wikipedia.org/wiki/Tenis_de_mas%C4%83",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "2591d05f914149b4baae06c1.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Volei",
+      "url": "https://ro.wikipedia.org/wiki/Volei",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "6129a2d4ea608f9123c22314.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Baschet",
+      "url": "https://ro.wikipedia.org/wiki/Baschet",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "31f6931177a7c381baa1c373.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Gimnastică",
+      "url": "https://ro.wikipedia.org/wiki/Gimnastic%C4%83",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "1bfbc632c15800c8a1275780.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Jocurile Olimpice",
+      "url": "https://ro.wikipedia.org/wiki/Jocurile_Olimpice",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Fotbal",
+      "url": "https://ro.wikipedia.org/wiki/Fotbal",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Tigru",
+      "url": "https://ro.wikipedia.org/wiki/Tigru",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3c101f6a212961ce04434851.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Urs polar",
+      "url": "https://ro.wikipedia.org/wiki/Urs_polar",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3bbb22fdde7125a10fbf13d8.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Balenă albastră",
+      "url": "https://ro.wikipedia.org/wiki/Balen%C4%83_albastr%C4%83",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "1b7717a937bd44ac4089a01e.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Leopardul zăpezilor",
+      "url": "https://ro.wikipedia.org/wiki/Leopardul_z%C4%83pezilor",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b79ad9b4a9b23f984d05329a.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Delfin",
+      "url": "https://ro.wikipedia.org/wiki/Delfin",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "2e381781c7a2642b2d83f2bb.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Panda mare",
+      "url": "https://ro.wikipedia.org/wiki/Panda_mare",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "0f957005f792802b38638405.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Sequoia sempervirens",
+      "url": "https://ro.wikipedia.org/wiki/Sequoia_sempervirens",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e092abe4e87598608497a027.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Elefant",
+      "url": "https://ro.wikipedia.org/wiki/Elefant",
+      "publishedAt": null
+    }
+  ]
+}

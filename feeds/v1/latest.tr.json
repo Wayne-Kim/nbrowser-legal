@@ -1,0 +1,751 @@
+{
+  "version": 1,
+  "language": "tr",
+  "updatedAt": "2026-12-26T10:30:59Z",
+  "items": [
+    {
+      "topic": "technology",
+      "source": "Vikipedi",
+      "title": "Güneş pili",
+      "url": "https://tr.wikipedia.org/wiki/G%C3%BCne%C5%9F_pili",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "90faf040f702691ca94afc4a.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Vikipedi",
+      "title": "Uzay aracı",
+      "url": "https://tr.wikipedia.org/wiki/Uzay_arac%C4%B1",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "fa010e0fd08b1f050ebde418.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Vikipedi",
+      "title": "Bisiklet",
+      "url": "https://tr.wikipedia.org/wiki/Bisiklet",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "7151cd6631e8a3efee8ac428.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Vikipedi",
+      "title": "Telefon",
+      "url": "https://tr.wikipedia.org/wiki/Telefon",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ac234af1aa4950890b6b712d.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Vikipedi",
+      "title": "Fotoğraf makinesi",
+      "url": "https://tr.wikipedia.org/wiki/Foto%C4%9Fraf_makinesi",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "45a64ae79c42017867b7ff8b.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Vikipedi",
+      "title": "Teleskop",
+      "url": "https://tr.wikipedia.org/wiki/Teleskop",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "bf2e3d41e095f1077e32c076.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Vikipedi",
+      "title": "Hava aracı",
+      "url": "https://tr.wikipedia.org/wiki/Hava_arac%C4%B1",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "55902558998ab756262b8508.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Vikipedi",
+      "title": "İnternet",
+      "url": "https://tr.wikipedia.org/wiki/%C4%B0nternet",
+      "publishedAt": null
+    },
+    {
+      "topic": "science",
+      "source": "Vikipedi",
+      "title": "Samanyolu",
+      "url": "https://tr.wikipedia.org/wiki/Samanyolu",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "695d294c9fad5d8e9d3b2b67.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Vikipedi",
+      "title": "Güneş",
+      "url": "https://tr.wikipedia.org/wiki/G%C3%BCne%C5%9F",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "6df1b991d17a09f3e37a92ff.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Vikipedi",
+      "title": "Mars",
+      "url": "https://tr.wikipedia.org/wiki/Mars",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f8eab215aac4a69cefae567c.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Vikipedi",
+      "title": "Yıldız",
+      "url": "https://tr.wikipedia.org/wiki/Y%C4%B1ld%C4%B1z",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "7154c2ff51d70f6a1168ab5a.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Vikipedi",
+      "title": "Ay",
+      "url": "https://tr.wikipedia.org/wiki/Ay",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ed92f5e37e2cff26fd156864.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Vikipedi",
+      "title": "Kuyruklu yıldız",
+      "url": "https://tr.wikipedia.org/wiki/Kuyruklu_y%C4%B1ld%C4%B1z",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b766753aa866fabff4c7fc7e.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Vikipedi",
+      "title": "Satürn",
+      "url": "https://tr.wikipedia.org/wiki/Sat%C3%BCrn",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "000cad2d9e53125d081185c4.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Vikipedi",
+      "title": "Jüpiter",
+      "url": "https://tr.wikipedia.org/wiki/J%C3%BCpiter",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "818a3e5d34b5ff952e721abf.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Vikipedi",
+      "title": "Kart oyunu",
+      "url": "https://tr.wikipedia.org/wiki/Kart_oyunu",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "7d7fc2c37cd73f96fc939c90.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Vikipedi",
+      "title": "Oyun",
+      "url": "https://tr.wikipedia.org/wiki/Oyun",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ca88247c5eefa5a4c7062db2.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Vikipedi",
+      "title": "Uçurtma",
+      "url": "https://tr.wikipedia.org/wiki/U%C3%A7urtma",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c3dc00619cee1ca4a58952b3.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Vikipedi",
+      "title": "Tavla",
+      "url": "https://tr.wikipedia.org/wiki/Tavla",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "6c20d18f05895c2cd886e290.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Vikipedi",
+      "title": "Saklambaç",
+      "url": "https://tr.wikipedia.org/wiki/Saklamba%C3%A7",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "4f435b443615bef9a6ecc2b7.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Vikipedi",
+      "title": "Masa oyunu",
+      "url": "https://tr.wikipedia.org/wiki/Masa_oyunu",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3766bc89a3b5cae50e80a18d.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Vikipedi",
+      "title": "Satranç",
+      "url": "https://tr.wikipedia.org/wiki/Satran%C3%A7",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Vikipedi",
+      "title": "Rubik Küpü",
+      "url": "https://tr.wikipedia.org/wiki/Rubik_K%C3%BCp%C3%BC",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "Vikipedi",
+      "title": "İstanbul",
+      "url": "https://tr.wikipedia.org/wiki/%C4%B0stanbul",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f959f7eefb623d06d779377f.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Vikipedi",
+      "title": "Paris",
+      "url": "https://tr.wikipedia.org/wiki/Paris",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a41234a7f01677df74a1cd73.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Vikipedi",
+      "title": "Everest Dağı",
+      "url": "https://tr.wikipedia.org/wiki/Everest_Da%C4%9F%C4%B1",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a3dc31b9941354bd53d60175.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Vikipedi",
+      "title": "Venedik",
+      "url": "https://tr.wikipedia.org/wiki/Venedik",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "2aa163bd45d615ce22e7dca7.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Vikipedi",
+      "title": "Kyoto",
+      "url": "https://tr.wikipedia.org/wiki/Kyoto",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "9e34191cf40577eeb319e9ab.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Vikipedi",
+      "title": "Machu Picchu",
+      "url": "https://tr.wikipedia.org/wiki/Machu_Picchu",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "89558ce557f3d6287620092c.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Vikipedi",
+      "title": "Çin Seddi",
+      "url": "https://tr.wikipedia.org/wiki/%C3%87in_Seddi",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "1b028f679ba90a7db9ddef8a.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Vikipedi",
+      "title": "Angkor Vat",
+      "url": "https://tr.wikipedia.org/wiki/Angkor_Vat",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e1d78b8461eb2790a65890b4.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Vikipedi",
+      "title": "Suşi",
+      "url": "https://tr.wikipedia.org/wiki/Su%C5%9Fi",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "43e620f5abe6fcda82f59d1b.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Vikipedi",
+      "title": "Kahve",
+      "url": "https://tr.wikipedia.org/wiki/Kahve",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b8ac11f2452db8dc50348010.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Vikipedi",
+      "title": "Ekmek",
+      "url": "https://tr.wikipedia.org/wiki/Ekmek",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a020036ade7c966b80f76332.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Vikipedi",
+      "title": "Dondurma",
+      "url": "https://tr.wikipedia.org/wiki/Dondurma",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f1cc23441ca20ffde66aa3e5.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Vikipedi",
+      "title": "Çikolata",
+      "url": "https://tr.wikipedia.org/wiki/%C3%87ikolata",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "09c80ada6f20ae81dcb74e85.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Vikipedi",
+      "title": "Çay (içecek)",
+      "url": "https://tr.wikipedia.org/wiki/%C3%87ay_(i%C3%A7ecek)",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "be29f9842e5ccb42c3bc474e.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Vikipedi",
+      "title": "Makarna",
+      "url": "https://tr.wikipedia.org/wiki/Makarna",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a376a98082cb61064466cf49.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Vikipedi",
+      "title": "Pizza",
+      "url": "https://tr.wikipedia.org/wiki/Pizza",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Vikipedi",
+      "title": "Müzik",
+      "url": "https://tr.wikipedia.org/wiki/M%C3%BCzik",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "973c48e72d0a4119a477de74.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Vikipedi",
+      "title": "Heykel",
+      "url": "https://tr.wikipedia.org/wiki/Heykel",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "73d93a4b35894c864c52a14f.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Vikipedi",
+      "title": "Piyano",
+      "url": "https://tr.wikipedia.org/wiki/Piyano",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "de7364c6ec4036be4a86daaf.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Vikipedi",
+      "title": "Mimarlık",
+      "url": "https://tr.wikipedia.org/wiki/Mimarl%C4%B1k",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "235c50b325ee99150ba721cb.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Vikipedi",
+      "title": "Müze",
+      "url": "https://tr.wikipedia.org/wiki/M%C3%BCze",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Vikipedi",
+      "title": "Sanat",
+      "url": "https://tr.wikipedia.org/wiki/Sanat",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Vikipedi",
+      "title": "Resim",
+      "url": "https://tr.wikipedia.org/wiki/Resim",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Vikipedi",
+      "title": "Gitar",
+      "url": "https://tr.wikipedia.org/wiki/Gitar",
+      "publishedAt": null
+    },
+    {
+      "topic": "books",
+      "source": "Vikipedi",
+      "title": "William Shakespeare",
+      "url": "https://tr.wikipedia.org/wiki/William_Shakespeare",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b41735d1ca926490b74dd882.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Vikipedi",
+      "title": "İlyada",
+      "url": "https://tr.wikipedia.org/wiki/%C4%B0lyada",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "7081dd509277cdde3a8db8bd.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Vikipedi",
+      "title": "Edebiyat",
+      "url": "https://tr.wikipedia.org/wiki/Edebiyat",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "d724ff5b597118225e9afffa.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Vikipedi",
+      "title": "Don Kişot",
+      "url": "https://tr.wikipedia.org/wiki/Don_Ki%C5%9Fot",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "9d52096943433641f4ba528c.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Vikipedi",
+      "title": "Gurur ve Önyargı",
+      "url": "https://tr.wikipedia.org/wiki/Gurur_ve_%C3%96nyarg%C4%B1",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f4bfb2c62e25b37945a62188.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Vikipedi",
+      "title": "Binbir Gece Masalları",
+      "url": "https://tr.wikipedia.org/wiki/Binbir_Gece_Masallar%C4%B1",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "127f4e9b56755ab97db9feb2.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Vikipedi",
+      "title": "Tom Sawyer'ın Maceraları",
+      "url": "https://tr.wikipedia.org/wiki/Tom_Sawyer%27%C4%B1n_Maceralar%C4%B1",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e19446970167d945e3aef1b2.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Vikipedi",
+      "title": "Ansiklopedi",
+      "url": "https://tr.wikipedia.org/wiki/Ansiklopedi",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "27b1539bf62ff5f0e00ec4f4.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Vikipedi",
+      "title": "Tenis",
+      "url": "https://tr.wikipedia.org/wiki/Tenis",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "182b45bf4e2f20b15ad460d2.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Vikipedi",
+      "title": "Masa tenisi",
+      "url": "https://tr.wikipedia.org/wiki/Masa_tenisi",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "2591d05f914149b4baae06c1.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Vikipedi",
+      "title": "Kriket",
+      "url": "https://tr.wikipedia.org/wiki/Kriket",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "862914403f5159ffa7f10cd9.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Vikipedi",
+      "title": "Jimnastik",
+      "url": "https://tr.wikipedia.org/wiki/Jimnastik",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "42ffebbf6fc5a21facfeb701.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Vikipedi",
+      "title": "Koşu",
+      "url": "https://tr.wikipedia.org/wiki/Ko%C5%9Fu",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e2469d3576038f2cd9bce4f0.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Vikipedi",
+      "title": "Futbol",
+      "url": "https://tr.wikipedia.org/wiki/Futbol",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Vikipedi",
+      "title": "Olimpiyat Oyunları",
+      "url": "https://tr.wikipedia.org/wiki/Olimpiyat_Oyunlar%C4%B1",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Vikipedi",
+      "title": "Voleybol",
+      "url": "https://tr.wikipedia.org/wiki/Voleybol",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Vikipedi",
+      "title": "Orchidaceae",
+      "url": "https://tr.wikipedia.org/wiki/Orchidaceae",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "8f7e600264bda0cd58046428.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Vikipedi",
+      "title": "Mavi balina",
+      "url": "https://tr.wikipedia.org/wiki/Mavi_balina",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c7bed6eb88a2adbab662791a.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Vikipedi",
+      "title": "Sinek kuşu",
+      "url": "https://tr.wikipedia.org/wiki/Sinek_ku%C5%9Fu",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b65ba5f792abbcb9272e8992.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Vikipedi",
+      "title": "Yunus (hayvan)",
+      "url": "https://tr.wikipedia.org/wiki/Yunus_(hayvan)",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "2e381781c7a2642b2d83f2bb.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Vikipedi",
+      "title": "Dev panda",
+      "url": "https://tr.wikipedia.org/wiki/Dev_panda",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f925448a5bfce7c71a5b1a93.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Vikipedi",
+      "title": "Sekoya",
+      "url": "https://tr.wikipedia.org/wiki/Sekoya",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "7f4226c41d95995881fe949d.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Vikipedi",
+      "title": "Kelebek",
+      "url": "https://tr.wikipedia.org/wiki/Kelebek",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e34bd111421d81a48b4350b4.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Vikipedi",
+      "title": "Kaplan",
+      "url": "https://tr.wikipedia.org/wiki/Kaplan",
+      "publishedAt": null
+    }
+  ]
+}

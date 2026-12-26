@@ -1,0 +1,647 @@
+{
+  "version": 1,
+  "language": "he",
+  "updatedAt": "2026-12-26T10:30:59Z",
+  "items": [
+    {
+      "topic": "technology",
+      "source": "ויקיפדיה",
+      "title": "טלפון חכם",
+      "url": "https://he.wikipedia.org/wiki/%D7%98%D7%9C%D7%A4%D7%95%D7%9F_%D7%97%D7%9B%D7%9D",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "01005bdc34418df6ffaa9d75.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "ויקיפדיה",
+      "title": "תא פוטו-וולטאי",
+      "url": "https://he.wikipedia.org/wiki/%D7%AA%D7%90_%D7%A4%D7%95%D7%98%D7%95-%D7%95%D7%95%D7%9C%D7%98%D7%90%D7%99",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "90faf040f702691ca94afc4a.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "ויקיפדיה",
+      "title": "מחשב",
+      "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%97%D7%A9%D7%91",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "ויקיפדיה",
+      "title": "רובוט",
+      "url": "https://he.wikipedia.org/wiki/%D7%A8%D7%95%D7%91%D7%95%D7%98",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "ויקיפדיה",
+      "title": "אינטרנט",
+      "url": "https://he.wikipedia.org/wiki/%D7%90%D7%99%D7%A0%D7%98%D7%A8%D7%A0%D7%98",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "ויקיפדיה",
+      "title": "טלפון",
+      "url": "https://he.wikipedia.org/wiki/%D7%98%D7%9C%D7%A4%D7%95%D7%9F",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "ויקיפדיה",
+      "title": "מיקרוסקופ",
+      "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%99%D7%A7%D7%A8%D7%95%D7%A1%D7%A7%D7%95%D7%A4",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "ויקיפדיה",
+      "title": "מצלמה",
+      "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%A6%D7%9C%D7%9E%D7%94",
+      "publishedAt": null
+    },
+    {
+      "topic": "science",
+      "source": "ויקיפדיה",
+      "title": "מערכת השמש",
+      "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA_%D7%94%D7%A9%D7%9E%D7%A9",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "39d51bfef853df0422916b4f.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "ויקיפדיה",
+      "title": "כדור הארץ",
+      "url": "https://he.wikipedia.org/wiki/%D7%9B%D7%93%D7%95%D7%A8_%D7%94%D7%90%D7%A8%D7%A5",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "15f3bfa58311aea6b0e74065.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "ויקיפדיה",
+      "title": "כבידה",
+      "url": "https://he.wikipedia.org/wiki/%D7%9B%D7%91%D7%99%D7%93%D7%94",
+      "publishedAt": null
+    },
+    {
+      "topic": "science",
+      "source": "ויקיפדיה",
+      "title": "שביל החלב",
+      "url": "https://he.wikipedia.org/wiki/%D7%A9%D7%91%D7%99%D7%9C_%D7%94%D7%97%D7%9C%D7%91",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "7d165af75033ed57ce63d721.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "ויקיפדיה",
+      "title": "שבתאי",
+      "url": "https://he.wikipedia.org/wiki/%D7%A9%D7%91%D7%AA%D7%90%D7%99",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "000cad2d9e53125d081185c4.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "ויקיפדיה",
+      "title": "כוכב",
+      "url": "https://he.wikipedia.org/wiki/%D7%9B%D7%95%D7%9B%D7%91",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "d8608ba16f7137eb0ccb5dbe.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "ויקיפדיה",
+      "title": "מאדים",
+      "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%90%D7%93%D7%99%D7%9D",
+      "publishedAt": null
+    },
+    {
+      "topic": "science",
+      "source": "ויקיפדיה",
+      "title": "הירח",
+      "url": "https://he.wikipedia.org/wiki/%D7%94%D7%99%D7%A8%D7%97",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "ויקיפדיה",
+      "title": "שש בש",
+      "url": "https://he.wikipedia.org/wiki/%D7%A9%D7%A9_%D7%91%D7%A9",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "6c20d18f05895c2cd886e290.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "ויקיפדיה",
+      "title": "עפיפון",
+      "url": "https://he.wikipedia.org/wiki/%D7%A2%D7%A4%D7%99%D7%A4%D7%95%D7%9F",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "d4fe5cf21680d02cc07f4309.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "ויקיפדיה",
+      "title": "משחק קלפים",
+      "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%A9%D7%97%D7%A7_%D7%A7%D7%9C%D7%A4%D7%99%D7%9D",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "44187b2b7dc97b368cab11ea.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "ויקיפדיה",
+      "title": "מחבואים",
+      "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%97%D7%91%D7%95%D7%90%D7%99%D7%9D",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "4f435b443615bef9a6ecc2b7.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "ויקיפדיה",
+      "title": "שחמט",
+      "url": "https://he.wikipedia.org/wiki/%D7%A9%D7%97%D7%9E%D7%98",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "ויקיפדיה",
+      "title": "משחק וידאו",
+      "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%A9%D7%97%D7%A7_%D7%95%D7%99%D7%93%D7%90%D7%95",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "ויקיפדיה",
+      "title": "גו (משחק)",
+      "url": "https://he.wikipedia.org/wiki/%D7%92%D7%95_(%D7%9E%D7%A9%D7%97%D7%A7)",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "ויקיפדיה",
+      "title": "משחק",
+      "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%A9%D7%97%D7%A7",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "ויקיפדיה",
+      "title": "החומה הגדולה של סין",
+      "url": "https://he.wikipedia.org/wiki/%D7%94%D7%97%D7%95%D7%9E%D7%94_%D7%94%D7%92%D7%93%D7%95%D7%9C%D7%94_%D7%A9%D7%9C_%D7%A1%D7%99%D7%9F",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "1b028f679ba90a7db9ddef8a.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "ויקיפדיה",
+      "title": "פריז",
+      "url": "https://he.wikipedia.org/wiki/%D7%A4%D7%A8%D7%99%D7%96",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a41234a7f01677df74a1cd73.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "ויקיפדיה",
+      "title": "גרנד קניון",
+      "url": "https://he.wikipedia.org/wiki/%D7%92%D7%A8%D7%A0%D7%93_%D7%A7%D7%A0%D7%99%D7%95%D7%9F",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "fec7d77b68f434103584e7b3.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "ויקיפדיה",
+      "title": "ונציה",
+      "url": "https://he.wikipedia.org/wiki/%D7%95%D7%A0%D7%A6%D7%99%D7%94",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "2d7611314b065697b99f375b.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "ויקיפדיה",
+      "title": "אוורסט",
+      "url": "https://he.wikipedia.org/wiki/%D7%90%D7%95%D7%95%D7%A8%D7%A1%D7%98",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a3dc31b9941354bd53d60175.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "ויקיפדיה",
+      "title": "מאצ'ו פיצ'ו",
+      "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%90%D7%A6%27%D7%95_%D7%A4%D7%99%D7%A6%27%D7%95",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3d576e9a83890d2ca1e00ae4.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "ויקיפדיה",
+      "title": "מגדל אייפל",
+      "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%92%D7%93%D7%9C_%D7%90%D7%99%D7%99%D7%A4%D7%9C",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "9d706d35cbce5c9745e42109.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "ויקיפדיה",
+      "title": "הימלאיה",
+      "url": "https://he.wikipedia.org/wiki/%D7%94%D7%99%D7%9E%D7%9C%D7%90%D7%99%D7%94",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "abf8e94495c86a711e154ce9.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "ויקיפדיה",
+      "title": "קפה",
+      "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%A4%D7%94",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b8ac11f2452db8dc50348010.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "ויקיפדיה",
+      "title": "פסטה",
+      "url": "https://he.wikipedia.org/wiki/%D7%A4%D7%A1%D7%98%D7%94",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a376a98082cb61064466cf49.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "ויקיפדיה",
+      "title": "עוגה",
+      "url": "https://he.wikipedia.org/wiki/%D7%A2%D7%95%D7%92%D7%94",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ae520cef441cf500051042af.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "ויקיפדיה",
+      "title": "מאכלי קארי",
+      "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%90%D7%9B%D7%9C%D7%99_%D7%A7%D7%90%D7%A8%D7%99",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3b3c5ff450734dcceae8d6d2.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "ויקיפדיה",
+      "title": "שוקולד",
+      "url": "https://he.wikipedia.org/wiki/%D7%A9%D7%95%D7%A7%D7%95%D7%9C%D7%93",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "ויקיפדיה",
+      "title": "דבש",
+      "url": "https://he.wikipedia.org/wiki/%D7%93%D7%91%D7%A9",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "ויקיפדיה",
+      "title": "תה",
+      "url": "https://he.wikipedia.org/wiki/%D7%AA%D7%94",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "ויקיפדיה",
+      "title": "אורז",
+      "url": "https://he.wikipedia.org/wiki/%D7%90%D7%95%D7%A8%D7%96",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "ויקיפדיה",
+      "title": "תיאטרון",
+      "url": "https://he.wikipedia.org/wiki/%D7%AA%D7%99%D7%90%D7%98%D7%A8%D7%95%D7%9F",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "baf1fdabb389550a20a57e0f.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "ויקיפדיה",
+      "title": "קליגרפיה",
+      "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%9C%D7%99%D7%92%D7%A8%D7%A4%D7%99%D7%94",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b05a7f0631b77dc6516ce090.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "ויקיפדיה",
+      "title": "פיסול",
+      "url": "https://he.wikipedia.org/wiki/%D7%A4%D7%99%D7%A1%D7%95%D7%9C",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "ויקיפדיה",
+      "title": "ציור",
+      "url": "https://he.wikipedia.org/wiki/%D7%A6%D7%99%D7%95%D7%A8",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "ויקיפדיה",
+      "title": "מוזיקה",
+      "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%95%D7%96%D7%99%D7%A7%D7%94",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "ויקיפדיה",
+      "title": "אדריכלות",
+      "url": "https://he.wikipedia.org/wiki/%D7%90%D7%93%D7%A8%D7%99%D7%9B%D7%9C%D7%95%D7%AA",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "ויקיפדיה",
+      "title": "כינור",
+      "url": "https://he.wikipedia.org/wiki/%D7%9B%D7%99%D7%A0%D7%95%D7%A8",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "ויקיפדיה",
+      "title": "גיטרה",
+      "url": "https://he.wikipedia.org/wiki/%D7%92%D7%99%D7%98%D7%A8%D7%94",
+      "publishedAt": null
+    },
+    {
+      "topic": "books",
+      "source": "ויקיפדיה",
+      "title": "מעשייה",
+      "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%A2%D7%A9%D7%99%D7%99%D7%94",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "d75d591d5aa44d4d62d34fd2.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "ויקיפדיה",
+      "title": "גאווה ודעה קדומה",
+      "url": "https://he.wikipedia.org/wiki/%D7%92%D7%90%D7%95%D7%95%D7%94_%D7%95%D7%93%D7%A2%D7%94_%D7%A7%D7%93%D7%95%D7%9E%D7%94",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f4bfb2c62e25b37945a62188.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "ויקיפדיה",
+      "title": "מהאבהארטה",
+      "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%94%D7%90%D7%91%D7%94%D7%90%D7%A8%D7%98%D7%94",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f73a243293d9dd25ae33bd76.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "ויקיפדיה",
+      "title": "הרפתקאותיו של תום סויר",
+      "url": "https://he.wikipedia.org/wiki/%D7%94%D7%A8%D7%A4%D7%AA%D7%A7%D7%90%D7%95%D7%AA%D7%99%D7%95_%D7%A9%D7%9C_%D7%AA%D7%95%D7%9D_%D7%A1%D7%95%D7%99%D7%A8",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e19446970167d945e3aef1b2.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "ויקיפדיה",
+      "title": "ויליאם שייקספיר",
+      "url": "https://he.wikipedia.org/wiki/%D7%95%D7%99%D7%9C%D7%99%D7%90%D7%9D_%D7%A9%D7%99%D7%99%D7%A7%D7%A1%D7%A4%D7%99%D7%A8",
+      "publishedAt": null
+    },
+    {
+      "topic": "books",
+      "source": "ויקיפדיה",
+      "title": "ספרייה",
+      "url": "https://he.wikipedia.org/wiki/%D7%A1%D7%A4%D7%A8%D7%99%D7%99%D7%94",
+      "publishedAt": null
+    },
+    {
+      "topic": "books",
+      "source": "ויקיפדיה",
+      "title": "ספרות",
+      "url": "https://he.wikipedia.org/wiki/%D7%A1%D7%A4%D7%A8%D7%95%D7%AA",
+      "publishedAt": null
+    },
+    {
+      "topic": "books",
+      "source": "ויקיפדיה",
+      "title": "דון קישוט",
+      "url": "https://he.wikipedia.org/wiki/%D7%93%D7%95%D7%9F_%D7%A7%D7%99%D7%A9%D7%95%D7%98",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "ויקיפדיה",
+      "title": "טניס",
+      "url": "https://he.wikipedia.org/wiki/%D7%98%D7%A0%D7%99%D7%A1",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "80762af64317f561b53cd4f8.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "ויקיפדיה",
+      "title": "כדורעף",
+      "url": "https://he.wikipedia.org/wiki/%D7%9B%D7%93%D7%95%D7%A8%D7%A2%D7%A3",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "6129a2d4ea608f9123c22314.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "ויקיפדיה",
+      "title": "רכיבה על אופניים",
+      "url": "https://he.wikipedia.org/wiki/%D7%A8%D7%9B%D7%99%D7%91%D7%94_%D7%A2%D7%9C_%D7%90%D7%95%D7%A4%D7%A0%D7%99%D7%99%D7%9D",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "1f3e513704e0e0a53f972bdf.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "ויקיפדיה",
+      "title": "כדורגל",
+      "url": "https://he.wikipedia.org/wiki/%D7%9B%D7%93%D7%95%D7%A8%D7%92%D7%9C",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "ויקיפדיה",
+      "title": "המשחקים האולימפיים",
+      "url": "https://he.wikipedia.org/wiki/%D7%94%D7%9E%D7%A9%D7%97%D7%A7%D7%99%D7%9D_%D7%94%D7%90%D7%95%D7%9C%D7%99%D7%9E%D7%A4%D7%99%D7%99%D7%9D",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "ויקיפדיה",
+      "title": "בייסבול",
+      "url": "https://he.wikipedia.org/wiki/%D7%91%D7%99%D7%99%D7%A1%D7%91%D7%95%D7%9C",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "ויקיפדיה",
+      "title": "כדורסל",
+      "url": "https://he.wikipedia.org/wiki/%D7%9B%D7%93%D7%95%D7%A8%D7%A1%D7%9C",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "ויקיפדיה",
+      "title": "אגרוף (ספורט)",
+      "url": "https://he.wikipedia.org/wiki/%D7%90%D7%92%D7%A8%D7%95%D7%A3_(%D7%A1%D7%A4%D7%95%D7%A8%D7%98)",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "ויקיפדיה",
+      "title": "קוליבריים",
+      "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%95%D7%9C%D7%99%D7%91%D7%A8%D7%99%D7%99%D7%9D",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b65ba5f792abbcb9272e8992.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "ויקיפדיה",
+      "title": "סקוויה נאה",
+      "url": "https://he.wikipedia.org/wiki/%D7%A1%D7%A7%D7%95%D7%95%D7%99%D7%94_%D7%A0%D7%90%D7%94",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e092abe4e87598608497a027.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "ויקיפדיה",
+      "title": "נמר השלג",
+      "url": "https://he.wikipedia.org/wiki/%D7%A0%D7%9E%D7%A8_%D7%94%D7%A9%D7%9C%D7%92",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "ויקיפדיה",
+      "title": "דוב קוטב",
+      "url": "https://he.wikipedia.org/wiki/%D7%93%D7%95%D7%91_%D7%A7%D7%95%D7%98%D7%91",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "ויקיפדיה",
+      "title": "לווייתן כחול",
+      "url": "https://he.wikipedia.org/wiki/%D7%9C%D7%95%D7%95%D7%99%D7%99%D7%AA%D7%9F_%D7%9B%D7%97%D7%95%D7%9C",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "ויקיפדיה",
+      "title": "פיל",
+      "url": "https://he.wikipedia.org/wiki/%D7%A4%D7%99%D7%9C",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "ויקיפדיה",
+      "title": "ג'ירף",
+      "url": "https://he.wikipedia.org/wiki/%D7%92%27%D7%99%D7%A8%D7%A3",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "ויקיפדיה",
+      "title": "טיגריס",
+      "url": "https://he.wikipedia.org/wiki/%D7%98%D7%99%D7%92%D7%A8%D7%99%D7%A1",
+      "publishedAt": null
+    }
+  ]
+}

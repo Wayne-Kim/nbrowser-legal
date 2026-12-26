@@ -1,0 +1,639 @@
+{
+  "version": 1,
+  "language": "et",
+  "updatedAt": "2026-12-26T10:30:59Z",
+  "items": [
+    {
+      "topic": "technology",
+      "source": "Vikipeedia",
+      "title": "Jalgratas",
+      "url": "https://et.wikipedia.org/wiki/Jalgratas",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "7151cd6631e8a3efee8ac428.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Vikipeedia",
+      "title": "Päikeseelement",
+      "url": "https://et.wikipedia.org/wiki/P%C3%A4ikeseelement",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "90faf040f702691ca94afc4a.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Vikipeedia",
+      "title": "Raudteetransport",
+      "url": "https://et.wikipedia.org/wiki/Raudteetransport",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Vikipeedia",
+      "title": "Nutitelefon",
+      "url": "https://et.wikipedia.org/wiki/Nutitelefon",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Vikipeedia",
+      "title": "Internet",
+      "url": "https://et.wikipedia.org/wiki/Internet",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Vikipeedia",
+      "title": "Elektrimootor",
+      "url": "https://et.wikipedia.org/wiki/Elektrimootor",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Vikipeedia",
+      "title": "Telefon",
+      "url": "https://et.wikipedia.org/wiki/Telefon",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Vikipeedia",
+      "title": "Teleskoop",
+      "url": "https://et.wikipedia.org/wiki/Teleskoop",
+      "publishedAt": null
+    },
+    {
+      "topic": "science",
+      "source": "Vikipeedia",
+      "title": "Jupiter",
+      "url": "https://et.wikipedia.org/wiki/Jupiter",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "818a3e5d34b5ff952e721abf.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Vikipeedia",
+      "title": "Kuu",
+      "url": "https://et.wikipedia.org/wiki/Kuu",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ed92f5e37e2cff26fd156864.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Vikipeedia",
+      "title": "Saturn",
+      "url": "https://et.wikipedia.org/wiki/Saturn",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3ebdbf512dd5dcf18a188b95.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Vikipeedia",
+      "title": "Marss",
+      "url": "https://et.wikipedia.org/wiki/Marss",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "80e92e5998abb0492c96cd81.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Vikipeedia",
+      "title": "Galaktika",
+      "url": "https://et.wikipedia.org/wiki/Galaktika",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "060408907cbbf39021da20f0.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Vikipeedia",
+      "title": "Linnutee",
+      "url": "https://et.wikipedia.org/wiki/Linnutee",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "695d294c9fad5d8e9d3b2b67.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Vikipeedia",
+      "title": "Gravitatsioon",
+      "url": "https://et.wikipedia.org/wiki/Gravitatsioon",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "4a7d74c6991ab7b6ce297da7.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Vikipeedia",
+      "title": "Päike",
+      "url": "https://et.wikipedia.org/wiki/P%C3%A4ike",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "7154c2ff51d70f6a1168ab5a.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Vikipeedia",
+      "title": "Male",
+      "url": "https://et.wikipedia.org/wiki/Male",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3766bc89a3b5cae50e80a18d.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Vikipeedia",
+      "title": "Rubiku kuubik",
+      "url": "https://et.wikipedia.org/wiki/Rubiku_kuubik",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Vikipeedia",
+      "title": "Lauamäng",
+      "url": "https://et.wikipedia.org/wiki/Lauam%C3%A4ng",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Vikipeedia",
+      "title": "Täring",
+      "url": "https://et.wikipedia.org/wiki/T%C3%A4ring",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Vikipeedia",
+      "title": "Go",
+      "url": "https://et.wikipedia.org/wiki/Go",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Vikipeedia",
+      "title": "Mänguasi",
+      "url": "https://et.wikipedia.org/wiki/M%C3%A4nguasi",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Vikipeedia",
+      "title": "Mängukaardid",
+      "url": "https://et.wikipedia.org/wiki/M%C3%A4ngukaardid",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Vikipeedia",
+      "title": "Mäng",
+      "url": "https://et.wikipedia.org/wiki/M%C3%A4ng",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "Vikipeedia",
+      "title": "Pariis",
+      "url": "https://et.wikipedia.org/wiki/Pariis",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c512991519ce5834e7be6dbc.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Vikipeedia",
+      "title": "Džomolungma",
+      "url": "https://et.wikipedia.org/wiki/D%C5%BEomolungma",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "24e136b6ce1e462922ac2a8f.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Vikipeedia",
+      "title": "Fuji",
+      "url": "https://et.wikipedia.org/wiki/Fuji",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "022a49a616fc35770f2c773b.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Vikipeedia",
+      "title": "Machu Picchu",
+      "url": "https://et.wikipedia.org/wiki/Machu_Picchu",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ad97ad465ea73cc18d101e60.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Vikipeedia",
+      "title": "Suur kanjon",
+      "url": "https://et.wikipedia.org/wiki/Suur_kanjon",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "0eb5d1fd569d547d6181f77d.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Vikipeedia",
+      "title": "Himaalaja",
+      "url": "https://et.wikipedia.org/wiki/Himaalaja",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "Vikipeedia",
+      "title": "Suur Hiina müür",
+      "url": "https://et.wikipedia.org/wiki/Suur_Hiina_m%C3%BC%C3%BCr",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "Vikipeedia",
+      "title": "İstanbul",
+      "url": "https://et.wikipedia.org/wiki/%C4%B0stanbul",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "Vikipeedia",
+      "title": "Kohv",
+      "url": "https://et.wikipedia.org/wiki/Kohv",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b8ac11f2452db8dc50348010.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Vikipeedia",
+      "title": "Kimchi",
+      "url": "https://et.wikipedia.org/wiki/Kimchi",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "622a7dd54c118b126fcaaeda.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Vikipeedia",
+      "title": "Supp",
+      "url": "https://et.wikipedia.org/wiki/Supp",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "73a1260eb93383193f279499.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Vikipeedia",
+      "title": "Suši",
+      "url": "https://et.wikipedia.org/wiki/Su%C5%A1i",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "bf2a5f3d653aaf809101e2dd.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Vikipeedia",
+      "title": "Mesi",
+      "url": "https://et.wikipedia.org/wiki/Mesi",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "Vikipeedia",
+      "title": "Šokolaad",
+      "url": "https://et.wikipedia.org/wiki/%C5%A0okolaad",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "Vikipeedia",
+      "title": "Tee (jook)",
+      "url": "https://et.wikipedia.org/wiki/Tee_(jook)",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "Vikipeedia",
+      "title": "Riis (toiduaine)",
+      "url": "https://et.wikipedia.org/wiki/Riis_(toiduaine)",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Vikipeedia",
+      "title": "Viiul",
+      "url": "https://et.wikipedia.org/wiki/Viiul",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "aab79c58044f92faf19a6e26.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Vikipeedia",
+      "title": "Klaver",
+      "url": "https://et.wikipedia.org/wiki/Klaver",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "5c2d11b9264bd31a2d78a429.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Vikipeedia",
+      "title": "Muusika",
+      "url": "https://et.wikipedia.org/wiki/Muusika",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Vikipeedia",
+      "title": "Kunst",
+      "url": "https://et.wikipedia.org/wiki/Kunst",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Vikipeedia",
+      "title": "Ooper",
+      "url": "https://et.wikipedia.org/wiki/Ooper",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Vikipeedia",
+      "title": "Muuseum",
+      "url": "https://et.wikipedia.org/wiki/Muuseum",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Vikipeedia",
+      "title": "Kitarr",
+      "url": "https://et.wikipedia.org/wiki/Kitarr",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Vikipeedia",
+      "title": "Kalligraafia",
+      "url": "https://et.wikipedia.org/wiki/Kalligraafia",
+      "publishedAt": null
+    },
+    {
+      "topic": "books",
+      "source": "Vikipeedia",
+      "title": "Odüsseia",
+      "url": "https://et.wikipedia.org/wiki/Od%C3%BCsseia",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "18ac4b9bcd4faf0ced0b13c0.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Vikipeedia",
+      "title": "Don Quijote",
+      "url": "https://et.wikipedia.org/wiki/Don_Quijote",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "9d52096943433641f4ba528c.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Vikipeedia",
+      "title": "Kirjandus",
+      "url": "https://et.wikipedia.org/wiki/Kirjandus",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c17e0322948d32aa6e4cce05.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Vikipeedia",
+      "title": "Hamlet",
+      "url": "https://et.wikipedia.org/wiki/Hamlet",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "65e1dfcff3d62819487a13e5.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Vikipeedia",
+      "title": "Uhkus ja eelarvamus",
+      "url": "https://et.wikipedia.org/wiki/Uhkus_ja_eelarvamus",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f4bfb2c62e25b37945a62188.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Vikipeedia",
+      "title": "Mahābhārata",
+      "url": "https://et.wikipedia.org/wiki/Mah%C4%81bh%C4%81rata",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f73a243293d9dd25ae33bd76.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Vikipeedia",
+      "title": "Väike prints",
+      "url": "https://et.wikipedia.org/wiki/V%C3%A4ike_prints",
+      "publishedAt": null
+    },
+    {
+      "topic": "books",
+      "source": "Vikipeedia",
+      "title": "Entsüklopeedia",
+      "url": "https://et.wikipedia.org/wiki/Ents%C3%BCklopeedia",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Vikipeedia",
+      "title": "Võrkpall",
+      "url": "https://et.wikipedia.org/wiki/V%C3%B5rkpall",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "2dccf4d1611166056812e0fe.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Vikipeedia",
+      "title": "Pesapall",
+      "url": "https://et.wikipedia.org/wiki/Pesapall",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c046c43723cab94c596987d3.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Vikipeedia",
+      "title": "Nüüdisaegsed olümpiamängud",
+      "url": "https://et.wikipedia.org/wiki/N%C3%BC%C3%BCdisaegsed_ol%C3%BCmpiam%C3%A4ngud",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Vikipeedia",
+      "title": "Kriket",
+      "url": "https://et.wikipedia.org/wiki/Kriket",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Vikipeedia",
+      "title": "Korvpall",
+      "url": "https://et.wikipedia.org/wiki/Korvpall",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Vikipeedia",
+      "title": "Jalgpall",
+      "url": "https://et.wikipedia.org/wiki/Jalgpall",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Vikipeedia",
+      "title": "Poks",
+      "url": "https://et.wikipedia.org/wiki/Poks",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Vikipeedia",
+      "title": "Sulgpall",
+      "url": "https://et.wikipedia.org/wiki/Sulgpall",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Vikipeedia",
+      "title": "Jääkaru",
+      "url": "https://et.wikipedia.org/wiki/J%C3%A4%C3%A4karu",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "cb64493949b82a7a3138a5ee.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Vikipeedia",
+      "title": "Tiiger",
+      "url": "https://et.wikipedia.org/wiki/Tiiger",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "4811d994424fd63fb2c6ab0c.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Vikipeedia",
+      "title": "Kaelkirjak",
+      "url": "https://et.wikipedia.org/wiki/Kaelkirjak",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Vikipeedia",
+      "title": "Vihmamets",
+      "url": "https://et.wikipedia.org/wiki/Vihmamets",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Vikipeedia",
+      "title": "Käpalised",
+      "url": "https://et.wikipedia.org/wiki/K%C3%A4palised",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Vikipeedia",
+      "title": "Hiidpanda",
+      "url": "https://et.wikipedia.org/wiki/Hiidpanda",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Vikipeedia",
+      "title": "Päevaliblikad",
+      "url": "https://et.wikipedia.org/wiki/P%C3%A4evaliblikad",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Vikipeedia",
+      "title": "Lumeleopard",
+      "url": "https://et.wikipedia.org/wiki/Lumeleopard",
+      "publishedAt": null
+    }
+  ]
+}

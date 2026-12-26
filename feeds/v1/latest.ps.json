@@ -1,0 +1,567 @@
+{
+  "version": 1,
+  "language": "ps",
+  "updatedAt": "2026-12-26T10:30:59Z",
+  "items": [
+    {
+      "topic": "technology",
+      "source": "ويکيپېډيا",
+      "title": "د چاپ ماشین",
+      "url": "https://ps.wikipedia.org/wiki/%D8%AF_%DA%86%D8%A7%D9%BE_%D9%85%D8%A7%D8%B4%DB%8C%D9%86",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "dd057435df59833391b39821.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "ويکيپېډيا",
+      "title": "کمپیوټر",
+      "url": "https://ps.wikipedia.org/wiki/%DA%A9%D9%85%D9%BE%DB%8C%D9%88%D9%BC%D8%B1",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c21d6aca97f74ff632ae9eee.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "ويکيپېډيا",
+      "title": "کیمره",
+      "url": "https://ps.wikipedia.org/wiki/%DA%A9%DB%8C%D9%85%D8%B1%D9%87",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "62b818e752f60863cd8d0892.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "ويکيپېډيا",
+      "title": "غږلېږدی",
+      "url": "https://ps.wikipedia.org/wiki/%D8%BA%DA%96%D9%84%DB%90%DA%96%D8%AF%DB%8C",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ac234af1aa4950890b6b712d.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "ويکيپېډيا",
+      "title": "انټرنېټ",
+      "url": "https://ps.wikipedia.org/wiki/%D8%A7%D9%86%D9%BC%D8%B1%D9%86%DB%90%D9%BC",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "ويکيپېډيا",
+      "title": "روباټ",
+      "url": "https://ps.wikipedia.org/wiki/%D8%B1%D9%88%D8%A8%D8%A7%D9%BC",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "ويکيپېډيا",
+      "title": "الکتریکي موتور",
+      "url": "https://ps.wikipedia.org/wiki/%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%DB%8C%DA%A9%D9%8A_%D9%85%D9%88%D8%AA%D9%88%D8%B1",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "ويکيپېډيا",
+      "title": "د اوسپنې پټلۍ لېږد رالېږد",
+      "url": "https://ps.wikipedia.org/wiki/%D8%AF_%D8%A7%D9%88%D8%B3%D9%BE%D9%86%DB%90_%D9%BE%D9%BC%D9%84%DB%8D_%D9%84%DB%90%DA%96%D8%AF_%D8%B1%D8%A7%D9%84%DB%90%DA%96%D8%AF",
+      "publishedAt": null
+    },
+    {
+      "topic": "science",
+      "source": "ويکيپېډيا",
+      "title": "د شیدو لار",
+      "url": "https://ps.wikipedia.org/wiki/%D8%AF_%D8%B4%DB%8C%D8%AF%D9%88_%D9%84%D8%A7%D8%B1",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "695d294c9fad5d8e9d3b2b67.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "ويکيپېډيا",
+      "title": "د جاذبې قوه",
+      "url": "https://ps.wikipedia.org/wiki/%D8%AF_%D8%AC%D8%A7%D8%B0%D8%A8%DB%90_%D9%82%D9%88%D9%87",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "39d51bfef853df0422916b4f.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "ويکيپېډيا",
+      "title": "مريخ",
+      "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%B1%D9%8A%D8%AE",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "80e92e5998abb0492c96cd81.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "ويکيپېډيا",
+      "title": "زحل",
+      "url": "https://ps.wikipedia.org/wiki/%D8%B2%D8%AD%D9%84",
+      "publishedAt": null
+    },
+    {
+      "topic": "science",
+      "source": "ويکيپېډيا",
+      "title": "لمر څرک (قطبي شفق/سپيده چاودې)",
+      "url": "https://ps.wikipedia.org/wiki/%D9%84%D9%85%D8%B1_%DA%85%D8%B1%DA%A9_(%D9%82%D8%B7%D8%A8%D9%8A_%D8%B4%D9%81%D9%82%2F%D8%B3%D9%BE%D9%8A%D8%AF%D9%87_%DA%86%D8%A7%D9%88%D8%AF%DB%90)",
+      "publishedAt": null
+    },
+    {
+      "topic": "science",
+      "source": "ويکيپېډيا",
+      "title": "ستوری",
+      "url": "https://ps.wikipedia.org/wiki/%D8%B3%D8%AA%D9%88%D8%B1%DB%8C",
+      "publishedAt": null
+    },
+    {
+      "topic": "science",
+      "source": "ويکيپېډيا",
+      "title": "لکۍ لرونکی ستوری",
+      "url": "https://ps.wikipedia.org/wiki/%D9%84%DA%A9%DB%8D_%D9%84%D8%B1%D9%88%D9%86%DA%A9%DB%8C_%D8%B3%D8%AA%D9%88%D8%B1%DB%8C",
+      "publishedAt": null
+    },
+    {
+      "topic": "science",
+      "source": "ويکيپېډيا",
+      "title": "بړبوکۍ",
+      "url": "https://ps.wikipedia.org/wiki/%D8%A8%DA%93%D8%A8%D9%88%DA%A9%DB%8D",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "ويکيپېډيا",
+      "title": "لوبه",
+      "url": "https://ps.wikipedia.org/wiki/%D9%84%D9%88%D8%A8%D9%87",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "ويکيپېډيا",
+      "title": "باديوه",
+      "url": "https://ps.wikipedia.org/wiki/%D8%A8%D8%A7%D8%AF%D9%8A%D9%88%D9%87",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "ويکيپېډيا",
+      "title": "سترنج",
+      "url": "https://ps.wikipedia.org/wiki/%D8%B3%D8%AA%D8%B1%D9%86%D8%AC",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "ويکيپېډيا",
+      "title": "قمار",
+      "url": "https://ps.wikipedia.org/wiki/%D9%82%D9%85%D8%A7%D8%B1",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "ويکيپېډيا",
+      "title": "د جیزه د اهرامونو ټولګه",
+      "url": "https://ps.wikipedia.org/wiki/%D8%AF_%D8%AC%DB%8C%D8%B2%D9%87_%D8%AF_%D8%A7%D9%87%D8%B1%D8%A7%D9%85%D9%88%D9%86%D9%88_%D9%BC%D9%88%D9%84%DA%AB%D9%87",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c8cb65840567c918c091dfde.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "ويکيپېډيا",
+      "title": "ماچو پيچو",
+      "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%A7%DA%86%D9%88_%D9%BE%D9%8A%DA%86%D9%88",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "28cf4287cc305f0e923baa4d.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "ويکيپېډيا",
+      "title": "د چین لوی دیوال",
+      "url": "https://ps.wikipedia.org/wiki/%D8%AF_%DA%86%DB%8C%D9%86_%D9%84%D9%88%DB%8C_%D8%AF%DB%8C%D9%88%D8%A7%D9%84",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "1b028f679ba90a7db9ddef8a.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "ويکيپېډيا",
+      "title": "ایفل ټاور",
+      "url": "https://ps.wikipedia.org/wiki/%D8%A7%DB%8C%D9%81%D9%84_%D9%BC%D8%A7%D9%88%D8%B1",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e0d42602da34ded22050b3f9.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "ويکيپېډيا",
+      "title": "تاج محل",
+      "url": "https://ps.wikipedia.org/wiki/%D8%AA%D8%A7%D8%AC_%D9%85%D8%AD%D9%84",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "2ab7360ee55ac05402063431.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "ويکيپېډيا",
+      "title": "استنبول",
+      "url": "https://ps.wikipedia.org/wiki/%D8%A7%D8%B3%D8%AA%D9%86%D8%A8%D9%88%D9%84",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "ويکيپېډيا",
+      "title": "د ایوریسټ غـر",
+      "url": "https://ps.wikipedia.org/wiki/%D8%AF_%D8%A7%DB%8C%D9%88%D8%B1%DB%8C%D8%B3%D9%BC_%D8%BA%D9%80%D8%B1",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "ويکيپېډيا",
+      "title": "وېنيس",
+      "url": "https://ps.wikipedia.org/wiki/%D9%88%DB%90%D9%86%D9%8A%D8%B3",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "ويکيپېډيا",
+      "title": "شات",
+      "url": "https://ps.wikipedia.org/wiki/%D8%B4%D8%A7%D8%AA",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "644ee54d9c226a6fb71ab85e.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "ويکيپېډيا",
+      "title": "قهوه",
+      "url": "https://ps.wikipedia.org/wiki/%D9%82%D9%87%D9%88%D9%87",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b8ac11f2452db8dc50348010.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "ويکيپېډيا",
+      "title": "چای",
+      "url": "https://ps.wikipedia.org/wiki/%DA%86%D8%A7%DB%8C",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "89fc1ec06e932c4e3e098366.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "ويکيپېډيا",
+      "title": "ډوډۍ",
+      "url": "https://ps.wikipedia.org/wiki/%DA%89%D9%88%DA%89%DB%8D",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "ويکيپېډيا",
+      "title": "کري (قورمه)",
+      "url": "https://ps.wikipedia.org/wiki/%DA%A9%D8%B1%D9%8A_(%D9%82%D9%88%D8%B1%D9%85%D9%87)",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "ويکيپېډيا",
+      "title": "مستې",
+      "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%B3%D8%AA%DB%90",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "ويکيپېډيا",
+      "title": "پيزا",
+      "url": "https://ps.wikipedia.org/wiki/%D9%BE%D9%8A%D8%B2%D8%A7",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "ويکيپېډيا",
+      "title": "نندارغالی",
+      "url": "https://ps.wikipedia.org/wiki/%D9%86%D9%86%D8%AF%D8%A7%D8%B1%D8%BA%D8%A7%D9%84%DB%8C",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "baf1fdabb389550a20a57e0f.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "ويکيپېډيا",
+      "title": "هنرونه",
+      "url": "https://ps.wikipedia.org/wiki/%D9%87%D9%86%D8%B1%D9%88%D9%86%D9%87",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "156db340bce6a220d7131fb4.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "ويکيپېډيا",
+      "title": "د خطاطۍ هنر",
+      "url": "https://ps.wikipedia.org/wiki/%D8%AF_%D8%AE%D8%B7%D8%A7%D8%B7%DB%8D_%D9%87%D9%86%D8%B1",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a5c66f7c699eb2b3b8715511.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "ويکيپېډيا",
+      "title": "اوپرا",
+      "url": "https://ps.wikipedia.org/wiki/%D8%A7%D9%88%D9%BE%D8%B1%D8%A7",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c75b782a7aac4f0bc920a390.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "ويکيپېډيا",
+      "title": "دېوالي (هندي اختر)",
+      "url": "https://ps.wikipedia.org/wiki/%D8%AF%DB%90%D9%88%D8%A7%D9%84%D9%8A_(%D9%87%D9%86%D8%AF%D9%8A_%D8%A7%D8%AE%D8%AA%D8%B1)",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "ويکيپېډيا",
+      "title": "سندارا",
+      "url": "https://ps.wikipedia.org/wiki/%D8%B3%D9%86%D8%AF%D8%A7%D8%B1%D8%A7",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "ويکيپېډيا",
+      "title": "هنر",
+      "url": "https://ps.wikipedia.org/wiki/%D9%87%D9%86%D8%B1",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "ويکيپېډيا",
+      "title": "هڅوب",
+      "url": "https://ps.wikipedia.org/wiki/%D9%87%DA%85%D9%88%D8%A8",
+      "publishedAt": null
+    },
+    {
+      "topic": "books",
+      "source": "ويکيپېډيا",
+      "title": "وېليم شېکسپيير",
+      "url": "https://ps.wikipedia.org/wiki/%D9%88%DB%90%D9%84%D9%8A%D9%85_%D8%B4%DB%90%DA%A9%D8%B3%D9%BE%D9%8A%D9%8A%D8%B1",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b41735d1ca926490b74dd882.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "ويکيپېډيا",
+      "title": "مها بهارت",
+      "url": "https://ps.wikipedia.org/wiki/%D9%85%D9%87%D8%A7_%D8%A8%D9%87%D8%A7%D8%B1%D8%AA",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f73a243293d9dd25ae33bd76.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "ويکيپېډيا",
+      "title": "رامايڼ",
+      "url": "https://ps.wikipedia.org/wiki/%D8%B1%D8%A7%D9%85%D8%A7%D9%8A%DA%BC",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3ddd97550b765b2938fae23e.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "ويکيپېډيا",
+      "title": "یو زر او یوه شپه",
+      "url": "https://ps.wikipedia.org/wiki/%DB%8C%D9%88_%D8%B2%D8%B1_%D8%A7%D9%88_%DB%8C%D9%88%D9%87_%D8%B4%D9%BE%D9%87",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "74df054fc50bb5f853966cda.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "ويکيپېډيا",
+      "title": "ادبپوهنه",
+      "url": "https://ps.wikipedia.org/wiki/%D8%A7%D8%AF%D8%A8%D9%BE%D9%88%D9%87%D9%86%D9%87",
+      "publishedAt": null
+    },
+    {
+      "topic": "books",
+      "source": "ويکيپېډيا",
+      "title": "شعر",
+      "url": "https://ps.wikipedia.org/wiki/%D8%B4%D8%B9%D8%B1",
+      "publishedAt": null
+    },
+    {
+      "topic": "books",
+      "source": "ويکيپېډيا",
+      "title": "كوچنى شاهزاده",
+      "url": "https://ps.wikipedia.org/wiki/%D9%83%D9%88%DA%86%D9%86%D9%89_%D8%B4%D8%A7%D9%87%D8%B2%D8%A7%D8%AF%D9%87",
+      "publishedAt": null
+    },
+    {
+      "topic": "books",
+      "source": "ويکيپېډيا",
+      "title": "د لغتونو ټولګه (قاموس)",
+      "url": "https://ps.wikipedia.org/wiki/%D8%AF_%D9%84%D8%BA%D8%AA%D9%88%D9%86%D9%88_%D9%BC%D9%88%D9%84%DA%AB%D9%87_(%D9%82%D8%A7%D9%85%D9%88%D8%B3)",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "ويکيپېډيا",
+      "title": "کريکټ",
+      "url": "https://ps.wikipedia.org/wiki/%DA%A9%D8%B1%D9%8A%DA%A9%D9%BC",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ec4f57a67c4bb992057fe4b8.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "ويکيپېډيا",
+      "title": "باسکېټبال",
+      "url": "https://ps.wikipedia.org/wiki/%D8%A8%D8%A7%D8%B3%DA%A9%DB%90%D9%BC%D8%A8%D8%A7%D9%84",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "ويکيپېډيا",
+      "title": "بډمنټن",
+      "url": "https://ps.wikipedia.org/wiki/%D8%A8%DA%89%D9%85%D9%86%D9%BC%D9%86",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "ويکيپېډيا",
+      "title": "واليبال",
+      "url": "https://ps.wikipedia.org/wiki/%D9%88%D8%A7%D9%84%D9%8A%D8%A8%D8%A7%D9%84",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "6129a2d4ea608f9123c22314.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "ويکيپېډيا",
+      "title": "فوټبال",
+      "url": "https://ps.wikipedia.org/wiki/%D9%81%D9%88%D9%BC%D8%A8%D8%A7%D9%84",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "ويکيپېډيا",
+      "title": "پیل",
+      "url": "https://ps.wikipedia.org/wiki/%D9%BE%DB%8C%D9%84",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "9971150a608663fd95dc3516.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "ويکيپېډيا",
+      "title": "نیلي نهنگ",
+      "url": "https://ps.wikipedia.org/wiki/%D9%86%DB%8C%D9%84%D9%8A_%D9%86%D9%87%D9%86%DA%AF",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c7bed6eb88a2adbab662791a.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "ويکيپېډيا",
+      "title": "لوی پانډا",
+      "url": "https://ps.wikipedia.org/wiki/%D9%84%D9%88%DB%8C_%D9%BE%D8%A7%D9%86%DA%89%D8%A7",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f925448a5bfce7c71a5b1a93.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "ويکيپېډيا",
+      "title": "مرجاني ډبرې",
+      "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%B1%D8%AC%D8%A7%D9%86%D9%8A_%DA%89%D8%A8%D8%B1%DB%90",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "ويکيپېډيا",
+      "title": "ورښتي ځنګل",
+      "url": "https://ps.wikipedia.org/wiki/%D9%88%D8%B1%DA%9A%D8%AA%D9%8A_%DA%81%D9%86%DA%AB%D9%84",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "ويکيپېډيا",
+      "title": "قطبي اېږ",
+      "url": "https://ps.wikipedia.org/wiki/%D9%82%D8%B7%D8%A8%D9%8A_%D8%A7%DB%90%DA%96",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "ويکيپېډيا",
+      "title": "شکرخوره",
+      "url": "https://ps.wikipedia.org/wiki/%D8%B4%DA%A9%D8%B1%D8%AE%D9%88%D8%B1%D9%87",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "ويکيپېډيا",
+      "title": "زرافه",
+      "url": "https://ps.wikipedia.org/wiki/%D8%B2%D8%B1%D8%A7%D9%81%D9%87",
+      "publishedAt": null
+    }
+  ]
+}

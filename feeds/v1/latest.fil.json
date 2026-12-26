@@ -1,0 +1,687 @@
+{
+  "version": 1,
+  "language": "fil",
+  "updatedAt": "2026-12-26T10:30:59Z",
+  "items": [
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Mikroskopyo",
+      "url": "https://tl.wikipedia.org/wiki/Mikroskopyo",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "4819aa2a63f75bc6e86c193a.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Solar cell",
+      "url": "https://tl.wikipedia.org/wiki/Solar_cell",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "90faf040f702691ca94afc4a.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Biyaheng daang-bakal",
+      "url": "https://tl.wikipedia.org/wiki/Biyaheng_daang-bakal",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "9cdb5b9003eb15691cd5f5fe.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Kompyuter",
+      "url": "https://tl.wikipedia.org/wiki/Kompyuter",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Internet",
+      "url": "https://tl.wikipedia.org/wiki/Internet",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Robot",
+      "url": "https://tl.wikipedia.org/wiki/Robot",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Teleskopyo",
+      "url": "https://tl.wikipedia.org/wiki/Teleskopyo",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Matalinong telepono",
+      "url": "https://tl.wikipedia.org/wiki/Matalinong_telepono",
+      "publishedAt": null
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Marte",
+      "url": "https://tl.wikipedia.org/wiki/Marte",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f8eab215aac4a69cefae567c.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Ariwanas",
+      "url": "https://tl.wikipedia.org/wiki/Ariwanas",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "695d294c9fad5d8e9d3b2b67.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Galaksiya",
+      "url": "https://tl.wikipedia.org/wiki/Galaksiya",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "7d165af75033ed57ce63d721.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Saturno (planeta)",
+      "url": "https://tl.wikipedia.org/wiki/Saturno_(planeta)",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3ebdbf512dd5dcf18a188b95.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Daigdig",
+      "url": "https://tl.wikipedia.org/wiki/Daigdig",
+      "publishedAt": null
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Sistemang Solar",
+      "url": "https://tl.wikipedia.org/wiki/Sistemang_Solar",
+      "publishedAt": null
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Hupiter (planeta)",
+      "url": "https://tl.wikipedia.org/wiki/Hupiter_(planeta)",
+      "publishedAt": null
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Grabedad",
+      "url": "https://tl.wikipedia.org/wiki/Grabedad",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Go (laro)",
+      "url": "https://tl.wikipedia.org/wiki/Go_(laro)",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "0b97ea2df107c95d3de0d332.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Saranggola",
+      "url": "https://tl.wikipedia.org/wiki/Saranggola",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "d4fe5cf21680d02cc07f4309.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Madyong",
+      "url": "https://tl.wikipedia.org/wiki/Madyong",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "14ab2d25daf2d023f2719ad0.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Bakgamon",
+      "url": "https://tl.wikipedia.org/wiki/Bakgamon",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "6c20d18f05895c2cd886e290.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Betu-beto",
+      "url": "https://tl.wikipedia.org/wiki/Betu-beto",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "947bbe6a019b105e24a5daae.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Palaisipan",
+      "url": "https://tl.wikipedia.org/wiki/Palaisipan",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "71d11001b8900913bd40a5dd.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Ahedres",
+      "url": "https://tl.wikipedia.org/wiki/Ahedres",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Kubo ni Rubik",
+      "url": "https://tl.wikipedia.org/wiki/Kubo_ni_Rubik",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Bundok Fuji",
+      "url": "https://tl.wikipedia.org/wiki/Bundok_Fuji",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "022a49a616fc35770f2c773b.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Bundok Everest",
+      "url": "https://tl.wikipedia.org/wiki/Bundok_Everest",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a3dc31b9941354bd53d60175.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Machu Picchu",
+      "url": "https://tl.wikipedia.org/wiki/Machu_Picchu",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ad97ad465ea73cc18d101e60.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Himalaya",
+      "url": "https://tl.wikipedia.org/wiki/Himalaya",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "abf8e94495c86a711e154ce9.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Toreng Eiffel",
+      "url": "https://tl.wikipedia.org/wiki/Toreng_Eiffel",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Paris",
+      "url": "https://tl.wikipedia.org/wiki/Paris",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Istanbul",
+      "url": "https://tl.wikipedia.org/wiki/Istanbul",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Mahabang Muog ng Tsina",
+      "url": "https://tl.wikipedia.org/wiki/Mahabang_Muog_ng_Tsina",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Pasta",
+      "url": "https://tl.wikipedia.org/wiki/Pasta",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a376a98082cb61064466cf49.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Sushi",
+      "url": "https://tl.wikipedia.org/wiki/Sushi",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a668210fed3e8dba1b69aa18.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Tsokolate",
+      "url": "https://tl.wikipedia.org/wiki/Tsokolate",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "6cf6ca60b45d5dfe5b076f68.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Tsaa",
+      "url": "https://tl.wikipedia.org/wiki/Tsaa",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "be29f9842e5ccb42c3bc474e.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Kari",
+      "url": "https://tl.wikipedia.org/wiki/Kari",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3b3c5ff450734dcceae8d6d2.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Pulot-pukyutan",
+      "url": "https://tl.wikipedia.org/wiki/Pulot-pukyutan",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "644ee54d9c226a6fb71ab85e.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Tinapay",
+      "url": "https://tl.wikipedia.org/wiki/Tinapay",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "62a0446ea87afe4a22be73d6.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Sabaw",
+      "url": "https://tl.wikipedia.org/wiki/Sabaw",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "58579ac2b6ead2117d6da010.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Piyano",
+      "url": "https://tl.wikipedia.org/wiki/Piyano",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "5c2d11b9264bd31a2d78a429.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Biyulin",
+      "url": "https://tl.wikipedia.org/wiki/Biyulin",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "aab79c58044f92faf19a6e26.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Arkitektura",
+      "url": "https://tl.wikipedia.org/wiki/Arkitektura",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Pagpapalayok",
+      "url": "https://tl.wikipedia.org/wiki/Pagpapalayok",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Kaligrapiya",
+      "url": "https://tl.wikipedia.org/wiki/Kaligrapiya",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Pinta",
+      "url": "https://tl.wikipedia.org/wiki/Pinta",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Sining",
+      "url": "https://tl.wikipedia.org/wiki/Sining",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Sayaw",
+      "url": "https://tl.wikipedia.org/wiki/Sayaw",
+      "publishedAt": null
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Aklat",
+      "url": "https://tl.wikipedia.org/wiki/Aklat",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b067c169ee7681cb17fb4d3f.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Panulaan",
+      "url": "https://tl.wikipedia.org/wiki/Panulaan",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b41735d1ca926490b74dd882.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "William Shakespeare",
+      "url": "https://tl.wikipedia.org/wiki/William_Shakespeare",
+      "publishedAt": null
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Ang mga Pakikipagsapalaran ni Tom Sawyer",
+      "url": "https://tl.wikipedia.org/wiki/Ang_mga_Pakikipagsapalaran_ni_Tom_Sawyer",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e19446970167d945e3aef1b2.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Kuwentong bibit",
+      "url": "https://tl.wikipedia.org/wiki/Kuwentong_bibit",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "56ff9e42d68304613753c1d0.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Odisea",
+      "url": "https://tl.wikipedia.org/wiki/Odisea",
+      "publishedAt": null
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Ang Munting Prinsipe",
+      "url": "https://tl.wikipedia.org/wiki/Ang_Munting_Prinsipe",
+      "publishedAt": null
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Mahabharata",
+      "url": "https://tl.wikipedia.org/wiki/Mahabharata",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Himnastika",
+      "url": "https://tl.wikipedia.org/wiki/Himnastika",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "42ffebbf6fc5a21facfeb701.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Badminton",
+      "url": "https://tl.wikipedia.org/wiki/Badminton",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "419c5f5fcf4c97db8902644b.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Tennis",
+      "url": "https://tl.wikipedia.org/wiki/Tennis",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "5b3f95ad0b464982160859bf.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Boksing",
+      "url": "https://tl.wikipedia.org/wiki/Boksing",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "abbae66ae414b62e9a37186d.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Kriket",
+      "url": "https://tl.wikipedia.org/wiki/Kriket",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "862914403f5159ffa7f10cd9.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Palarong Olimpiko",
+      "url": "https://tl.wikipedia.org/wiki/Palarong_Olimpiko",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Futbol",
+      "url": "https://tl.wikipedia.org/wiki/Futbol",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Pagtatakbo",
+      "url": "https://tl.wikipedia.org/wiki/Pagtatakbo",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Lumba-lumba",
+      "url": "https://tl.wikipedia.org/wiki/Lumba-lumba",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "2e381781c7a2642b2d83f2bb.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Elepante",
+      "url": "https://tl.wikipedia.org/wiki/Elepante",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "9971150a608663fd95dc3516.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Ursus maritimus",
+      "url": "https://tl.wikipedia.org/wiki/Ursus_maritimus",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e1b9a503a90c00f3dc19e01b.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Balaenoptera musculus",
+      "url": "https://tl.wikipedia.org/wiki/Balaenoptera_musculus",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c7bed6eb88a2adbab662791a.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Dapo",
+      "url": "https://tl.wikipedia.org/wiki/Dapo",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "97f5f21cfbc5faaebb1a3429.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Ailuropoda melanoleuca",
+      "url": "https://tl.wikipedia.org/wiki/Ailuropoda_melanoleuca",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "0f957005f792802b38638405.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Tigre",
+      "url": "https://tl.wikipedia.org/wiki/Tigre",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "4811d994424fd63fb2c6ab0c.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Paruparo",
+      "url": "https://tl.wikipedia.org/wiki/Paruparo",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e34bd111421d81a48b4350b4.jpg"
+      }
+    }
+  ]
+}

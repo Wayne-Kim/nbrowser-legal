@@ -1,0 +1,623 @@
+{
+  "version": 1,
+  "language": "sw",
+  "updatedAt": "2026-12-26T10:30:59Z",
+  "items": [
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Simu",
+      "url": "https://sw.wikipedia.org/wiki/Simu",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ac234af1aa4950890b6b712d.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Intaneti",
+      "url": "https://sw.wikipedia.org/wiki/Intaneti",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Tarakilishi",
+      "url": "https://sw.wikipedia.org/wiki/Tarakilishi",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Roboti",
+      "url": "https://sw.wikipedia.org/wiki/Roboti",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Hadubini",
+      "url": "https://sw.wikipedia.org/wiki/Hadubini",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Simujanja",
+      "url": "https://sw.wikipedia.org/wiki/Simujanja",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Chomboanga",
+      "url": "https://sw.wikipedia.org/wiki/Chomboanga",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Kamera",
+      "url": "https://sw.wikipedia.org/wiki/Kamera",
+      "publishedAt": null
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Dunia",
+      "url": "https://sw.wikipedia.org/wiki/Dunia",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "15f3bfa58311aea6b0e74065.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Mirihi",
+      "url": "https://sw.wikipedia.org/wiki/Mirihi",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f8eab215aac4a69cefae567c.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Jua",
+      "url": "https://sw.wikipedia.org/wiki/Jua",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "6df1b991d17a09f3e37a92ff.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Mshtarii",
+      "url": "https://sw.wikipedia.org/wiki/Mshtarii",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "94faf0a4dad34ce375a7bfab.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Mfumo wa Jua",
+      "url": "https://sw.wikipedia.org/wiki/Mfumo_wa_Jua",
+      "publishedAt": null
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Njia Nyeupe",
+      "url": "https://sw.wikipedia.org/wiki/Njia_Nyeupe",
+      "publishedAt": null
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Nyota",
+      "url": "https://sw.wikipedia.org/wiki/Nyota",
+      "publishedAt": null
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Kupatwa kwa Jua",
+      "url": "https://sw.wikipedia.org/wiki/Kupatwa_kwa_Jua",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Sataranji",
+      "url": "https://sw.wikipedia.org/wiki/Sataranji",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3766bc89a3b5cae50e80a18d.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Mchezo",
+      "url": "https://sw.wikipedia.org/wiki/Mchezo",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ca88247c5eefa5a4c7062db2.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Backgammon",
+      "url": "https://sw.wikipedia.org/wiki/Backgammon",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Toi",
+      "url": "https://sw.wikipedia.org/wiki/Toi",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Go (mchezo)",
+      "url": "https://sw.wikipedia.org/wiki/Go_(mchezo)",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Dadu",
+      "url": "https://sw.wikipedia.org/wiki/Dadu",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Karata",
+      "url": "https://sw.wikipedia.org/wiki/Karata",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Mchezo wa video",
+      "url": "https://sw.wikipedia.org/wiki/Mchezo_wa_video",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Piramidi za Giza",
+      "url": "https://sw.wikipedia.org/wiki/Piramidi_za_Giza",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "95dacb4ac6aa93adafadc78c.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Istanbul",
+      "url": "https://sw.wikipedia.org/wiki/Istanbul",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f959f7eefb623d06d779377f.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Angkor Wat",
+      "url": "https://sw.wikipedia.org/wiki/Angkor_Wat",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e1d78b8461eb2790a65890b4.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Mlima Everest",
+      "url": "https://sw.wikipedia.org/wiki/Mlima_Everest",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a3dc31b9941354bd53d60175.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Himalaya",
+      "url": "https://sw.wikipedia.org/wiki/Himalaya",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "abf8e94495c86a711e154ce9.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Koloseo",
+      "url": "https://sw.wikipedia.org/wiki/Koloseo",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Venezia",
+      "url": "https://sw.wikipedia.org/wiki/Venezia",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Ukuta wa China",
+      "url": "https://sw.wikipedia.org/wiki/Ukuta_wa_China",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Kahawa",
+      "url": "https://sw.wikipedia.org/wiki/Kahawa",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b8ac11f2452db8dc50348010.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Chokoleti",
+      "url": "https://sw.wikipedia.org/wiki/Chokoleti",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "09c80ada6f20ae81dcb74e85.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Asali",
+      "url": "https://sw.wikipedia.org/wiki/Asali",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "644ee54d9c226a6fb71ab85e.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Mkate",
+      "url": "https://sw.wikipedia.org/wiki/Mkate",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Pizza",
+      "url": "https://sw.wikipedia.org/wiki/Pizza",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Chai",
+      "url": "https://sw.wikipedia.org/wiki/Chai",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Keki",
+      "url": "https://sw.wikipedia.org/wiki/Keki",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Pasta",
+      "url": "https://sw.wikipedia.org/wiki/Pasta",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Tamthilia",
+      "url": "https://sw.wikipedia.org/wiki/Tamthilia",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "baf1fdabb389550a20a57e0f.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Uchoraji",
+      "url": "https://sw.wikipedia.org/wiki/Uchoraji",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "156db340bce6a220d7131fb4.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Usanifu majengo",
+      "url": "https://sw.wikipedia.org/wiki/Usanifu_majengo",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Piano",
+      "url": "https://sw.wikipedia.org/wiki/Piano",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "5c2d11b9264bd31a2d78a429.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Jumba la Makumbusho",
+      "url": "https://sw.wikipedia.org/wiki/Jumba_la_Makumbusho",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "6a5b4abc728d826187b4d038.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Muziki",
+      "url": "https://sw.wikipedia.org/wiki/Muziki",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Fidla",
+      "url": "https://sw.wikipedia.org/wiki/Fidla",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Kaligrafia",
+      "url": "https://sw.wikipedia.org/wiki/Kaligrafia",
+      "publishedAt": null
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Mahabharata",
+      "url": "https://sw.wikipedia.org/wiki/Mahabharata",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f73a243293d9dd25ae33bd76.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Ushairi",
+      "url": "https://sw.wikipedia.org/wiki/Ushairi",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "eabb2dc4a3dbd8e07a54b40f.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "William Shakespeare",
+      "url": "https://sw.wikipedia.org/wiki/William_Shakespeare",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b41735d1ca926490b74dd882.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Ilias",
+      "url": "https://sw.wikipedia.org/wiki/Ilias",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "bb94ca0181517aad1315c84f.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Kamusi",
+      "url": "https://sw.wikipedia.org/wiki/Kamusi",
+      "publishedAt": null
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Fasihi",
+      "url": "https://sw.wikipedia.org/wiki/Fasihi",
+      "publishedAt": null
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Maktaba",
+      "url": "https://sw.wikipedia.org/wiki/Maktaba",
+      "publishedAt": null
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Alfu Lela U Lela",
+      "url": "https://sw.wikipedia.org/wiki/Alfu_Lela_U_Lela",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Mpira wa miguu",
+      "url": "https://sw.wikipedia.org/wiki/Mpira_wa_miguu",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Baseball",
+      "url": "https://sw.wikipedia.org/wiki/Baseball",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Kriketi",
+      "url": "https://sw.wikipedia.org/wiki/Kriketi",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Voliboli",
+      "url": "https://sw.wikipedia.org/wiki/Voliboli",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Tennis",
+      "url": "https://sw.wikipedia.org/wiki/Tennis",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Michezo ya Olimpiki",
+      "url": "https://sw.wikipedia.org/wiki/Michezo_ya_Olimpiki",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Mpira wa kikapu",
+      "url": "https://sw.wikipedia.org/wiki/Mpira_wa_kikapu",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Mchezo wa ngumi",
+      "url": "https://sw.wikipedia.org/wiki/Mchezo_wa_ngumi",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Ndovu",
+      "url": "https://sw.wikipedia.org/wiki/Ndovu",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "9971150a608663fd95dc3516.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Pomboo",
+      "url": "https://sw.wikipedia.org/wiki/Pomboo",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "2e381781c7a2642b2d83f2bb.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Chui milia",
+      "url": "https://sw.wikipedia.org/wiki/Chui_milia",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "38b5d82983fbe6ede074d747.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Panda Mkubwa",
+      "url": "https://sw.wikipedia.org/wiki/Panda_Mkubwa",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f925448a5bfce7c71a5b1a93.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Dubu barafu",
+      "url": "https://sw.wikipedia.org/wiki/Dubu_barafu",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "cb64493949b82a7a3138a5ee.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Twiga",
+      "url": "https://sw.wikipedia.org/wiki/Twiga",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Kipepeo",
+      "url": "https://sw.wikipedia.org/wiki/Kipepeo",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Kolibri",
+      "url": "https://sw.wikipedia.org/wiki/Kolibri",
+      "publishedAt": null
+    }
+  ]
+}

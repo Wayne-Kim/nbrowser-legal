@@ -1,0 +1,294 @@
+"""Language-specific sources. All story links lead to the original publication."""
+
+import json
+import re
+import sys
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
+from html import unescape
+from http.client import HTTPException
+from urllib.parse import parse_qsl, urlencode, urljoin, urlsplit, urlunsplit
+from urllib.request import Request, urlopen
+from xml.etree import ElementTree
+
+from bs4 import BeautifulSoup
+
+KOREA = timezone(timedelta(hours=9))
+MAX_RSS_BYTES = 2 * 1024 * 1024
+KASI = 'https://www.kasi.re.kr/kor/publication/post/newsMaterial'
+RECIPES = 'https://www.10000recipe.com/recipe/list.html?order=date'
+
+
+def source(topic, name, url, *story_hosts):
+    return topic, name, url, set(story_hosts or [urlsplit(url).hostname])
+
+
+# The host allowlist is scoped to each source. A translated headline is not a
+# translation of the linked page. Use the publisher's corresponding edition.
+CATALOGS = {
+    'ko': (
+        source('technology', '삼성전자 뉴스룸', 'https://news.samsung.com/kr/feed'),
+        source('technology', '토스 기술 블로그', 'https://toss.tech/rss.xml'),
+        source('technology', 'AI타임스', 'https://www.aitimes.com/rss/allArticle.xml'),
+        source('science', '한국천문연구원', KASI),
+        source('science', '대덕넷', 'https://www.hellodd.com/rss/allArticle.xml'),
+        source('games', '게임메카', 'https://www.gamemeca.com/rss.php'),
+        source('games', '플레이스테이션 블로그', 'https://blog.ko.playstation.com/feed/'),
+        source('travel', '트래비 국내여행', 'https://www.travie.com/rss/S1N6.xml'),
+        source('travel', '트래비 해외여행', 'https://www.travie.com/rss/ABROAD.xml'),
+        source('food', '만개의레시피', RECIPES),
+        source('culture', '연합뉴스', 'https://www.yna.co.kr/rss/culture.xml'),
+        source('books', '독서신문', 'https://www.readersnews.com/rss/S1N28.xml'),
+        source('sports', '연합뉴스', 'https://www.yna.co.kr/rss/sports.xml'),
+        source('nature', '녹색연합', 'https://www.greenkorea.org/feed/'),
+        source('nature', '그린피스', 'https://www.greenpeace.org/korea/feed/'),
+    ),
+    'en': (
+        source('technology', 'GitHub Changelog', 'https://github.blog/changelog/feed/',
+               'github.blog', 'blog.github.com'),
+        source('technology', 'Ars Technica', 'https://feeds.arstechnica.com/arstechnica/technology-lab',
+               'arstechnica.com'),
+        source('science', 'NASA', 'https://www.nasa.gov/news-release/feed/',
+               'www.nasa.gov', 'science.nasa.gov'),
+        source('science', 'ESA', 'https://www.esa.int/rssfeed/Our_Activities/Space_Science'),
+        source('science', 'Ars Technica', 'https://arstechnica.com/science/feed/'),
+        source('games', 'PlayStation.Blog', 'https://blog.playstation.com/feed/'),
+        source('games', 'Xbox Wire', 'https://news.xbox.com/en-us/feed/'),
+        source('travel', 'The Guardian', 'https://www.theguardian.com/travel/rss'),
+        source('food', 'Smitten Kitchen', 'https://smittenkitchen.com/feed/'),
+        source('food', 'Budget Bytes', 'https://www.budgetbytes.com/feed/'),
+        source('culture', 'The Guardian', 'https://www.theguardian.com/culture/rss'),
+        source('culture', 'Smithsonian Magazine', 'https://www.smithsonianmag.com/rss/arts-culture/'),
+        source('books', 'Literary Hub', 'https://lithub.com/feed/'),
+        source('books', 'The Guardian', 'https://www.theguardian.com/books/rss'),
+        source('sports', 'The Guardian', 'https://www.theguardian.com/sport/rss'),
+        source('sports', 'BBC Sport', 'https://feeds.bbci.co.uk/sport/rss.xml', 'www.bbc.co.uk', 'www.bbc.com'),
+        source('nature', 'Mongabay', 'https://news.mongabay.com/feed/'),
+    ),
+}
+
+
+# Add current reporting where a publication provides a topic-specific edition.
+# Timeless, verified readings remain available for every topic in these feeds.
+SUPPLEMENTS = {
+    'ja': (
+        source('technology', 'ギズモード・ジャパン', 'https://www.gizmodo.jp/index.xml'),
+        source('science', 'MITテクノロジーレビュー', 'https://www.technologyreview.jp/feed/'),
+        source('games', 'PlayStation.Blog 日本', 'https://blog.ja.playstation.com/feed/'),
+        source('sports', 'NHK', 'https://www.nhk.or.jp/rss/news/cat7.xml', 'news.web.nhk'),
+    ),
+    'zh-Hans': (
+        source('technology', 'IT之家', 'https://www.ithome.com/rss/'),
+        source('games', 'IGN 中国', 'https://www.ign.com.cn/feed.xml'),
+    ),
+    'zh-Hant': (
+        source('technology', '科技新報', 'https://technews.tw/feed/'),
+        source('games', '4Gamers', 'https://www.4gamers.com.tw/rss/latest-news'),
+        source('games', 'PlayStation.Blog 繁體中文', 'https://blog.zh-hant.playstation.com/feed/'),
+        source('food', '食力', 'https://www.foodnext.net/rss'),
+    ),
+    'fr': (
+        source('culture', 'France 24', 'https://www.france24.com/fr/culture/rss'),
+        source('nature', 'Mongabay', 'https://fr.mongabay.com/feed/'),
+        source('science', 'Futura', 'https://www.futura-sciences.com/rss/actualites.xml'),
+        source('games', 'PlayStation.Blog France', 'https://blog.fr.playstation.com/feed/'),
+    ),
+    'de': (
+        source('technology', 'DER SPIEGEL', 'https://www.spiegel.de/netzwelt/index.rss'),
+        source('culture', 'DER SPIEGEL', 'https://www.spiegel.de/kultur/index.rss'),
+        source('travel', 'DER SPIEGEL', 'https://www.spiegel.de/reise/index.rss'),
+        source('sports', 'DER SPIEGEL', 'https://www.spiegel.de/sport/index.rss'),
+        source('science', 'DER SPIEGEL', 'https://www.spiegel.de/wissenschaft/index.rss'),
+        source('games', 'PlayStation.Blog Deutschland', 'https://blog.de.playstation.com/feed/'),
+    ),
+    'es': (
+        source('technology', 'Xataka', 'https://www.xataka.com/feedburner.xml'),
+        source('nature', 'Mongabay', 'https://es.mongabay.com/feed/'),
+        source('food', 'Directo al Paladar', 'https://www.directoalpaladar.com/feedburner.xml'),
+        source('games', 'PlayStation.Blog España', 'https://blog.es.playstation.com/feed/'),
+        source('games', '3DJuegos', 'https://www.3djuegos.com/feedburner.xml'),
+        source('culture', 'France 24', 'https://www.france24.com/es/cultura/rss'),
+        source('sports', 'France 24', 'https://www.france24.com/es/deportes/rss'),
+    ),
+    'it': (
+        source('technology', 'ANSA', 'https://www.ansa.it/canale_tecnologia/notizie/tecnologia_rss.xml'),
+        source('games', 'PlayStation.Blog Italia', 'https://blog.it.playstation.com/feed/'),
+        source('sports', 'ANSA', 'https://www.ansa.it/sito/notizie/sport/sport_rss.xml'),
+        source('science', 'ANSA', 'https://www.ansa.it/canale_scienza_tecnica/notizie/scienzaetecnica_rss.xml'),
+        source('culture', 'ANSA', 'https://www.ansa.it/sito/notizie/cultura/cultura_rss.xml'),
+    ),
+    'pt': (
+        source('games', 'PlayStation.Blog Brasil', 'https://blog.br.playstation.com/feed/'),
+        source('nature', 'Mongabay', 'https://brasil.mongabay.com/feed/'),
+    ),
+    'hi': (source('nature', 'मोंगाबे', 'https://hindi.mongabay.com/feed/'),),
+    'id': (source('nature', 'Mongabay Indonesia', 'https://mongabay.co.id/feed/'),),
+}
+PUBLISHERS = CATALOGS | SUPPLEMENTS
+SOURCE_LANGUAGE = {s[2]: language for language, sources in PUBLISHERS.items() for s in sources}
+
+# These editions publish a translated month name in their RSS dates.
+MONTHS = {
+    'fr': 'janv févr mars avr mai juin juil août sept oct nov déc',
+    'es': 'ene feb mar abr may jun jul ago sep oct nov dic',
+    'pt': 'jan fev mar abr mai jun jul ago set out nov dez',
+    'id': 'jan feb mar apr mei jun jul agu sep okt nov des',
+    'hi': 'जनवरी फरवरी मार्च अप्रैल मई जून जुलाई अगस्त सितम्बर अक्टूबर नवम्बर दिसम्बर',
+}
+
+
+def publication_date(value, language):
+    if re.match(r'^\d{4}-\d{2}-\d{2}', value):
+        date = datetime.fromisoformat(value)
+        if date.tzinfo is None and language == 'ko':
+            date = date.replace(tzinfo=KOREA)
+        return date
+    try:
+        return parsedate_to_datetime(value)
+    except ValueError:
+        if language not in MONTHS:
+            raise
+        day, month, year, time, offset = value.split()
+        number = MONTHS[language].split().index(month.lower().rstrip('.')) + 1
+        return datetime.fromisoformat(f'{year}-{number:02d}-{day.zfill(2)}T{time}{offset}')
+
+
+def declared_language(value):
+    tag = value.lower().replace('_', '-').split('-')
+    if tag[0] == 'zh':
+        if len(tag) > 1 and tag[1] in {'cn', 'sg', 'hans'}:
+            return 'zh-Hans'
+        if len(tag) > 1 and tag[1] in {'tw', 'hk', 'mo', 'hant'}:
+            return 'zh-Hant'
+    return tag[0]
+
+
+def timestamp(date):
+    return date.astimezone(timezone.utc).isoformat(timespec='seconds').replace('+00:00', 'Z')
+
+
+def clean_url(value, hosts):
+    try:
+        url = urlsplit(value.strip())
+        if (url.scheme != 'https' or url.hostname not in hosts or url.username is not None
+                or url.password is not None or url.port not in (None, 443) or '\\' in value):
+            return None
+        query = urlencode([
+            (key, val) for key, val in parse_qsl(url.query, keep_blank_values=True)
+            if not key.lower().startswith('utm_') and key.lower() not in {'fbclid', 'gclid'}
+        ])
+        result = urlunsplit(('https', url.hostname, url.path or '/', query, ''))
+        return result if len(result) <= 2048 and not any(char.isspace() for char in result) else None
+    except ValueError:
+        return None
+
+
+def matches_language(title, language):
+    hangul = len(re.findall('[가-힣]', title))
+    if language == 'ko':
+        return hangul >= 2
+    if hangul:
+        return False
+    if language == 'ja':
+        return bool(re.search('[ぁ-んァ-ヶ]', title))
+    if language in {'zh-Hans', 'zh-Hant'}:
+        return bool(re.search('[一-鿿]', title)) and not re.search('[ぁ-んァ-ヶ]', title)
+    if language == 'hi':
+        return bool(re.search('[ऀ-ॿ]', title))
+    return language in PUBLISHERS and bool(re.search('[a-zA-ZÀ-ž]', title))
+
+
+def headline(text, topic, language):
+    # Some RSS descriptions include literal HTML breaks in the headline.
+    title = ' '.join(re.sub(r'</?(?:br|b|strong|em|i)\s*/?>', ' ', unescape(text), flags=re.I).split())
+    if not matches_language(title, language) or re.search(r'<[^>]+>|삭제\s*요청', title):
+        return None
+    if re.search(r'^\[(인사|부고|조간브리핑|게시판|연합뉴스[^\]]*|[^\]]*(?:전적|순위|일정))\]|^Lit Hub Daily:', title):
+        return None
+    if language == 'ko' and topic == 'culture' and not re.search(
+            r'문화|공연|축제|연극|뮤지컬|미술|전시|예술|문학|음악|음반|음원|가요|영화|드라마|방송|'
+            r'사진전|작가|작품|가수|배우|조각|화가|화보|화랑|시리즈|유산|박물관|오케스트라|콘서트|춤|무용|국악|공예|도예', title):
+        return None
+    return re.sub(r'\s*\((?:종합|속보)\d*보?\)$', '', title)[:180]
+
+
+def read_data(url):
+    request = Request(url, headers={'User-Agent': 'NBrowser-Discover/1.0'})
+    with urlopen(request, timeout=12) as response:
+        data = response.read(MAX_RSS_BYTES + 1)
+    if len(data) > MAX_RSS_BYTES:
+        raise ValueError('document exceeds size limit')
+    return data
+
+
+def rss_entries(data):
+    for entry in ElementTree.fromstring(data).findall('./channel/item'):
+        yield entry.findtext('title', ''), entry.findtext('link', ''), entry.findtext('pubDate', '')
+
+
+def space_entries(data):
+    for item in BeautifulSoup(data, 'html.parser').select('.board-item'):
+        title = item.select_one('.title_wr a[href]')
+        year_month = item.select_one('.date_ym')
+        day = item.select_one('.date_d')
+        if title and year_month and day:
+            yield (' '.join(title.stripped_strings).replace('첨부파일 있음', ''),
+                   urljoin(KASI, title['href']),
+                   f'{year_month.get_text(strip=True)}-{day.get_text(strip=True).zfill(2)}')
+
+
+def recipe_entries(data):
+    # Extract dates from the Recipe schema, not today's date or the list order.
+    links = dict.fromkeys(urljoin(RECIPES, a['href']) for a in
+                          BeautifulSoup(data, 'html.parser').select('a[href]')
+                          if re.fullmatch(r'/recipe/\d+', a['href']))
+
+    def recipe(url):
+        try:
+            page = BeautifulSoup(read_data(url), 'html.parser')
+            for script in page.select('script[type="application/ld+json"]'):
+                record = json.loads(script.get_text())
+                if isinstance(record, dict) and record.get('@type') == 'Recipe':
+                    return record['name'], url, record['datePublished']
+        except (OSError, HTTPException, KeyError, TypeError, ValueError):
+            pass
+        return None
+
+    with ThreadPoolExecutor(max_workers=3) as pool:
+        yield from filter(None, pool.map(recipe, list(links)[:16]))
+
+
+def read_source(source, now):
+    topic, name, feed_url, hosts = source
+    language = SOURCE_LANGUAGE[feed_url]
+    parse = {KASI: space_entries, RECIPES: recipe_entries}.get(feed_url, rss_entries)
+    try:
+        items = []
+        for title, link, published in parse(read_data(feed_url)):
+            title = headline(title, topic, language)
+            if not title:
+                continue
+            # The Korean science RSS uses old HTTP links for its HTTPS pages.
+            if feed_url == 'https://www.hellodd.com/rss/allArticle.xml' and link.startswith('http://www.hellodd.com/'):
+                link = 'https://' + link[7:]
+            url = clean_url(link, hosts)
+            if not url:
+                continue
+            try:
+                date = publication_date(published, language)
+                if language in SUPPLEMENTS and date.tzinfo and now - date > timedelta(days=45):
+                    continue
+                if date.tzinfo is None or date > now + timedelta(minutes=5):
+                    continue
+                items.append({'topic': topic, 'title': title, 'source': name,
+                              'url': url, 'publishedAt': timestamp(date)})
+            except (TypeError, ValueError, OverflowError):
+                continue
+        if not items:
+            raise ValueError('no valid entries')
+    except (OSError, HTTPException, ValueError, ElementTree.ParseError) as error:
+        print(f'{name}: {type(error).__name__}', file=sys.stderr)
+        return []
+    print(f'{name}: {len(items)} entries')
+    return items

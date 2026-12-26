@@ -1,0 +1,679 @@
+{
+  "version": 1,
+  "language": "nb",
+  "updatedAt": "2026-12-26T10:30:59Z",
+  "items": [
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Solcelle",
+      "url": "https://no.wikipedia.org/wiki/Solcelle",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "90faf040f702691ca94afc4a.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Elektrisk motor",
+      "url": "https://no.wikipedia.org/wiki/Elektrisk_motor",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Internett",
+      "url": "https://no.wikipedia.org/wiki/Internett",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Sykkel",
+      "url": "https://no.wikipedia.org/wiki/Sykkel",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Kamera",
+      "url": "https://no.wikipedia.org/wiki/Kamera",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Telefon",
+      "url": "https://no.wikipedia.org/wiki/Telefon",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Datamaskin",
+      "url": "https://no.wikipedia.org/wiki/Datamaskin",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Luftfartøy",
+      "url": "https://no.wikipedia.org/wiki/Luftfart%C3%B8y",
+      "publishedAt": null
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Solen",
+      "url": "https://no.wikipedia.org/wiki/Solen",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "7154c2ff51d70f6a1168ab5a.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Jupiter",
+      "url": "https://no.wikipedia.org/wiki/Jupiter",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "547d4fdd6e25ff8118b9d227.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Mars (planet)",
+      "url": "https://no.wikipedia.org/wiki/Mars_(planet)",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "84cddf0126ec052a53de8800.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Saturn",
+      "url": "https://no.wikipedia.org/wiki/Saturn",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "4c1313ae2115e31473ecae57.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Galakse",
+      "url": "https://no.wikipedia.org/wiki/Galakse",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "060408907cbbf39021da20f0.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Jorden",
+      "url": "https://no.wikipedia.org/wiki/Jorden",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "15f3bfa58311aea6b0e74065.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Månen",
+      "url": "https://no.wikipedia.org/wiki/M%C3%A5nen",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ed92f5e37e2cff26fd156864.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Tornado",
+      "url": "https://no.wikipedia.org/wiki/Tornado",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "744db8bf84bc46ce9f557877.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Rubiks kube",
+      "url": "https://no.wikipedia.org/wiki/Rubiks_kube",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "71d11001b8900913bd40a5dd.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Spill",
+      "url": "https://no.wikipedia.org/wiki/Spill",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ca88247c5eefa5a4c7062db2.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Hjernetrim",
+      "url": "https://no.wikipedia.org/wiki/Hjernetrim",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e9409fbd25b4dc8b0104e471.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Spillterning",
+      "url": "https://no.wikipedia.org/wiki/Spillterning",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "947bbe6a019b105e24a5daae.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Gjemsel",
+      "url": "https://no.wikipedia.org/wiki/Gjemsel",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "4f435b443615bef9a6ecc2b7.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Drage (leketøy)",
+      "url": "https://no.wikipedia.org/wiki/Drage_(leket%C3%B8y)",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c3dc00619cee1ca4a58952b3.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Sjakk",
+      "url": "https://no.wikipedia.org/wiki/Sjakk",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Backgammon",
+      "url": "https://no.wikipedia.org/wiki/Backgammon",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Pyramidekomplekset ved Giza",
+      "url": "https://no.wikipedia.org/wiki/Pyramidekomplekset_ved_Giza",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "95dacb4ac6aa93adafadc78c.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Machu Picchu",
+      "url": "https://no.wikipedia.org/wiki/Machu_Picchu",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3d576e9a83890d2ca1e00ae4.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Kyoto",
+      "url": "https://no.wikipedia.org/wiki/Kyoto",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "18ed16cc76f8d325be40594c.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Paris",
+      "url": "https://no.wikipedia.org/wiki/Paris",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Mount Everest",
+      "url": "https://no.wikipedia.org/wiki/Mount_Everest",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Angkor Vat",
+      "url": "https://no.wikipedia.org/wiki/Angkor_Vat",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Den kinesiske mur",
+      "url": "https://no.wikipedia.org/wiki/Den_kinesiske_mur",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Colosseum",
+      "url": "https://no.wikipedia.org/wiki/Colosseum",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Kaffe",
+      "url": "https://no.wikipedia.org/wiki/Kaffe",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b8ac11f2452db8dc50348010.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Sjokolade",
+      "url": "https://no.wikipedia.org/wiki/Sjokolade",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "09c80ada6f20ae81dcb74e85.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Sushi",
+      "url": "https://no.wikipedia.org/wiki/Sushi",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "43e620f5abe6fcda82f59d1b.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Pasta",
+      "url": "https://no.wikipedia.org/wiki/Pasta",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a376a98082cb61064466cf49.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Honning",
+      "url": "https://no.wikipedia.org/wiki/Honning",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "644ee54d9c226a6fb71ab85e.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Kake",
+      "url": "https://no.wikipedia.org/wiki/Kake",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "58fba805b4906ff89101337c.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Ost",
+      "url": "https://no.wikipedia.org/wiki/Ost",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Ris",
+      "url": "https://no.wikipedia.org/wiki/Ris",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Gitar",
+      "url": "https://no.wikipedia.org/wiki/Gitar",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b8b808aa3ad0b7c3c1b141cf.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Dans",
+      "url": "https://no.wikipedia.org/wiki/Dans",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "0721e131c4fced312d697da5.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Malerkunst",
+      "url": "https://no.wikipedia.org/wiki/Malerkunst",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "156db340bce6a220d7131fb4.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Opera",
+      "url": "https://no.wikipedia.org/wiki/Opera",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Teater",
+      "url": "https://no.wikipedia.org/wiki/Teater",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Kunst",
+      "url": "https://no.wikipedia.org/wiki/Kunst",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Musikk",
+      "url": "https://no.wikipedia.org/wiki/Musikk",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Arkitektur",
+      "url": "https://no.wikipedia.org/wiki/Arkitektur",
+      "publishedAt": null
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Hamlet",
+      "url": "https://no.wikipedia.org/wiki/Hamlet",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3b3cb5e9e1ec01c1f7756db7.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Odysseen",
+      "url": "https://no.wikipedia.org/wiki/Odysseen",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e1caf020ca9a2d34b4210790.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "William Shakespeare",
+      "url": "https://no.wikipedia.org/wiki/William_Shakespeare",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b41735d1ca926490b74dd882.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Iliaden",
+      "url": "https://no.wikipedia.org/wiki/Iliaden",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "7081dd509277cdde3a8db8bd.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Don Quijote",
+      "url": "https://no.wikipedia.org/wiki/Don_Quijote",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "9d52096943433641f4ba528c.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Epos",
+      "url": "https://no.wikipedia.org/wiki/Epos",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "eabb2dc4a3dbd8e07a54b40f.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Stolthet og fordom",
+      "url": "https://no.wikipedia.org/wiki/Stolthet_og_fordom",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f4bfb2c62e25b37945a62188.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Encyklopedi",
+      "url": "https://no.wikipedia.org/wiki/Encyklopedi",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "fee614b45d0863461d435a27.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Cricket",
+      "url": "https://no.wikipedia.org/wiki/Cricket",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "25fd31911fe5aff24d5eeedf.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Olympiske leker",
+      "url": "https://no.wikipedia.org/wiki/Olympiske_leker",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Fotball",
+      "url": "https://no.wikipedia.org/wiki/Fotball",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Basketball",
+      "url": "https://no.wikipedia.org/wiki/Basketball",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Tennis",
+      "url": "https://no.wikipedia.org/wiki/Tennis",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Volleyball",
+      "url": "https://no.wikipedia.org/wiki/Volleyball",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Sykling",
+      "url": "https://no.wikipedia.org/wiki/Sykling",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Boksing",
+      "url": "https://no.wikipedia.org/wiki/Boksing",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Tiger",
+      "url": "https://no.wikipedia.org/wiki/Tiger",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "10a9809f043f2bd09402c1b7.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Blåhval",
+      "url": "https://no.wikipedia.org/wiki/Bl%C3%A5hval",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c7bed6eb88a2adbab662791a.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Panda",
+      "url": "https://no.wikipedia.org/wiki/Panda",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f925448a5bfce7c71a5b1a93.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Isbjørn",
+      "url": "https://no.wikipedia.org/wiki/Isbj%C3%B8rn",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "cb64493949b82a7a3138a5ee.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Snøleopard",
+      "url": "https://no.wikipedia.org/wiki/Sn%C3%B8leopard",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "36aea57e08497cb85ca3bee6.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Kystsequoia",
+      "url": "https://no.wikipedia.org/wiki/Kystsequoia",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "7f4226c41d95995881fe949d.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Kolibrier",
+      "url": "https://no.wikipedia.org/wiki/Kolibrier",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Korallrev",
+      "url": "https://no.wikipedia.org/wiki/Korallrev",
+      "publishedAt": null
+    }
+  ]
+}

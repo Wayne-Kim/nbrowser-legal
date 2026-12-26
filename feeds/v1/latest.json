@@ -1,735 +1,1180 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T04:22:08Z",
-  "checkedAt": "2026-12-26T04:22:08Z",
+  "language": "ko",
+  "updatedAt": "2026-12-26T10:41:28Z",
+  "checkedAt": "2026-12-26T10:41:28Z",
   "items": [
+    {
+      "topic": "games",
+      "title": "‘압긍’ 기록한 댄스 액션 아덴, 후속작 공식 발표",
+      "source": "게임메카",
+      "url": "https://www.gamemeca.com/view.php?gid=1786395",
+      "publishedAt": "2026-12-26T09:34:07Z",
+      "preview": {
+        "file": "4a9aab7460da561747e12e5e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "일본 도스파라 운영사, 727만 고객 정보 유출 정황",
+      "source": "게임메카",
+      "url": "https://www.gamemeca.com/view.php?gid=1786396",
+      "publishedAt": "2026-12-26T09:33:40Z",
+      "preview": {
+        "file": "61de63773c4b57be24b93b6b.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "블리자드, 중국 공안 공조해 와우 사설 서버 40명 체포",
+      "source": "게임메카",
+      "url": "https://www.gamemeca.com/view.php?gid=1786406",
+      "publishedAt": "2026-12-26T09:32:59Z",
+      "preview": {
+        "file": "307a419825115c4e312d54d9.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "스팀 ‘AI 사용’ 표기 게임 추천율, 기존 대비 18%p 낮아",
+      "source": "게임메카",
+      "url": "https://www.gamemeca.com/view.php?gid=1786408",
+      "publishedAt": "2026-12-26T09:31:35Z",
+      "preview": {
+        "file": "fe463d30b1471752d657a488.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "LPL 창단 멤버 OMG·NIP, 2027년 리그 불참 선언",
+      "source": "게임메카",
+      "url": "https://www.gamemeca.com/view.php?gid=1786409",
+      "publishedAt": "2026-12-26T09:30:33Z",
+      "preview": {
+        "file": "2b857b8bb259c556b6a2353a.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "박대조림 냉동 생선조림",
+      "source": "만개의레시피",
+      "url": "https://www.10000recipe.com/recipe/7088795",
+      "publishedAt": "2026-12-26T09:19:27Z",
+      "preview": {
+        "file": "896576493f93e519d6ca2043.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "새송이 양념무침 탱글쫄깃 매콤하게~",
+      "source": "만개의레시피",
+      "url": "https://www.10000recipe.com/recipe/7088794",
+      "publishedAt": "2026-12-26T09:13:22Z",
+      "preview": {
+        "file": "93d1e0396c10861ffce11667.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "김단비 25점…여자농구 우리은행, 선두그룹에 1경기차 추격",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261226040451007",
+      "publishedAt": "2026-12-26T09:07:49Z",
+      "preview": {
+        "file": "1827b00c2c1a43c2c83a2943.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "개운한 국물이 일품 굴무국",
+      "source": "만개의레시피",
+      "url": "https://www.10000recipe.com/recipe/7088793",
+      "publishedAt": "2026-12-26T09:07:03Z",
+      "preview": {
+        "file": "0be511ff447606f84849e7e4.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "쭈꾸미 매콤볶음 덮밥도 굿!!",
+      "source": "만개의레시피",
+      "url": "https://www.10000recipe.com/recipe/7088792",
+      "publishedAt": "2026-12-26T09:01:09Z",
+      "preview": {
+        "file": "e7e812b777f0eef73e0db3f5.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "남자배구 한국전력, 허수봉 빠진 현대캐피탈에 역전승",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261226040351007",
+      "publishedAt": "2026-12-26T08:46:27Z",
+      "preview": {
+        "file": "89398461adc579f8dac98478.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "MS, AI에 윈도우 사진 앱 개발 맡겨...사람은 검증·승인",
+      "source": "AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218877",
+      "publishedAt": "2026-12-26T08:38:06Z",
+      "preview": {
+        "file": "c0ac4e324766ae4d23a0fef2.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "새우 자숙 문어 감바스 파스타 만들기 요리 레시피",
+      "source": "만개의레시피",
+      "url": "https://www.10000recipe.com/recipe/7088790",
+      "publishedAt": "2026-12-26T08:27:03Z",
+      "preview": {
+        "file": "86f79c36ec278aa1b02a4615.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "미니맥스 'M4', 중국산 설계 도구로 AI 가속기 설계·검증 완료",
+      "source": "AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218881",
+      "publishedAt": "2026-12-26T08:25:24Z",
+      "preview": {
+        "file": "830ea7ce8ea8eec5f56863f8.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "사발렌카, 세계 1위 리바키나에 설욕…'더 식스' 결승 선착",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261226042500007",
+      "publishedAt": "2026-12-26T08:07:24Z",
+      "preview": {
+        "file": "0114fb5ddd460e21b8c3c2f7.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "앤트그룹, 오픈 모델 지능 지수 2위...중국 AI 강자로 부상",
+      "source": "AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218884",
+      "publishedAt": "2026-12-26T07:48:14Z",
+      "preview": {
+        "file": "3d1ac4660adf54296ecff0d8.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "소금빵 올리브 포카치아 만들기 홈베이킹 레시피 무반죽 무설탕 건강빵",
+      "source": "만개의레시피",
+      "url": "https://www.10000recipe.com/recipe/7088786",
+      "publishedAt": "2026-12-26T07:35:50Z",
+      "preview": {
+        "file": "072b0ec95d4f44cc6663aa22.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "연말연시 뮤지컬계 대작·스타 총출동…'티켓 파워' 통할까",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261226040200005",
+      "publishedAt": "2026-12-26T07:32:09Z",
+      "preview": {
+        "file": "87f157426a9e6f6ad6af3555.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "프로농구 정관장, 부상 공백 딛고 DB에 역전승…단독 선두로",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261226040900007",
+      "publishedAt": "2026-12-26T07:25:37Z",
+      "preview": {
+        "file": "8d317542d886be66cc07bdb2.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "진안 더블더블…여자농구 최하위 하나은행, 선두 달리던 KB 제압",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261226040400007",
+      "publishedAt": "2026-12-26T07:08:16Z",
+      "preview": {
+        "file": "003ed984cec393e4aa6921c1.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "겨울 별미 매생이 굴국 끓이기",
+      "source": "만개의레시피",
+      "url": "https://www.10000recipe.com/recipe/7088785",
+      "publishedAt": "2026-12-26T07:00:53Z",
+      "preview": {
+        "file": "31dd535919e52443ab0f89c6.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "강력해진 UN군이 온다, 타르코프 시즌 2 상세 정보 공개",
+      "source": "게임메카",
+      "url": "https://www.gamemeca.com/view.php?gid=1786248",
+      "publishedAt": "2026-12-26T07:00:00Z",
+      "preview": {
+        "file": "5af1531c32493f95db305a0e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "일본, 독자 피지컬 AI 모델 개발에 7조원 편성...전년의 2.2배",
+      "source": "AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218883",
+      "publishedAt": "2026-12-26T06:55:14Z",
+      "preview": {
+        "file": "9a604cc0b0be9189a590e28e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "강유정 \"예술인 자녀돌봄센터 시설 개선…비수도권으로 확대\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261226039100005",
+      "publishedAt": "2026-12-26T06:44:36Z",
+      "preview": {
+        "file": "2e84e994182ecc8e7794e955.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "깻잎 폭탄!!! 광어깻잎무침!!!",
+      "source": "만개의레시피",
+      "url": "https://www.10000recipe.com/recipe/7088784",
+      "publishedAt": "2026-12-26T06:42:58Z",
+      "preview": {
+        "file": "b70e403f5874800a7e32e10b.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "[픽! 임실] 볼거리·먹거리 풍성한 산타축제",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261226035200055",
+      "publishedAt": "2026-12-26T05:59:17Z",
+      "preview": {
+        "file": "cbdc0c4d50a93a4184dfb95d.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "K리그1 '벤투호' 전북, 인천서 미드필더 서재민 영입",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261226035800007",
+      "publishedAt": "2026-12-26T05:48:27Z",
+      "preview": {
+        "file": "7bbe8f331b7f8bc4917b2fc1.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "일본야구전당박물관, 내년 1월 17일까지 故 장훈 추모 전시회",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261226035500007",
+      "publishedAt": "2026-12-26T05:38:58Z",
+      "preview": {
+        "file": "741675b3e48e4a6bc663f886.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "절이지 않느 마늘 오이채 무침 레시피",
+      "source": "만개의레시피",
+      "url": "https://www.10000recipe.com/recipe/7088782",
+      "publishedAt": "2026-12-26T05:32:20Z",
+      "preview": {
+        "file": "cece19740c6edca0555b2fd0.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "NBA 제임스, 친정팀 상대로 24득점…아들 브로니와 맞대결도",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261226034900007",
+      "publishedAt": "2026-12-26T05:18:17Z",
+      "preview": {
+        "file": "36fcea7279f7fd5911b8e0f4.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "culture",
       "title": "롤링, 드라마판 '해리포터' 호평…\"새 스네이프 좋아하게 될 것\"",
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261226032700075",
-      "publishedAt": "2026-12-26T04:09:15Z"
+      "publishedAt": "2026-12-26T04:09:15Z",
+      "preview": {
+        "file": "280bb9b1db2ef9a30d9bb70e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "백김치 담그는 방법 레시피 남은 김장 절임배추 활용하기",
+      "source": "만개의레시피",
+      "url": "https://www.10000recipe.com/recipe/7088781",
+      "publishedAt": "2026-12-26T04:08:20Z",
+      "preview": {
+        "file": "dc131e7e74ddf18c5a79e5df.jpg",
+        "source": "og"
+      }
     },
     {
       "topic": "sports",
       "title": "대전시, 선수·지도자·심판 4명 '올해의 체육상 수상자' 선정",
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261226031700063",
-      "publishedAt": "2026-12-26T03:30:40Z"
+      "publishedAt": "2026-12-26T03:30:40Z",
+      "preview": {
+        "file": "448f23717570d34eabeb5b97.jpg",
+        "source": "og"
+      }
     },
     {
-      "topic": "culture",
-      "title": "\"숙박 예약 취소하니 환불액 0원\"…아고다 수수료 고지 논란",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224156400030",
-      "publishedAt": "2026-12-26T02:18:25Z"
+      "topic": "food",
+      "title": "도톰한 팬케이크 만들기 핫케이크 가루 활용 팬케이크 굽는법",
+      "source": "만개의레시피",
+      "url": "https://www.10000recipe.com/recipe/7088778",
+      "publishedAt": "2026-12-26T02:57:53Z",
+      "preview": {
+        "file": "65410323f9f53071582b6c98.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "알토란 강남 대박 반찬집 애호박 찌개 만들기",
+      "source": "만개의레시피",
+      "url": "https://www.10000recipe.com/recipe/7088777",
+      "publishedAt": "2026-12-26T02:56:09Z",
+      "preview": {
+        "file": "cdbe021b0182ca10846830ae.jpg",
+        "source": "og"
+      }
     },
     {
       "topic": "culture",
       "title": "그라타주 회화 전시 '조종숙 초대전'…2026 울주아트 대미 장식",
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261224054800057",
-      "publishedAt": "2026-12-26T02:10:01Z"
-    },
-    {
-      "topic": "culture",
-      "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261226023700011",
-      "publishedAt": "2026-12-26T01:34:50Z"
+      "publishedAt": "2026-12-26T02:10:01Z",
+      "preview": {
+        "file": "c546059873adf17ca31f450f.jpg",
+        "source": "og"
+      }
     },
     {
       "topic": "culture",
       "title": "'태백산 눈축제' 내년 1월 30일부터 11일간 개최…포스터 공개",
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261224143900062",
-      "publishedAt": "2026-12-26T01:10:00Z"
+      "publishedAt": "2026-12-26T01:10:00Z",
+      "preview": {
+        "file": "345d97c1c4fec2a00a0643d4.jpg",
+        "source": "og"
+      }
     },
     {
       "topic": "sports",
       "title": "유도 세계선수권 동메달리스트, 눈사태로 매몰된 스키어 구조",
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261226021400007",
-      "publishedAt": "2026-12-26T00:59:47Z"
-    },
-    {
-      "topic": "culture",
-      "title": "버려진 헤드라이트 365개로 빚은 달항아리…대구 수성못 밝힌다",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261226020900053",
-      "publishedAt": "2026-12-26T00:50:10Z"
-    },
-    {
-      "topic": "culture",
-      "title": "야구로 얽힌 인연…한효주·공명 '너의 그라운드' 1.6% 출발",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261226020200005",
-      "publishedAt": "2026-12-26T00:44:45Z"
-    },
-    {
-      "topic": "culture",
-      "title": "'어벤져스: 둠스데이' 400만명 돌파…'듄: 파트 3'은 100만 넘어",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261226017800005",
-      "publishedAt": "2026-12-26T00:42:57Z"
+      "publishedAt": "2026-12-26T00:59:47Z",
+      "preview": {
+        "file": "1cf52d61ca351dbeded18cad.jpg",
+        "source": "og"
+      }
     },
     {
       "topic": "sports",
       "title": "NBA 샐러리캡 위반한 트렌트, 밀워키에서 방출",
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261226018100007",
-      "publishedAt": "2026-12-26T00:18:44Z"
-    },
-    {
-      "topic": "culture",
-      "title": "해남-진도 울돌목 해상케이블카서 해넘이·해맞이를",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224126200054",
-      "publishedAt": "2026-12-26T00:00:02Z"
-    },
-    {
-      "topic": "culture",
-      "title": "[샷!] '성취 케이크'와 '비전보드'…2030이 연말연시를 보내는 법",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261209153300505",
-      "publishedAt": "2026-12-26T00:00:01Z"
+      "publishedAt": "2026-12-26T00:18:44Z",
+      "preview": {
+        "file": "338827d599dc8380ea1b39bf.jpg",
+        "source": "og"
+      }
     },
     {
       "topic": "sports",
       "title": "스페인 매체의 이강인 평가…\"90분 내내 영향력 유지에 어려움\"",
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261226016000007",
-      "publishedAt": "2026-12-25T23:39:47Z"
+      "publishedAt": "2026-12-25T23:39:47Z",
+      "preview": {
+        "file": "aa95dd36fe70b68e4302d05d.jpg",
+        "source": "og"
+      }
     },
     {
       "topic": "culture",
-      "title": "경운산·봉화산·화포천 등 김해 곳곳서 새해 첫날 해맞이 행사",
+      "title": "[새영화] 금단의 숲 '와일드우드'·서울의 겨울 풍경 '겨울날들'",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224117200052",
-      "publishedAt": "2026-12-25T23:35:01Z"
+      "url": "https://www.yna.co.kr/view/AKR20261224159200005",
+      "publishedAt": "2026-12-25T22:31:00Z",
+      "preview": {
+        "file": "777e01d85b365fa8100f410c.jpg",
+        "source": "og"
+      }
     },
     {
       "topic": "culture",
-      "title": "창원 인구 줄어도 외국인주민은 5년 연속 증가세…전체의 2.47%",
+      "title": "방송광고 규제 풀었지만…방송시장 회복 여부는 '안갯속'",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224108100052",
-      "publishedAt": "2026-12-25T23:15:00Z"
+      "url": "https://www.yna.co.kr/view/AKR20261221149200017",
+      "publishedAt": "2026-12-25T22:30:00Z",
+      "preview": {
+        "file": "6d721979e14598c4fe7ae69f.jpg",
+        "source": "og"
+      }
     },
     {
-      "topic": "sports",
-      "title": "웸반야먀, 성탄절 대활약…샌안토니오, 뉴욕에 2점 차 승리",
+      "topic": "culture",
+      "title": "단돈 2만원에 즐기는 70인조 오케스트라…\"클래식 문턱 낮췄죠\"",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261226012900007",
-      "publishedAt": "2026-12-25T23:10:47Z"
+      "url": "https://www.yna.co.kr/view/AKR20261225030400005",
+      "publishedAt": "2026-12-25T03:47:08Z",
+      "preview": {
+        "file": "08122b0f379091e0a53915e4.jpg",
+        "source": "og"
+      }
     },
     {
-      "topic": "sports",
-      "title": "[금주의 관심인물] '영원한 카우보이' 이스트우드·'세기의 재산분할' 최태원",
+      "topic": "culture",
+      "title": "잠수교 축제 푸드트럭 상인들 5천327만원 기부…역대 최대",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261225030700505",
-      "publishedAt": "2026-12-25T23:00:14Z"
+      "url": "https://www.yna.co.kr/view/AKR20261225023600004",
+      "publishedAt": "2026-12-25T02:15:01Z",
+      "preview": {
+        "file": "2e43467fb7df1950df76ccd2.jpg",
+        "source": "og"
+      }
     },
     {
-      "topic": "sports",
-      "title": "일본골프협회 웹사이트 해킹당해 선수 1만2천여명 개인정보 유출",
+      "topic": "culture",
+      "title": "서울시, 올해 장애학생 등 5천902명에 박물관·미술관 관람 지원",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261226008900007",
-      "publishedAt": "2026-12-25T22:15:05Z"
+      "url": "https://www.yna.co.kr/view/AKR20261225023800004",
+      "publishedAt": "2026-12-25T02:15:01Z",
+      "preview": {
+        "file": "7a940d348386a2d359f4c242.jpg",
+        "source": "og"
+      }
     },
     {
-      "topic": "sports",
-      "title": "◇오늘의 경기(26일)",
+      "topic": "culture",
+      "title": "캐럴·시즌송 인기 예전 같지 않네…음원 차트 진입곡 40% 뚝",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261225020600007",
-      "publishedAt": "2026-12-25T21:15:31Z"
-    },
-    {
-      "topic": "sports",
-      "title": "[2036 전주올림픽] ③ 인프라 부족은 고민…도시 연대·정부지원이 관건",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224102200055",
-      "publishedAt": "2026-12-25T21:01:04Z"
-    },
-    {
-      "topic": "sports",
-      "title": "[2036 전주올림픽] ② '전략대화 국가 선정이 우선' 내년 3월 분수령",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224102100055",
-      "publishedAt": "2026-12-25T21:01:03Z"
-    },
-    {
-      "topic": "sports",
-      "title": "[2036 전주올림픽] ① 유치 선언부터 단일 후보지까지…숨가쁜 도전기",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224101900055",
-      "publishedAt": "2026-12-25T21:01:02Z"
-    },
-    {
-      "topic": "nature",
-      "title": "Australian state to phase out native forest logging by 2030 as market, ecological risks align",
-      "source": "Mongabay (영문)",
-      "url": "https://news.mongabay.com/short-article/2026/12/australian-state-to-phase-out-native-forest-logging-by-2030-as-market-ecological-risks-align/",
-      "publishedAt": "2026-12-25T14:50:45Z"
-    },
-    {
-      "topic": "nature",
-      "title": "Latest mining waste spill in Zambia raises concerns over environmental oversight",
-      "source": "Mongabay (영문)",
-      "url": "https://news.mongabay.com/short-article/2026/12/latest-mining-waste-spill-in-zambia-raises-concerns-over-environmental-oversight/",
-      "publishedAt": "2026-12-25T14:43:02Z"
-    },
-    {
-      "topic": "travel",
-      "title": "10 great UK winter walks with a cosy pub en route",
-      "source": "The Guardian (영문)",
-      "url": "https://www.theguardian.com/travel/2026/dec/21/10-great-uk-winter-walks-with-cosy-pub",
-      "publishedAt": "2026-12-25T12:11:01Z"
-    },
-    {
-      "topic": "sports",
-      "title": "1위 뺏은 리바키나 vs 빼앗긴 사발렌카 '현대카드 더 식스' 격돌(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261225051651007",
-      "publishedAt": "2026-12-25T11:49:05Z"
-    },
-    {
-      "topic": "nature",
-      "title": "In 2026, tigers grab headlines among big cats in Nepal",
-      "source": "Mongabay (영문)",
-      "url": "https://news.mongabay.com/2026/12/in-2026-tigers-grab-headlines-among-big-cats-in-nepal/",
-      "publishedAt": "2026-12-25T11:25:47Z"
-    },
-    {
-      "topic": "nature",
-      "title": "Congo’s endangered gorillas get a ray of hope",
-      "source": "Mongabay (영문)",
-      "url": "https://news.mongabay.com/short-article/2026/12/congos-endangered-gorillas-get-a-ray-of-hope/",
-      "publishedAt": "2026-12-25T09:22:07Z"
-    },
-    {
-      "topic": "nature",
-      "title": "‘Strange laughter’: Zanzibar’s small, furry elephant cousin could fall silent",
-      "source": "Mongabay (영문)",
-      "url": "https://news.mongabay.com/2026/12/strange-laughter-zanzibars-small-furry-elephant-cousin-could-fall-silent/",
-      "publishedAt": "2026-12-25T07:04:29Z"
-    },
-    {
-      "topic": "nature",
-      "title": "As manatees reappear across the Caribbean, conservationists push for regional cooperation",
-      "source": "Mongabay (영문)",
-      "url": "https://news.mongabay.com/2026/12/as-manatees-reappear-across-the-caribbean-conservationists-push-for-regional-cooperation/",
-      "publishedAt": "2026-12-25T07:00:39Z"
-    },
-    {
-      "topic": "science",
-      "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
-      "publishedAt": "2026-12-25T05:05:00Z"
-    },
-    {
-      "topic": "nature",
-      "title": "Indigenous hunters in Canada help scientists detect caribou disease, likely worsened by climate change",
-      "source": "Mongabay (영문)",
-      "url": "https://news.mongabay.com/2026/12/indigenous-hunters-in-canada-help-scientists-detect-caribou-disease-likely-worsened-by-climate-change/",
-      "publishedAt": "2026-12-25T04:37:44Z"
-    },
-    {
-      "topic": "nature",
-      "title": "Giant dung beetles help chimpanzees regenerate rainforests",
-      "source": "Mongabay (영문)",
-      "url": "https://news.mongabay.com/short-article/2026/12/giant-dung-beetles-help-chimpanzees-regenerate-rainforests/",
-      "publishedAt": "2026-12-25T04:26:48Z"
-    },
-    {
-      "topic": "nature",
-      "title": "What wildlife rangers know about hungry elephants could reshape coexistence in Sri Lanka",
-      "source": "Mongabay (영문)",
-      "url": "https://news.mongabay.com/2026/12/what-wildlife-rangers-know-about-hungry-elephants-could-reshape-coexistence-in-sri-lanka/",
-      "publishedAt": "2026-12-24T22:55:12Z"
-    },
-    {
-      "topic": "nature",
-      "title": "Magenta orchid discovery highlights rich biodiversity in Tanzanian mountains",
-      "source": "Mongabay (영문)",
-      "url": "https://news.mongabay.com/2026/12/magenta-orchid-discovery-highlights-rich-biodiversity-in-tanzanian-mountains/",
-      "publishedAt": "2026-12-24T21:12:24Z"
-    },
-    {
-      "topic": "games",
-      "title": "Mysterious Mages Join Starward and Nanoha EXGV Collaboration Begins Today",
-      "source": "Xbox Wire",
-      "url": "https://news.xbox.com/en-us/2026/12/24/mysterious-mages-join-starward/",
-      "publishedAt": "2026-12-24T21:00:00Z"
-    },
-    {
-      "topic": "technology",
-      "title": "Automations cron trigger and more in Copilot for JetBrains",
-      "source": "GitHub Changelog",
-      "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
-      "publishedAt": "2026-12-24T19:35:18Z"
-    },
-    {
-      "topic": "science",
-      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
-      "publishedAt": "2026-12-24T18:44:38Z"
-    },
-    {
-      "topic": "nature",
-      "title": "From shark meat to turtle eggs, stories that helped make a difference",
-      "source": "Mongabay (영문)",
-      "url": "https://news.mongabay.com/2026/12/from-shark-meat-to-turtle-eggs-stories-that-helped-make-a-difference/",
-      "publishedAt": "2026-12-24T18:03:33Z"
-    },
-    {
-      "topic": "nature",
-      "title": "Five extreme weather events in 2026 where climate change played a central role",
-      "source": "Mongabay (영문)",
-      "url": "https://news.mongabay.com/short-article/2026/12/five-extreme-weather-events-in-2026-where-climate-change-played-a-central-role/",
-      "publishedAt": "2026-12-24T15:14:29Z"
-    },
-    {
-      "topic": "science",
-      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
-      "publishedAt": "2026-12-24T15:00:23Z"
-    },
-    {
-      "topic": "science",
-      "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
-      "publishedAt": "2026-12-24T10:00:00Z"
+      "url": "https://www.yna.co.kr/view/AKR20261224145700005",
+      "publishedAt": "2026-12-25T01:00:01Z",
+      "preview": {
+        "file": "265f994ebe9ae91acfad3ea9.jpg",
+        "source": "og"
+      }
     },
     {
       "topic": "technology",
       "title": "삼성 TV 플러스, ‘호두까기 인형’·‘난타’로 전 세계 30개국에 K-퍼포먼스 선보인다",
       "source": "삼성전자 뉴스룸",
       "url": "https://news.samsung.com/kr/487224-2",
-      "publishedAt": "2026-12-24T08:00:00Z"
-    },
-    {
-      "topic": "travel",
-      "title": "Around the world in 50 cities: the big Christmas travel quiz",
-      "source": "The Guardian (영문)",
-      "url": "https://www.theguardian.com/travel/2026/dec/24/christmas-travel-quiz-world-cities",
-      "publishedAt": "2026-12-24T07:00:58Z"
+      "publishedAt": "2026-12-24T08:00:00Z",
+      "preview": {
+        "file": "6a10662fa4d4dc7dd54b96bf.jpg",
+        "source": "og"
+      }
     },
     {
       "topic": "science",
-      "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
-      "publishedAt": "2026-12-24T05:05:00Z"
+      "title": "700여 경북 미래 과학꿈나무들의 과학축제 \"AI 시대 스스로 생각하는 생각의 근육 키운다\"",
+      "source": "대덕넷",
+      "url": "https://www.hellodd.com/news/articleView.html?idxno=114356",
+      "publishedAt": "2026-12-24T07:30:00Z",
+      "preview": {
+        "file": "80cbd3c018793d5b60fc2506.jpg",
+        "source": "og"
+      }
     },
     {
       "topic": "science",
-      "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
-      "publishedAt": "2026-12-23T22:42:08Z"
+      "title": "79달러 빈국서 R&D 투자 세계 2위 대한민국 '과학기술입국' 이을 다음 60년의 서사는?",
+      "source": "대덕넷",
+      "url": "https://www.hellodd.com/news/articleView.html?idxno=114350",
+      "publishedAt": "2026-12-24T07:20:00Z",
+      "preview": {
+        "file": "a34948e8789411ab94248e05.jpg",
+        "source": "og"
+      }
     },
     {
       "topic": "science",
-      "title": "One of the most intricate planetary missions ever stung by its own complexity",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
-      "publishedAt": "2026-12-23T19:00:10Z"
+      "title": "55세 미만 대한민국 대표 과학인은?··· 국가 미래 개척 기대주",
+      "source": "대덕넷",
+      "url": "https://www.hellodd.com/news/articleView.html?idxno=114352",
+      "publishedAt": "2026-12-24T06:15:00Z",
+      "preview": {
+        "file": "d051145ff12976a3899c7423.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "2035년 BCI 상용화 목표···과기정통부, 임상시험 지원 본격화",
+      "source": "대덕넷",
+      "url": "https://www.hellodd.com/news/articleView.html?idxno=114354",
+      "publishedAt": "2026-12-24T06:00:00Z",
+      "preview": {
+        "file": "5a160ac4203164e5f461f3ff.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "반도체로 끊어진 신경망 연결···KAIST, 신경 신호 전달·조절 성공",
+      "source": "대덕넷",
+      "url": "https://www.hellodd.com/news/articleView.html?idxno=114355",
+      "publishedAt": "2026-12-24T05:55:00Z",
+      "preview": {
+        "file": "5a905fed246c05fd45927c36.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "nature",
+      "title": "‘공해 보호의 첫 단추’, 제1차 공해 해양생물다양성 협정 당사국총회(BBNJ COP1) 함께 살펴보기",
+      "source": "그린피스",
+      "url": "https://www.greenpeace.org/korea/update/39028/blog-ocean-bbnjcop1intro/",
+      "publishedAt": "2026-12-24T05:50:53Z",
+      "preview": {
+        "file": "170d32ee2e946dd796a4bce6.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "books",
+      "title": "[신간] 『AI에 대체될 권리』",
+      "source": "독서신문",
+      "url": "https://www.readersnews.com/news/articleView.html?idxno=201024",
+      "publishedAt": "2026-12-24T04:31:32Z",
+      "preview": {
+        "file": "5bf31527be6b0ad30a35bc33.jpg",
+        "source": "og"
+      }
     },
     {
       "topic": "technology",
-      "title": "Secret scanning adds CrowdStrike and GoDaddy detectors",
-      "source": "GitHub Changelog",
-      "url": "https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/",
-      "publishedAt": "2026-12-23T18:35:45Z"
-    },
-    {
-      "topic": "science",
-      "title": "Hundreds of papers include randomly generated data",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
-      "publishedAt": "2026-12-23T17:50:51Z"
-    },
-    {
-      "topic": "science",
-      "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-      "publishedAt": "2026-12-23T17:00:09Z"
-    },
-    {
-      "topic": "science",
-      "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
-      "publishedAt": "2026-12-23T16:02:41Z"
-    },
-    {
-      "topic": "science",
-      "title": "Christmas in Low Earth Orbit",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
-      "publishedAt": "2026-12-23T15:53:02Z"
-    },
-    {
-      "topic": "science",
-      "title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
-      "publishedAt": "2026-12-23T12:00:55Z"
+      "title": "토스증권 데이터 플랫폼 쿠버네티스의 Capacity Engineering",
+      "source": "토스 기술 블로그",
+      "url": "https://toss.tech/article/data-platform-kubernetes",
+      "publishedAt": "2026-12-24T04:31:00Z",
+      "preview": {
+        "file": "8768720c08b9462fd3739eb9.jpg",
+        "source": "og"
+      }
     },
     {
       "topic": "books",
-      "title": "Lit Hub Daily: December 23, 2026",
-      "source": "Literary Hub (영문)",
-      "url": "https://lithub.com/lit-hub-daily-december-23-2026/",
-      "publishedAt": "2026-12-23T11:30:23Z"
+      "title": "[신간] 『지적 완성을 위한 미국사』",
+      "source": "독서신문",
+      "url": "https://www.readersnews.com/news/articleView.html?idxno=201022",
+      "publishedAt": "2026-12-24T02:54:11Z",
+      "preview": {
+        "file": "edc1671416fcf7cd17635ae3.jpg",
+        "source": "og"
+      }
     },
     {
-      "topic": "books",
-      "title": "Our Favorite Lit Hub Stories from 2026",
-      "source": "Literary Hub (영문)",
-      "url": "https://lithub.com/our-favorite-lit-hub-stories-from-2026/",
-      "publishedAt": "2026-12-23T08:55:34Z"
+      "topic": "technology",
+      "title": "페이퍼 제로 #5: 메일로 온 서류를 업무 시스템까지 안전하게 옮기는 방법",
+      "source": "토스 기술 블로그",
+      "url": "https://toss.tech/article/paper-zero-5",
+      "publishedAt": "2026-12-24T02:05:00Z",
+      "preview": {
+        "file": "5000a953428269337ba6386e.jpg",
+        "source": "og"
+      }
     },
     {
-      "topic": "books",
-      "title": "Bringing the Mind to Life: Mrs Dalloway on Screen",
-      "source": "Literary Hub (영문)",
-      "url": "https://lithub.com/bringing-the-mind-to-life-mrs-dalloway-on-screen/",
-      "publishedAt": "2026-12-23T08:55:17Z"
+      "topic": "nature",
+      "title": "[논평] 칠산해상풍력 재검토, 당연한 일을 한 기후부를 환영할 수 없다",
+      "source": "녹색연합",
+      "url": "https://www.greenkorea.org/activity/ecosystem-conservation/%ed%95%b4%ec%96%91/121811/",
+      "publishedAt": "2026-12-24T01:39:19Z"
     },
     {
-      "topic": "books",
-      "title": "What Nathaniel Hawthorne’s Notebooks Reveal About His Creative Process",
-      "source": "Literary Hub (영문)",
-      "url": "https://lithub.com/what-nathaniel-hawthornes-notebooks-reveal-about-his-creative-process/",
-      "publishedAt": "2026-12-23T08:30:33Z"
-    },
-    {
-      "topic": "books",
-      "title": "What’s Up With All the Eve Babitz References on “The Lowdown”?",
-      "source": "Literary Hub (영문)",
-      "url": "https://lithub.com/whats-up-with-all-the-eve-babitz-references-on-the-lowdown/",
-      "publishedAt": "2026-12-23T08:20:41Z"
+      "topic": "science",
+      "title": "'과학기술 리더십' 강조 정당 탄생···'건너가는 사람들' 창당",
+      "source": "대덕넷",
+      "url": "https://www.hellodd.com/news/articleView.html?idxno=114351",
+      "publishedAt": "2026-12-24T01:06:39Z",
+      "preview": {
+        "file": "b6dc50ddb6400bf39a256d9b.jpg",
+        "source": "og"
+      }
     },
     {
       "topic": "technology",
       "title": "삼성전자 서울 R&D 캠퍼스, 국내 최초 글로벌 스마트빌딩 인증 최고 등급 ‘플래티넘’ 획득",
       "source": "삼성전자 뉴스룸",
       "url": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-%ec%84%9c%ec%9a%b8-rd-%ec%ba%a0%ed%8d%bc%ec%8a%a4-%ea%b5%ad%eb%82%b4-%ec%b5%9c%ec%b4%88-%ea%b8%80%eb%a1%9c%eb%b2%8c-%ec%8a%a4%eb%a7%88%ed%8a%b8%eb%b9%8c",
-      "publishedAt": "2026-12-23T08:00:00Z"
+      "publishedAt": "2026-12-23T08:00:00Z",
+      "preview": {
+        "file": "5570fc6ddc740e86ed67d93a.jpg",
+        "source": "og"
+      }
     },
     {
       "topic": "technology",
       "title": "[인포그래픽] 스마트 TV 10여 년, 삼성전자가 여는 TV의 다음 시대",
       "source": "삼성전자 뉴스룸",
       "url": "https://news.samsung.com/kr/%ec%9d%b8%ed%8f%ac%ea%b7%b8%eb%9e%98%ed%94%bd-%ec%8a%a4%eb%a7%88%ed%8a%b8-tv-10%ec%97%ac-%eb%85%84-%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90%ea%b0%80-%ec%97%ac%eb%8a%94-tv%ec%9d%98-%eb%8b%a4%ec%9d%8c",
-      "publishedAt": "2026-12-23T08:00:00Z"
+      "publishedAt": "2026-12-23T08:00:00Z",
+      "preview": {
+        "file": "3ba113e00b1922f1ef570423.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "nature",
+      "title": "2026년, 그린피스 환경감시선 항해일지",
+      "source": "그린피스",
+      "url": "https://www.greenpeace.org/korea/update/38981/blog-etc-2026-ship-photo/",
+      "publishedAt": "2026-12-23T03:37:12Z",
+      "preview": {
+        "file": "2017b3f9c4d487600ef80460.jpg",
+        "source": "og"
+      }
     },
     {
       "topic": "travel",
-      "title": "Finding peace in Oslo: floating saunas, torchlit parades and silent fjord cruises in the home of the Nobel prize",
-      "source": "The Guardian (영문)",
-      "url": "https://www.theguardian.com/travel/2026/dec/23/oslo-norway-saunas-art-fjord-cruise",
-      "publishedAt": "2026-12-23T07:00:27Z"
-    },
-    {
-      "topic": "games",
-      "title": "Inside Echoes of Spencer with Resident Evil Requiem’s producer, pre-orders live today",
-      "source": "PlayStation.Blog",
-      "url": "https://blog.playstation.com/2026/12/22/inside-echoes-of-spencer-with-resident-evil-requiems-producer-pre-orders-live-today/",
-      "publishedAt": "2026-12-23T00:00:00Z"
-    },
-    {
-      "topic": "books",
-      "title": "Calgary Flames goalie Devin Cooley traded a puck for some Kierkegaard.",
-      "source": "Literary Hub (영문)",
-      "url": "https://lithub.com/calgary-flames-goalie-devin-cooley-traded-a-puck-for-some-kierkegaard/",
-      "publishedAt": "2026-12-22T19:29:52Z"
-    },
-    {
-      "topic": "games",
-      "title": "Cast n Chill is a Fishing Game in No Hurry – Out Now on XBOX Series X|S",
-      "source": "Xbox Wire",
-      "url": "https://news.xbox.com/en-us/2026/12/22/cast-n-chill-is-a-fishing-game-in-no-hurry/",
-      "publishedAt": "2026-12-22T18:30:00Z"
-    },
-    {
-      "topic": "technology",
-      "title": "Secret scanning adds a detector for Confluent",
-      "source": "GitHub Changelog",
-      "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/",
-      "publishedAt": "2026-12-22T17:07:53Z"
-    },
-    {
-      "topic": "technology",
-      "title": "Public monitoring adds alerts for generic patterns",
-      "source": "GitHub Changelog",
-      "url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns/",
-      "publishedAt": "2026-12-22T17:03:34Z"
-    },
-    {
-      "topic": "games",
-      "title": "Simple Tools, Impossible Creations",
-      "source": "Xbox Wire",
-      "url": "https://news.xbox.com/en-us/2026/12/22/simple-tools-impossible-creations/",
-      "publishedAt": "2026-12-22T17:00:00Z"
-    },
-    {
-      "topic": "games",
-      "title": "10 PlayStation PS Plus Classics added in 2026 worth revisiting",
-      "source": "PlayStation.Blog",
-      "url": "https://blog.playstation.com/2026/12/22/10-playstation-ps-plus-classics-added-in-2026-worth-revisiting/",
-      "publishedAt": "2026-12-22T16:00:12Z"
-    },
-    {
-      "topic": "books",
-      "title": "Lit Hub Daily: December 22, 2026",
-      "source": "Literary Hub (영문)",
-      "url": "https://lithub.com/lit-hub-daily-december-22-2026/",
-      "publishedAt": "2026-12-22T11:30:47Z"
+      "title": "사케와 종이, 손으로 빚은 사가의 걸작 [일본 사가현 문화 기행 ①]",
+      "source": "트래비 해외여행",
+      "url": "https://www.travie.com/news/articleView.html?idxno=56341",
+      "publishedAt": "2026-12-22T23:00:00Z",
+      "preview": {
+        "file": "00baeaf7a29063ae19b6eaed.jpg",
+        "source": "og"
+      }
     },
     {
       "topic": "technology",
       "title": "[영상] ‘더 퍼스트 룩 2027’에서 만날 새로운 경험의 시작, 비스포크 AI",
       "source": "삼성전자 뉴스룸",
       "url": "https://news.samsung.com/kr/%ec%98%81%ec%83%81-%eb%8d%94-%ed%8d%bc%ec%8a%a4%ed%8a%b8-%eb%a3%a9-2027%ec%97%90%ec%84%9c-%eb%a7%8c%eb%82%a0-%ec%83%88%eb%a1%9c%ec%9a%b4-%ea%b2%bd%ed%97%98%ec%9d%98-%ec%8b%9c",
-      "publishedAt": "2026-12-22T11:00:00Z"
+      "publishedAt": "2026-12-22T11:00:00Z",
+      "preview": {
+        "file": "65ee50374905f8b15d82afa3.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "travel",
+      "title": "센다이와 관련된 작품의 세계를 만나는 여행―도호쿠 최대 도시, 센다이는 어떤 곳일까?",
+      "source": "트래비 해외여행",
+      "url": "https://www.travie.com/news/articleView.html?idxno=56365",
+      "publishedAt": "2026-12-22T10:00:00Z",
+      "preview": {
+        "file": "1eef8d7a0a3c3fe61e5b058c.jpg",
+        "source": "og"
+      }
     },
     {
       "topic": "technology",
-      "title": "삼성전자 ‘DS온 마음 시네마’ 개최, 반도체 상주 협력사 임직원 가족 6만 명에 영화 선물",
-      "source": "삼성전자 뉴스룸",
-      "url": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-ds%ec%98%a8-%eb%a7%88%ec%9d%8c-%ec%8b%9c%eb%84%a4%eb%a7%88-%ea%b0%9c%ec%b5%9c-%eb%b0%98%eb%8f%84%ec%b2%b4-%ec%83%81%ec%a3%bc-%ed%98%91%eb%a0%a5",
-      "publishedAt": "2026-12-22T10:20:14Z"
+      "title": "페이퍼 제로 #4: 스캐너에 올리면 끝, 버튼 한 번으로 OCR까지",
+      "source": "토스 기술 블로그",
+      "url": "https://toss.tech/article/paper-zero-4",
+      "publishedAt": "2026-12-22T06:52:00Z",
+      "preview": {
+        "file": "f8b9f0c868dafecee0ff9a97.jpg",
+        "source": "og"
+      }
     },
     {
-      "topic": "technology",
-      "title": "[CES 2027 혁신상 수상작] LPDDR5X SOCAMM2: 저전력 모바일 메모리 기반 컴팩트 AI 서버용 모듈",
-      "source": "삼성전자 뉴스룸",
-      "url": "https://news.samsung.com/kr/ces-2027-%ed%98%81%ec%8b%a0%ec%83%81-%ec%88%98%ec%83%81%ec%9e%91-lpddr5x-socamm2-%ec%a0%80%ec%a0%84%eb%a0%a5-%eb%aa%a8%eb%b0%94%ec%9d%bc-%eb%a9%94%eb%aa%a8%eb%a6%ac-%ea%b8%b0%eb%b0%98-%ec%bb%b4",
-      "publishedAt": "2026-12-22T09:37:23Z"
+      "topic": "nature",
+      "title": "[기고] 물건을 오래, 다시 쓰는 게 더 즐거울 수 있을까?",
+      "source": "녹색연합",
+      "url": "https://www.greenkorea.org/activity/living-environment/zerowaste/121797/",
+      "publishedAt": "2026-12-22T02:33:29Z",
+      "preview": {
+        "file": "9041d79726c07d969d786df0.jpg",
+        "source": "og"
+      }
     },
     {
       "topic": "books",
-      "title": "The Most Popular Lit Hub Stories of 2026",
-      "source": "Literary Hub (영문)",
-      "url": "https://lithub.com/the-most-popular-lit-hub-stories-of-2026/",
-      "publishedAt": "2026-12-22T08:50:34Z"
+      "title": "[신간] 『필사 쫌 해본 10대』",
+      "source": "독서신문",
+      "url": "https://www.readersnews.com/news/articleView.html?idxno=201015",
+      "publishedAt": "2026-12-22T02:08:10Z",
+      "preview": {
+        "file": "111625855e5bf563a0075f30.jpg",
+        "source": "og"
+      }
     },
     {
       "topic": "books",
-      "title": "Why America Stopped Being Able to Build Things",
-      "source": "Literary Hub (영문)",
-      "url": "https://lithub.com/why-america-stopped-being-able-to-build-things/",
-      "publishedAt": "2026-12-22T08:40:54Z"
+      "title": "[신간] 『나의 뇌에 이름을 붙인다면』",
+      "source": "독서신문",
+      "url": "https://www.readersnews.com/news/articleView.html?idxno=201014",
+      "publishedAt": "2026-12-22T01:41:53Z",
+      "preview": {
+        "file": "599f235fef8e03d1d270fc8e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "페이퍼 제로 #3: 팩스로 온 서류도 종이 없이, 받는 순간부터 화면에서 처리까지",
+      "source": "토스 기술 블로그",
+      "url": "https://toss.tech/article/paper-zero-3",
+      "publishedAt": "2026-12-21T08:48:00Z",
+      "preview": {
+        "file": "380c8f3c2f35eca7f491c117.jpg",
+        "source": "og"
+      }
     },
     {
       "topic": "books",
-      "title": "All Our Feasts: In Praise of Writing About Food and Hunger",
-      "source": "Literary Hub (영문)",
-      "url": "https://lithub.com/all-our-feasts-in-praise-of-writing-about-food-and-hunger/",
-      "publishedAt": "2026-12-22T08:30:18Z"
+      "title": "[신간] 『마음 체력』",
+      "source": "독서신문",
+      "url": "https://www.readersnews.com/news/articleView.html?idxno=201010",
+      "publishedAt": "2026-12-21T02:57:19Z",
+      "preview": {
+        "file": "4efb4aca206c5ddfe8b66d06.jpg",
+        "source": "og"
+      }
     },
     {
-      "topic": "technology",
-      "title": "삼성전자, CES 2027서 3단 입체음향 사운드바 신제품 공개",
-      "source": "삼성전자 뉴스룸",
-      "url": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-ces-2027%ec%84%9c-3%eb%8b%a8-%ec%9e%85%ec%b2%b4%ec%9d%8c%ed%96%a5-%ec%82%ac%ec%9a%b4%eb%93%9c%eb%b0%94-%ec%8b%a0%ec%a0%9c%ed%92%88-%ea%b3%b5%ea%b0%9c",
-      "publishedAt": "2026-12-22T08:00:00Z"
-    },
-    {
-      "topic": "technology",
-      "title": "[기고문] 삶의 진정한 동반자가 되기 위한 조건, 신뢰",
-      "source": "삼성전자 뉴스룸",
-      "url": "https://news.samsung.com/kr/%ea%b8%b0%ea%b3%a0%eb%ac%b8-%ec%82%b6%ec%9d%98-%ec%a7%84%ec%a0%95%ed%95%9c-%eb%8f%99%eb%b0%98%ec%9e%90%ea%b0%80-%eb%90%98%ea%b8%b0-%ec%9c%84%ed%95%9c-%ec%a1%b0%ea%b1%b4-%ec%8b%a0%eb%a2%b0",
-      "publishedAt": "2026-12-22T08:00:00Z"
+      "topic": "books",
+      "title": "[신간] 『직업의 해상도』",
+      "source": "독서신문",
+      "url": "https://www.readersnews.com/news/articleView.html?idxno=201009",
+      "publishedAt": "2026-12-21T02:35:37Z",
+      "preview": {
+        "file": "82c426999d24833e77d52562.jpg",
+        "source": "og"
+      }
     },
     {
       "topic": "travel",
-      "title": "Winter walking on the Isle of Wight: ‘The famous chalk splinters of the Needles vanish into the mist’",
-      "source": "The Guardian (영문)",
-      "url": "https://www.theguardian.com/travel/2026/dec/22/winter-walking-isle-of-wight",
-      "publishedAt": "2026-12-22T07:00:59Z"
+      "title": "의자가 이렇게 멋있어도 되나? 코펜하겐에서 발견한 디자인의 매력",
+      "source": "트래비 해외여행",
+      "url": "https://www.travie.com/news/articleView.html?idxno=56292",
+      "publishedAt": "2026-12-20T23:00:00Z",
+      "preview": {
+        "file": "86b03b8ba5d9ec70fa4fe26f.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "nature",
+      "title": "[보도자료] “더 이상 핵발전 위험과 희생을 강요하지 마라!” 전국의 시민들, 부산에 모여 이재명 정부 핵폭주 규탄",
+      "source": "녹색연합",
+      "url": "https://www.greenkorea.org/activity/energy-conversion/nuclear/121820/",
+      "publishedAt": "2026-12-20T06:00:00Z",
+      "preview": {
+        "file": "a29b001d9eada843878a2ae3.jpg",
+        "source": "article"
+      }
+    },
+    {
+      "topic": "nature",
+      "title": "[후기] 사육곰, 무엇이든 물어보세요!-온라인 집담회에서 오간 질문과 답변",
+      "source": "녹색연합",
+      "url": "https://www.greenkorea.org/notice/121734/",
+      "publishedAt": "2026-12-20T00:28:34Z"
+    },
+    {
+      "topic": "nature",
+      "title": "[후기]곰의 안녕을 걱정하는 따뜻한 마음들이 모인 시간",
+      "source": "녹색연합",
+      "url": "https://www.greenkorea.org/notice/121733/",
+      "publishedAt": "2026-12-20T00:09:08Z",
+      "preview": {
+        "file": "56190a93a27f8c40b718fcdc.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "nature",
+      "title": "[후기] 해상풍력 현장 인터뷰: 바람이 부는 곳, 추자도",
+      "source": "녹색연합",
+      "url": "https://www.greenkorea.org/activity/energy-conversion/energyconversion-energy/121777/",
+      "publishedAt": "2026-12-18T07:59:00Z",
+      "preview": {
+        "file": "560390d1aeaf288a3f339c28.jpg",
+        "source": "article"
+      }
+    },
+    {
+      "topic": "books",
+      "title": "[신간] 『우정을 업데이트하겠습니까』",
+      "source": "독서신문",
+      "url": "https://www.readersnews.com/news/articleView.html?idxno=201006",
+      "publishedAt": "2026-12-18T01:52:01Z",
+      "preview": {
+        "file": "aa290ce8c1735fec7bcb001d.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "books",
+      "title": "[신간] 『AI 시대, 시험의 종말과 미래 교육의 새로운 길』",
+      "source": "독서신문",
+      "url": "https://www.readersnews.com/news/articleView.html?idxno=201005",
+      "publishedAt": "2026-12-18T01:36:46Z",
+      "preview": {
+        "file": "cd899a217c0552046eebb894.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "books",
+      "title": "[신간] 『사람을 읽는 리더』",
+      "source": "독서신문",
+      "url": "https://www.readersnews.com/news/articleView.html?idxno=201002",
+      "publishedAt": "2026-12-17T02:21:11Z",
+      "preview": {
+        "file": "05e1bf984ab7219336012885.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "books",
+      "title": "[신간] 『생각의 법칙』",
+      "source": "독서신문",
+      "url": "https://www.readersnews.com/news/articleView.html?idxno=201001",
+      "publishedAt": "2026-12-17T01:49:11Z",
+      "preview": {
+        "file": "7397c74dca9ff0877ac78317.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "국내 최대 광학망원경에 ‘적응광학’ 첫 적용… 별 영상 3배 선명해져",
+      "source": "한국천문연구원",
+      "url": "https://www.kasi.re.kr/kor/publication/post/newsMaterial/32524",
+      "publishedAt": "2026-12-16T15:00:00Z",
+      "preview": {
+        "file": "84298491ed79c5a1bc1eebbd.jpg",
+        "source": "article"
+      }
+    },
+    {
+      "topic": "nature",
+      "title": "[성명서] LNG ‘청정연료’ 명칭 삭제 환영…12차 전력수급기본계획에서도 사라져야",
+      "source": "그린피스",
+      "url": "https://www.greenpeace.org/korea/press/38972/presslease-lng-not-clean/",
+      "publishedAt": "2026-12-16T05:10:41Z"
+    },
+    {
+      "topic": "books",
+      "title": "[신간] 『나중엔 다들 반대했었다고 말할 것이다』",
+      "source": "독서신문",
+      "url": "https://www.readersnews.com/news/articleView.html?idxno=200995",
+      "publishedAt": "2026-12-16T02:21:07Z",
+      "preview": {
+        "file": "14a5c71a9b2f50983c72ae11.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "books",
+      "title": "[신간] 『우리의 슬픔은 날개도 지느러미도 없어서』",
+      "source": "독서신문",
+      "url": "https://www.readersnews.com/news/articleView.html?idxno=200994",
+      "publishedAt": "2026-12-16T02:01:06Z",
+      "preview": {
+        "file": "5b2c249b59ecb98643855963.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "nature",
+      "title": "그린피스의 새로운 환경감시선, 처음으로 바다에 뜨다",
+      "source": "그린피스",
+      "url": "https://www.greenpeace.org/korea/update/38965/blog-etc-new-ship/",
+      "publishedAt": "2026-12-15T09:01:54Z",
+      "preview": {
+        "file": "cd5f25ceb7f9d800a16ee4a1.jpg",
+        "source": "og"
+      }
     },
     {
       "topic": "games",
-      "title": "2026 XBOX Console Experience Wrap Up | Official XBOX Podcast",
-      "source": "Xbox Wire",
-      "url": "https://news.xbox.com/en-us/2026/12/21/2026-xbox-console-experience-wrap-up-official-xbox-podcast/",
-      "publishedAt": "2026-12-21T18:05:00Z"
+      "title": "언틸 던 2, 신규 게임플레이 및 사운드트랙 상세 정보 공개",
+      "source": "플레이스테이션 블로그",
+      "url": "https://blog.ko.playstation.com/2026/12/15/20261214-ud/",
+      "publishedAt": "2026-12-15T03:23:44Z",
+      "preview": {
+        "file": "e1634f448f7b3426435f049f.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "travel",
+      "title": "익숙한 하코다테, 낯선 홋카이도 남부를 만나다",
+      "source": "트래비 해외여행",
+      "url": "https://www.travie.com/news/articleView.html?idxno=56311",
+      "publishedAt": "2026-12-15T00:30:00Z",
+      "preview": {
+        "file": "0d6a6dcb9a5c8ce8826d6705.jpg",
+        "source": "og"
+      }
     },
     {
       "topic": "games",
-      "title": "Tagah Joins Avatar Legends: The Fighting Game on PS5",
-      "source": "PlayStation.Blog",
-      "url": "https://blog.playstation.com/2026/12/21/tagah-joins-avatar-legends-the-fighting-game-on-ps5/",
-      "publishedAt": "2026-12-21T17:00:40Z"
+      "title": "PlayStation Store: 2026년 11월 다운로드 순위",
+      "source": "플레이스테이션 블로그",
+      "url": "https://blog.ko.playstation.com/2026/12/14/20261214-top/",
+      "publishedAt": "2026-12-14T09:07:49Z",
+      "preview": {
+        "file": "db1c60b37a8fe9b2749ee8f2.jpg",
+        "source": "og"
+      }
     },
     {
       "topic": "games",
-      "title": "S.T.A.L.K.E.R. 2 mods arrive on PS5, ready to install today",
-      "source": "PlayStation.Blog",
-      "url": "https://blog.playstation.com/2026/12/21/s-t-a-l-k-e-r-2-mods-arrive-on-ps5-ready-to-install-today/",
-      "publishedAt": "2026-12-21T15:00:28Z"
+      "title": "12월 PlayStation Plus 게임 카탈로그: 아스트로봇, Mass Effect Legendary Edition, 진・삼국무쌍: ORIGINS 등",
+      "source": "플레이스테이션 블로그",
+      "url": "https://blog.ko.playstation.com/2026/12/14/20261214-psplus/",
+      "publishedAt": "2026-12-14T09:07:42Z",
+      "preview": {
+        "file": "ed0733e93b4f885c7761a463.jpg",
+        "source": "og"
+      }
     },
     {
       "topic": "games",
-      "title": "Four Generations of XBOX, One Game Pass Subscription, and Countless Ways to Play This Holiday",
-      "source": "Xbox Wire",
-      "url": "https://news.xbox.com/en-us/2026/12/21/four-generations-xbox-game-pass-holiday/",
-      "publishedAt": "2026-12-21T14:00:00Z"
+      "title": "오토마톤의 침공 개시, Helldivers 2 대규모 업데이트 멸망의 날개 지금 이용 가능",
+      "source": "플레이스테이션 블로그",
+      "url": "https://blog.ko.playstation.com/2026/12/14/20261214-helldivers2/",
+      "publishedAt": "2026-12-14T09:07:31Z",
+      "preview": {
+        "file": "eecff34304c3af3e5309d394.jpg",
+        "source": "og"
+      }
     },
     {
       "topic": "games",
-      "title": "PlayStation Store’s Holiday Sale promotion starts December 21",
-      "source": "PlayStation.Blog",
-      "url": "https://blog.playstation.com/2026/12/21/playstation-stores-holiday-sale-promotion-starts-december-21/",
-      "publishedAt": "2026-12-21T13:00:13Z"
+      "title": "사로스, 라훌 콜리와 Housemarque가 함께 완성한 아르준 데브라지",
+      "source": "플레이스테이션 블로그",
+      "url": "https://blog.ko.playstation.com/2026/12/14/20261214-saros/",
+      "publishedAt": "2026-12-14T09:07:26Z",
+      "preview": {
+        "file": "74dd72445917e37ac70fc71a.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "nature",
+      "title": "[공지] 2024년 후원 안내 전화 이전 수탁업체의 개인정보 유출 안내",
+      "source": "그린피스",
+      "url": "https://www.greenpeace.org/korea/update/38945/notice-20261211/",
+      "publishedAt": "2026-12-11T06:20:43Z",
+      "preview": {
+        "file": "66ec884961883c9b1b108d24.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "nature",
+      "title": "우리 몸을 속이는 가짜 호르몬… 산부인과 조현희 원장이 본 플라스틱의 민낯",
+      "source": "그린피스",
+      "url": "https://www.greenpeace.org/korea/update/38930/blog-plastic-interview-dr-cho-hyun-hee-plasticd-hormones/",
+      "publishedAt": "2026-12-11T05:51:03Z",
+      "preview": {
+        "file": "463840760d7ba0d3e4ef2d14.jpg",
+        "source": "og"
+      }
     },
     {
       "topic": "games",
-      "title": "Gear Up For The Holidays With XBOX Accessories",
-      "source": "Xbox Wire",
-      "url": "https://news.xbox.com/en-us/2026/12/21/designed-for-xbox-holiday-gift-guide-2026/",
-      "publishedAt": "2026-12-21T13:00:00Z"
+      "title": "갓 오브 워 라우페이, 페이의 강력한 마법을 보여주는 신규 스토리 트레일러 공개",
+      "source": "플레이스테이션 블로그",
+      "url": "https://blog.ko.playstation.com/2026/12/11/20261211-laufey/",
+      "publishedAt": "2026-12-11T04:43:42Z",
+      "preview": {
+        "file": "9635f98200b9c94d55e40783.jpg",
+        "source": "og"
+      }
     },
     {
       "topic": "travel",
-      "title": "Celebrating the winter solstice at Avebury, Wiltshire: ‘We watch the light drift into the darkness’",
-      "source": "The Guardian (영문)",
-      "url": "https://www.theguardian.com/travel/2026/dec/21/celebrating-winter-solstice-avebury-wiltshire",
-      "publishedAt": "2026-12-21T07:00:28Z"
+      "title": "10년 차 여행 기자가 살아보고 싶은 도시는 어딜까?",
+      "source": "트래비 해외여행",
+      "url": "https://www.travie.com/news/articleView.html?idxno=56291",
+      "publishedAt": "2026-12-11T02:29:19Z",
+      "preview": {
+        "file": "08f1ae5d17050bb4f4049e3f.jpg",
+        "source": "og"
+      }
     },
     {
       "topic": "travel",
-      "title": "Our 26 favourite travel discoveries of 2026",
-      "source": "The Guardian (영문)",
-      "url": "https://www.theguardian.com/travel/2026/dec/19/best-travel-discoveries-2026",
-      "publishedAt": "2026-12-19T07:00:31Z"
+      "title": "덴마크 코펜하겐에 남은 왕실의 시간",
+      "source": "트래비 해외여행",
+      "url": "https://www.travie.com/news/articleView.html?idxno=56290",
+      "publishedAt": "2026-12-09T08:14:44Z",
+      "preview": {
+        "file": "cd3928bff3fc9bc6af328493.jpg",
+        "source": "og"
+      }
     },
     {
-      "topic": "games",
-      "title": "Expanding the Worlds of Halo and Warcraft with Skydance",
-      "source": "Xbox Wire",
-      "url": "https://news.xbox.com/en-us/2026/12/18/expanding-the-worlds-of-halo-and-warcraft-with-skydance/",
-      "publishedAt": "2026-12-19T01:42:00Z"
-    },
-    {
-      "topic": "travel",
-      "title": "‘It was like stumbling upon an old Hollywood set’: readers’ favourite travel discoveries of 2026",
-      "source": "The Guardian (영문)",
-      "url": "https://www.theguardian.com/travel/2026/dec/18/readers-favourite-travel-discoveries-of-2026",
-      "publishedAt": "2026-12-18T07:00:01Z"
-    },
-    {
-      "topic": "food",
-      "title": "dinner party pot roast",
-      "source": "Smitten Kitchen (영문)",
-      "url": "https://smittenkitchen.com/2026/12/dinner-party-pot-roast/",
-      "publishedAt": "2026-12-15T17:05:48Z"
+      "topic": "science",
+      "title": "우리 기술로 우주서 오로라 관측… 로키츠 발사 1주년",
+      "source": "한국천문연구원",
+      "url": "https://www.kasi.re.kr/kor/publication/post/newsMaterial/32517",
+      "publishedAt": "2026-12-02T15:00:00Z",
+      "preview": {
+        "file": "4c3292c68e6ca55bf8be0632.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
-      "title": "A cosy retreat in the birthplace of British tourism: a wintry weekend in Ross-on-Wye’s newest bolthole",
-      "source": "The Guardian (영문)",
-      "url": "https://www.theguardian.com/travel/2026/dec/15/weekend-break-ross-on-wye-herefordshire-birthplace-british-tourism",
-      "publishedAt": "2026-12-15T07:00:14Z"
+      "title": "올겨울엔 통영의 '이 섬들'로 떠나겠어요",
+      "source": "트래비 국내여행",
+      "url": "https://www.travie.com/news/articleView.html?idxno=56257",
+      "publishedAt": "2026-12-01T22:50:00Z",
+      "preview": {
+        "file": "6cba4a19d136c5289a4b50d8.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "대전시와 함께하는 스페이스 아카데미 개최",
+      "source": "한국천문연구원",
+      "url": "https://www.kasi.re.kr/kor/publication/post/newsMaterial/32498",
+      "publishedAt": "2026-11-16T15:00:00Z"
     },
     {
       "topic": "travel",
-      "title": "Viking festivals and glorious night skies: the dark drama of Shetland in winter",
-      "source": "The Guardian (영문)",
-      "url": "https://www.theguardian.com/travel/2026/dec/13/shetland-winter-holiday-viking-festival",
-      "publishedAt": "2026-12-13T07:00:01Z"
+      "title": "배로 10분, 야생의 섬으로",
+      "source": "트래비 국내여행",
+      "url": "https://www.travie.com/news/articleView.html?idxno=56175",
+      "publishedAt": "2026-11-09T20:30:00Z",
+      "preview": {
+        "file": "4b97d845939c99396e7aecb8.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "“별 보는 청소년들 다 모여라!”",
+      "source": "한국천문연구원",
+      "url": "https://www.kasi.re.kr/kor/publication/post/newsMaterial/32490",
+      "publishedAt": "2026-11-03T15:00:00Z",
+      "preview": {
+        "file": "b1b3b240bef67cbc9e43ce4b.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
-      "title": "15 grand hotels with great winter deals in the UK, France, Spain, Italy and Portugal",
-      "source": "The Guardian (영문)",
-      "url": "https://www.theguardian.com/travel/ng-interactive/2026/dec/12/grand-hotels-great-winter-deals-uk-france-spain-italy-portugal",
-      "publishedAt": "2026-12-12T07:00:31Z"
+      "title": "금오열도 끝단에 머문, 해식의 기록",
+      "source": "트래비 국내여행",
+      "url": "https://www.travie.com/news/articleView.html?idxno=56133",
+      "publishedAt": "2026-10-28T21:30:00Z",
+      "preview": {
+        "file": "fcc2f678e70fef0a565d0088.jpg",
+        "source": "og"
+      }
     },
     {
       "topic": "travel",
-      "title": "‘A glorious pre-Christmas experience’: readers’ favourite winter breaks in the UK",
-      "source": "The Guardian (영문)",
-      "url": "https://www.theguardian.com/travel/2026/dec/11/readers-travel-tips-favourite-winter-uk-holidays-christmas",
-      "publishedAt": "2026-12-11T07:00:50Z"
+      "title": "영주, 안빈낙도의 길을 걷다",
+      "source": "트래비 국내여행",
+      "url": "https://www.travie.com/news/articleView.html?idxno=56132",
+      "publishedAt": "2026-10-27T22:10:00Z",
+      "preview": {
+        "file": "c7a653eb7158395229065afd.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "암흑물질은 정말 우리가 생각하는 ‘물질’일까?",
+      "source": "한국천문연구원",
+      "url": "https://www.kasi.re.kr/kor/publication/post/newsMaterial/32486",
+      "publishedAt": "2026-10-27T15:00:00Z",
+      "preview": {
+        "file": "8e754c4bd0b63aa88074a9b3.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
-      "title": "Get cosy round the campfire: 10 of the best UK campsites for winter",
-      "source": "The Guardian (영문)",
-      "url": "https://www.theguardian.com/travel/2026/dec/10/best-uk-campsites-winter-pods-glamping",
-      "publishedAt": "2026-12-10T07:00:20Z"
+      "title": "제주 원도심 야경 산책",
+      "source": "트래비 국내여행",
+      "url": "https://www.travie.com/news/articleView.html?idxno=56131",
+      "publishedAt": "2026-10-26T21:50:00Z",
+      "preview": {
+        "file": "5af9dee1df7177b0fcae7316.jpg",
+        "source": "og"
+      }
     },
     {
-      "topic": "food",
-      "title": "chocolate pecan pie bars",
-      "source": "Smitten Kitchen (영문)",
-      "url": "https://smittenkitchen.com/2026/11/chocolate-pecan-pie-bars/",
-      "publishedAt": "2026-11-19T23:00:45Z"
+      "topic": "travel",
+      "title": "새로운 세종 여행법",
+      "source": "트래비 국내여행",
+      "url": "https://www.travie.com/news/articleView.html?idxno=56111",
+      "publishedAt": "2026-10-21T03:00:00Z",
+      "preview": {
+        "file": "d4fefc8b5aad9f5b51130a46.jpg",
+        "source": "og"
+      }
     },
     {
-      "topic": "food",
-      "title": "skillet pierogi with mushrooms",
-      "source": "Smitten Kitchen (영문)",
-      "url": "https://smittenkitchen.com/2026/10/skillet-pierogi-with-mushrooms/",
-      "publishedAt": "2026-10-21T15:25:02Z"
-    },
-    {
-      "topic": "food",
-      "title": "simple chicken tacos",
-      "source": "Smitten Kitchen (영문)",
-      "url": "https://smittenkitchen.com/2026/09/simple-chicken-tacos/",
-      "publishedAt": "2026-09-30T21:00:08Z"
-    },
-    {
-      "topic": "food",
-      "title": "tomato risotto with frizzled red onions",
-      "source": "Smitten Kitchen (영문)",
-      "url": "https://smittenkitchen.com/2026/09/tomato-risotto-with-frizzled-red-onions/",
-      "publishedAt": "2026-09-16T15:28:36Z"
-    },
-    {
-      "topic": "food",
-      "title": "peach cobbler loaf",
-      "source": "Smitten Kitchen (영문)",
-      "url": "https://smittenkitchen.com/2026/08/peach-cobbler-loaf/",
-      "publishedAt": "2026-08-28T12:07:56Z"
-    },
-    {
-      "topic": "food",
-      "title": "cucumber salad with sesame and rice vinegar",
-      "source": "Smitten Kitchen (영문)",
-      "url": "https://smittenkitchen.com/2026/08/cucumber-salad-with-sesame-and-rice-vinegar/",
-      "publishedAt": "2026-08-12T19:51:18Z"
-    },
-    {
-      "topic": "food",
-      "title": "spaghetti aglio e olio",
-      "source": "Smitten Kitchen (영문)",
-      "url": "https://smittenkitchen.com/2026/07/spaghetti-aglio-e-olio/",
-      "publishedAt": "2026-07-28T20:15:40Z"
-    },
-    {
-      "topic": "food",
-      "title": "house lemonade",
-      "source": "Smitten Kitchen (영문)",
-      "url": "https://smittenkitchen.com/2026/07/house-lemonade/",
-      "publishedAt": "2026-07-17T14:23:19Z"
-    },
-    {
-      "topic": "food",
-      "title": "hot dogs with vinegared iceberg and potato chips",
-      "source": "Smitten Kitchen (영문)",
-      "url": "https://smittenkitchen.com/2026/07/hot-dogs-with-vinegared-iceberg-and-potato-chips/",
-      "publishedAt": "2026-07-01T17:58:36Z"
+      "topic": "science",
+      "title": "천문연, 유럽과 손잡고 목성 탐사선 정밀 추적 나선다",
+      "source": "한국천문연구원",
+      "url": "https://www.kasi.re.kr/kor/publication/post/newsMaterial/32472",
+      "publishedAt": "2026-10-12T15:00:00Z",
+      "preview": {
+        "file": "66b3011865afdedfc255119c.jpg",
+        "source": "article"
+      }
     }
   ]
 }

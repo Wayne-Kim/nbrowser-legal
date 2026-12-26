@@ -1,0 +1,715 @@
+{
+  "version": 1,
+  "language": "cy",
+  "updatedAt": "2026-12-26T10:30:59Z",
+  "items": [
+    {
+      "topic": "technology",
+      "source": "Wicipedia",
+      "title": "Ffôn",
+      "url": "https://cy.wikipedia.org/wiki/Ff%C3%B4n",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f1651b4c84c810060bf10384.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wicipedia",
+      "title": "Awyren",
+      "url": "https://cy.wikipedia.org/wiki/Awyren",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "37d751e9d928f8b7402d08f2.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wicipedia",
+      "title": "Modur trydan",
+      "url": "https://cy.wikipedia.org/wiki/Modur_trydan",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "324203935d3cf5d8556e756a.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wicipedia",
+      "title": "Camera",
+      "url": "https://cy.wikipedia.org/wiki/Camera",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "62b818e752f60863cd8d0892.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wicipedia",
+      "title": "Beic",
+      "url": "https://cy.wikipedia.org/wiki/Beic",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Wicipedia",
+      "title": "Ffôn clyfar",
+      "url": "https://cy.wikipedia.org/wiki/Ff%C3%B4n_clyfar",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Wicipedia",
+      "title": "Y rhyngrwyd",
+      "url": "https://cy.wikipedia.org/wiki/Y_rhyngrwyd",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Wicipedia",
+      "title": "Telesgop",
+      "url": "https://cy.wikipedia.org/wiki/Telesgop",
+      "publishedAt": null
+    },
+    {
+      "topic": "science",
+      "source": "Wicipedia",
+      "title": "Haul",
+      "url": "https://cy.wikipedia.org/wiki/Haul",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "6df1b991d17a09f3e37a92ff.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wicipedia",
+      "title": "Y Ddaear",
+      "url": "https://cy.wikipedia.org/wiki/Y_Ddaear",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "15f3bfa58311aea6b0e74065.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wicipedia",
+      "title": "Sadwrn (planed)",
+      "url": "https://cy.wikipedia.org/wiki/Sadwrn_(planed)",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ade5aa0b4c2467eae4d2b228.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wicipedia",
+      "title": "Mawrth (planed)",
+      "url": "https://cy.wikipedia.org/wiki/Mawrth_(planed)",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f8eab215aac4a69cefae567c.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wicipedia",
+      "title": "Lleuad",
+      "url": "https://cy.wikipedia.org/wiki/Lleuad",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ed92f5e37e2cff26fd156864.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wicipedia",
+      "title": "Iau (planed)",
+      "url": "https://cy.wikipedia.org/wiki/Iau_(planed)",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "1a8bea083268ce61784a0f28.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wicipedia",
+      "title": "Trowynt",
+      "url": "https://cy.wikipedia.org/wiki/Trowynt",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "744db8bf84bc46ce9f557877.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wicipedia",
+      "title": "Galaeth y Llwybr Llaethog",
+      "url": "https://cy.wikipedia.org/wiki/Galaeth_y_Llwybr_Llaethog",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "d6c3dd79c42a502635ed3d8e.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wicipedia",
+      "title": "Gwyddbwyll",
+      "url": "https://cy.wikipedia.org/wiki/Gwyddbwyll",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "d3b837d34dd3fcb0b710a309.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wicipedia",
+      "title": "Cerdyn chwarae",
+      "url": "https://cy.wikipedia.org/wiki/Cerdyn_chwarae",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "1ef7df0156b8a1d42932ce91.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wicipedia",
+      "title": "Gêm",
+      "url": "https://cy.wikipedia.org/wiki/G%C3%AAm",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ca88247c5eefa5a4c7062db2.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wicipedia",
+      "title": "Monopoly",
+      "url": "https://cy.wikipedia.org/wiki/Monopoly",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Wicipedia",
+      "title": "Gêm fideo",
+      "url": "https://cy.wikipedia.org/wiki/G%C3%AAm_fideo",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Wicipedia",
+      "title": "Dis",
+      "url": "https://cy.wikipedia.org/wiki/Dis",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Wicipedia",
+      "title": "Swdocw",
+      "url": "https://cy.wikipedia.org/wiki/Swdocw",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Wicipedia",
+      "title": "Ciwb Rubik",
+      "url": "https://cy.wikipedia.org/wiki/Ciwb_Rubik",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "Wicipedia",
+      "title": "Mynydd Chomolungma",
+      "url": "https://cy.wikipedia.org/wiki/Mynydd_Chomolungma",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "24e136b6ce1e462922ac2a8f.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wicipedia",
+      "title": "Himalaya",
+      "url": "https://cy.wikipedia.org/wiki/Himalaya",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "abf8e94495c86a711e154ce9.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wicipedia",
+      "title": "Paris",
+      "url": "https://cy.wikipedia.org/wiki/Paris",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a41234a7f01677df74a1cd73.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wicipedia",
+      "title": "Angkor Wat",
+      "url": "https://cy.wikipedia.org/wiki/Angkor_Wat",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "7fa66197f3d028e14201a0ec.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wicipedia",
+      "title": "Tŵr Eiffel",
+      "url": "https://cy.wikipedia.org/wiki/T%C5%B5r_Eiffel",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e0d42602da34ded22050b3f9.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wicipedia",
+      "title": "Mur Mawr Tsieina",
+      "url": "https://cy.wikipedia.org/wiki/Mur_Mawr_Tsieina",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "1b028f679ba90a7db9ddef8a.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wicipedia",
+      "title": "Kyoto",
+      "url": "https://cy.wikipedia.org/wiki/Kyoto",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "18ed16cc76f8d325be40594c.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wicipedia",
+      "title": "Machu Picchu",
+      "url": "https://cy.wikipedia.org/wiki/Machu_Picchu",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "28cf4287cc305f0e923baa4d.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wicipedia",
+      "title": "Coffi",
+      "url": "https://cy.wikipedia.org/wiki/Coffi",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b8ac11f2452db8dc50348010.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wicipedia",
+      "title": "Bara",
+      "url": "https://cy.wikipedia.org/wiki/Bara",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a020036ade7c966b80f76332.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wicipedia",
+      "title": "Mêl",
+      "url": "https://cy.wikipedia.org/wiki/M%C3%AAl",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "644ee54d9c226a6fb71ab85e.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wicipedia",
+      "title": "Swshi",
+      "url": "https://cy.wikipedia.org/wiki/Swshi",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "bf2a5f3d653aaf809101e2dd.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wicipedia",
+      "title": "Cawl",
+      "url": "https://cy.wikipedia.org/wiki/Cawl",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "8785a6ba20a5eb8ea38258f9.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wicipedia",
+      "title": "Kimchi",
+      "url": "https://cy.wikipedia.org/wiki/Kimchi",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "622a7dd54c118b126fcaaeda.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wicipedia",
+      "title": "Te",
+      "url": "https://cy.wikipedia.org/wiki/Te",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "Wicipedia",
+      "title": "Pitsa",
+      "url": "https://cy.wikipedia.org/wiki/Pitsa",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Wicipedia",
+      "title": "Celf",
+      "url": "https://cy.wikipedia.org/wiki/Celf",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c140dc64866dafe996195cfd.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wicipedia",
+      "title": "Opera",
+      "url": "https://cy.wikipedia.org/wiki/Opera",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "d4902abae899c7e30ac5ddda.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wicipedia",
+      "title": "Crochenwaith",
+      "url": "https://cy.wikipedia.org/wiki/Crochenwaith",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "4a35761f8177cdd814a23a3c.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wicipedia",
+      "title": "Theatr",
+      "url": "https://cy.wikipedia.org/wiki/Theatr",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "00720d1cf3b603e12c27296e.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wicipedia",
+      "title": "Peintio",
+      "url": "https://cy.wikipedia.org/wiki/Peintio",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "156db340bce6a220d7131fb4.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wicipedia",
+      "title": "Cerddoriaeth",
+      "url": "https://cy.wikipedia.org/wiki/Cerddoriaeth",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Wicipedia",
+      "title": "Dawns",
+      "url": "https://cy.wikipedia.org/wiki/Dawns",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Wicipedia",
+      "title": "Ffidil",
+      "url": "https://cy.wikipedia.org/wiki/Ffidil",
+      "publishedAt": null
+    },
+    {
+      "topic": "books",
+      "source": "Wicipedia",
+      "title": "Hamlet",
+      "url": "https://cy.wikipedia.org/wiki/Hamlet",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3b3cb5e9e1ec01c1f7756db7.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wicipedia",
+      "title": "William Shakespeare",
+      "url": "https://cy.wikipedia.org/wiki/William_Shakespeare",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b41735d1ca926490b74dd882.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wicipedia",
+      "title": "Don Quixote",
+      "url": "https://cy.wikipedia.org/wiki/Don_Quixote",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "9d52096943433641f4ba528c.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wicipedia",
+      "title": "Gwyddoniadur",
+      "url": "https://cy.wikipedia.org/wiki/Gwyddoniadur",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "27b1539bf62ff5f0e00ec4f4.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wicipedia",
+      "title": "Odyseia",
+      "url": "https://cy.wikipedia.org/wiki/Odyseia",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e1caf020ca9a2d34b4210790.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wicipedia",
+      "title": "Mahabharata",
+      "url": "https://cy.wikipedia.org/wiki/Mahabharata",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f73a243293d9dd25ae33bd76.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wicipedia",
+      "title": "Llyfrgell",
+      "url": "https://cy.wikipedia.org/wiki/Llyfrgell",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "db1eb3052496dc9ed1a9697e.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wicipedia",
+      "title": "Pride and Prejudice",
+      "url": "https://cy.wikipedia.org/wiki/Pride_and_Prejudice",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f4bfb2c62e25b37945a62188.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wicipedia",
+      "title": "Gymnasteg",
+      "url": "https://cy.wikipedia.org/wiki/Gymnasteg",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "1bfbc632c15800c8a1275780.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wicipedia",
+      "title": "Criced",
+      "url": "https://cy.wikipedia.org/wiki/Criced",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ec4f57a67c4bb992057fe4b8.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wicipedia",
+      "title": "Tenis",
+      "url": "https://cy.wikipedia.org/wiki/Tenis",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a631f4590a35fdc5db48c370.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wicipedia",
+      "title": "Pêl-fas",
+      "url": "https://cy.wikipedia.org/wiki/P%C3%AAl-fas",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "1729f85b3c18003e35f86969.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wicipedia",
+      "title": "Gemau Olympaidd Modern",
+      "url": "https://cy.wikipedia.org/wiki/Gemau_Olympaidd_Modern",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Wicipedia",
+      "title": "Pêl-droed",
+      "url": "https://cy.wikipedia.org/wiki/P%C3%AAl-droed",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Wicipedia",
+      "title": "Saethyddiaeth",
+      "url": "https://cy.wikipedia.org/wiki/Saethyddiaeth",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Wicipedia",
+      "title": "Seiclo",
+      "url": "https://cy.wikipedia.org/wiki/Seiclo",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Wicipedia",
+      "title": "Tegeirian",
+      "url": "https://cy.wikipedia.org/wiki/Tegeirian",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "97f5f21cfbc5faaebb1a3429.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wicipedia",
+      "title": "Morfil Glas",
+      "url": "https://cy.wikipedia.org/wiki/Morfil_Glas",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "dd4e4d145a7dd115cc57763d.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wicipedia",
+      "title": "Aderyn y si",
+      "url": "https://cy.wikipedia.org/wiki/Aderyn_y_si",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "cafcaf61c8c49a34c92808e2.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wicipedia",
+      "title": "Dolffin",
+      "url": "https://cy.wikipedia.org/wiki/Dolffin",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "2e381781c7a2642b2d83f2bb.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wicipedia",
+      "title": "Arth wen",
+      "url": "https://cy.wikipedia.org/wiki/Arth_wen",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3bbb22fdde7125a10fbf13d8.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wicipedia",
+      "title": "Glöyn byw",
+      "url": "https://cy.wikipedia.org/wiki/Gl%C3%B6yn_byw",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Wicipedia",
+      "title": "Jiráff",
+      "url": "https://cy.wikipedia.org/wiki/Jir%C3%A1ff",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Wicipedia",
+      "title": "Eliffant",
+      "url": "https://cy.wikipedia.org/wiki/Eliffant",
+      "publishedAt": null
+    }
+  ]
+}

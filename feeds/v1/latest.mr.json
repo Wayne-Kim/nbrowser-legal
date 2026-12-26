@@ -1,0 +1,667 @@
+{
+  "version": 1,
+  "language": "mr",
+  "updatedAt": "2026-12-26T10:30:59Z",
+  "items": [
+    {
+      "topic": "technology",
+      "source": "विकिपीडिया",
+      "title": "सौर सेल",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%B8%E0%A5%8C%E0%A4%B0_%E0%A4%B8%E0%A5%87%E0%A4%B2",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "90faf040f702691ca94afc4a.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "विकिपीडिया",
+      "title": "सांगकाम्या",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%B8%E0%A4%BE%E0%A4%82%E0%A4%97%E0%A4%95%E0%A4%BE%E0%A4%AE%E0%A5%8D%E0%A4%AF%E0%A4%BE",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c03a6b0c5bd53dc1abfdaa95.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "विकिपीडिया",
+      "title": "अंतराळयान",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%85%E0%A4%82%E0%A4%A4%E0%A4%B0%E0%A4%BE%E0%A4%B3%E0%A4%AF%E0%A4%BE%E0%A4%A8",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "7a308bd228e01d2657ff88ec.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "विकिपीडिया",
+      "title": "संगणक विज्ञान",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%B8%E0%A4%82%E0%A4%97%E0%A4%A3%E0%A4%95_%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "विकिपीडिया",
+      "title": "महाजाल",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%9C%E0%A4%BE%E0%A4%B2",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "विकिपीडिया",
+      "title": "सूक्ष्मदर्शक",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A5%8D%E0%A4%AE%E0%A4%A6%E0%A4%B0%E0%A5%8D%E0%A4%B6%E0%A4%95",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "विकिपीडिया",
+      "title": "छापखाना",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%9B%E0%A4%BE%E0%A4%AA%E0%A4%96%E0%A4%BE%E0%A4%A8%E0%A4%BE",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "विकिपीडिया",
+      "title": "कॅमेरा",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%95%E0%A5%85%E0%A4%AE%E0%A5%87%E0%A4%B0%E0%A4%BE",
+      "publishedAt": null
+    },
+    {
+      "topic": "science",
+      "source": "विकिपीडिया",
+      "title": "मंगळ ग्रह",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%AE%E0%A4%82%E0%A4%97%E0%A4%B3_%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%B9",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "80e92e5998abb0492c96cd81.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "विकिपीडिया",
+      "title": "गुरू ग्रह",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%97%E0%A5%81%E0%A4%B0%E0%A5%82_%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%B9",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "1a8bea083268ce61784a0f28.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "विकिपीडिया",
+      "title": "सूर्य",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%B8%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%AF",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ba870c8f867a67653b875819.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "विकिपीडिया",
+      "title": "शनी ग्रह",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%B6%E0%A4%A8%E0%A5%80_%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%B9",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ade5aa0b4c2467eae4d2b228.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "विकिपीडिया",
+      "title": "आकाशगंगा",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%86%E0%A4%95%E0%A4%BE%E0%A4%B6%E0%A4%97%E0%A4%82%E0%A4%97%E0%A4%BE",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "695d294c9fad5d8e9d3b2b67.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "विकिपीडिया",
+      "title": "चंद्र",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%9A%E0%A4%82%E0%A4%A6%E0%A5%8D%E0%A4%B0",
+      "publishedAt": null
+    },
+    {
+      "topic": "science",
+      "source": "विकिपीडिया",
+      "title": "सूर्यमाला",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%B8%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A4%BE%E0%A4%B2%E0%A4%BE",
+      "publishedAt": null
+    },
+    {
+      "topic": "science",
+      "source": "विकिपीडिया",
+      "title": "गुरुत्वाकर्षण",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%97%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%A4%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%95%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%A3",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "विकिपीडिया",
+      "title": "व्हिडिओ गेम",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%B5%E0%A5%8D%E0%A4%B9%E0%A4%BF%E0%A4%A1%E0%A4%BF%E0%A4%93_%E0%A4%97%E0%A5%87%E0%A4%AE",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "783bb8645672b5446fae5aed.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "विकिपीडिया",
+      "title": "लपाछपी",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%B2%E0%A4%AA%E0%A4%BE%E0%A4%9B%E0%A4%AA%E0%A5%80",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "4f435b443615bef9a6ecc2b7.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "विकिपीडिया",
+      "title": "कोडी",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%95%E0%A5%8B%E0%A4%A1%E0%A5%80",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e9409fbd25b4dc8b0104e471.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "विकिपीडिया",
+      "title": "बुद्धिबळ",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%AC%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A7%E0%A4%BF%E0%A4%AC%E0%A4%B3",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "विकिपीडिया",
+      "title": "क्रीडा",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%A1%E0%A4%BE",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "विकिपीडिया",
+      "title": "पतंग",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%AA%E0%A4%A4%E0%A4%82%E0%A4%97",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "विकिपीडिया",
+      "title": "पत्ते",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A5%87",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "विकिपीडिया",
+      "title": "सुडोकू",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%B8%E0%A5%81%E0%A4%A1%E0%A5%8B%E0%A4%95%E0%A5%82",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "विकिपीडिया",
+      "title": "एव्हरेस्ट",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%8F%E0%A4%B5%E0%A5%8D%E0%A4%B9%E0%A4%B0%E0%A5%87%E0%A4%B8%E0%A5%8D%E0%A4%9F",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a3dc31b9941354bd53d60175.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "विकिपीडिया",
+      "title": "हिमालय",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%B9%E0%A4%BF%E0%A4%AE%E0%A4%BE%E0%A4%B2%E0%A4%AF",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "abf8e94495c86a711e154ce9.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "विकिपीडिया",
+      "title": "आंग्कोर वाट",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%86%E0%A4%82%E0%A4%97%E0%A5%8D%E0%A4%95%E0%A5%8B%E0%A4%B0_%E0%A4%B5%E0%A4%BE%E0%A4%9F",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "7fa66197f3d028e14201a0ec.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "विकिपीडिया",
+      "title": "माचू पिक्चू",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%AE%E0%A4%BE%E0%A4%9A%E0%A5%82_%E0%A4%AA%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%9A%E0%A5%82",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "28cf4287cc305f0e923baa4d.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "विकिपीडिया",
+      "title": "ग्रँड कॅन्यन",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%81%E0%A4%A1_%E0%A4%95%E0%A5%85%E0%A4%A8%E0%A5%8D%E0%A4%AF%E0%A4%A8",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "0eb5d1fd569d547d6181f77d.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "विकिपीडिया",
+      "title": "चीनची भिंत",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%9A%E0%A5%80%E0%A4%A8%E0%A4%9A%E0%A5%80_%E0%A4%AD%E0%A4%BF%E0%A4%82%E0%A4%A4",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "1b028f679ba90a7db9ddef8a.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "विकिपीडिया",
+      "title": "माउंट फुजी",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%AE%E0%A4%BE%E0%A4%89%E0%A4%82%E0%A4%9F_%E0%A4%AB%E0%A5%81%E0%A4%9C%E0%A5%80",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "022a49a616fc35770f2c773b.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "विकिपीडिया",
+      "title": "पॅरिस",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%AA%E0%A5%85%E0%A4%B0%E0%A4%BF%E0%A4%B8",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "विकिपीडिया",
+      "title": "तांदूळ",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%A4%E0%A4%BE%E0%A4%82%E0%A4%A6%E0%A5%82%E0%A4%B3",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "96ba86306f69a312d3017e27.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "विकिपीडिया",
+      "title": "सुशी (खाद्यपदार्थ)",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%B8%E0%A5%81%E0%A4%B6%E0%A5%80_(%E0%A4%96%E0%A4%BE%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A4%AA%E0%A4%A6%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A5)",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a668210fed3e8dba1b69aa18.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "विकिपीडिया",
+      "title": "कॉफी",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%95%E0%A5%89%E0%A4%AB%E0%A5%80",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b8ac11f2452db8dc50348010.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "विकिपीडिया",
+      "title": "पाव (खाद्यपदार्थ)",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%AA%E0%A4%BE%E0%A4%B5_(%E0%A4%96%E0%A4%BE%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A4%AA%E0%A4%A6%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A5)",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "62a0446ea87afe4a22be73d6.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "विकिपीडिया",
+      "title": "चॉकलेट",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%9A%E0%A5%89%E0%A4%95%E0%A4%B2%E0%A5%87%E0%A4%9F",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "09c80ada6f20ae81dcb74e85.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "विकिपीडिया",
+      "title": "चहा",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%9A%E0%A4%B9%E0%A4%BE",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "विकिपीडिया",
+      "title": "आईस्क्रीम",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%86%E0%A4%88%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AE",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "विकिपीडिया",
+      "title": "मध",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%AE%E0%A4%A7",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "विकिपीडिया",
+      "title": "व्हायोलिन",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%B5%E0%A5%8D%E0%A4%B9%E0%A4%BE%E0%A4%AF%E0%A5%8B%E0%A4%B2%E0%A4%BF%E0%A4%A8",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "aab79c58044f92faf19a6e26.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "विकिपीडिया",
+      "title": "पियानो",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%AA%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%A8%E0%A5%8B",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "5c2d11b9264bd31a2d78a429.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "विकिपीडिया",
+      "title": "शिल्पकला",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%B6%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%AA%E0%A4%95%E0%A4%B2%E0%A4%BE",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "विकिपीडिया",
+      "title": "नृत्य",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%A8%E0%A5%83%E0%A4%A4%E0%A5%8D%E0%A4%AF",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "विकिपीडिया",
+      "title": "संग्रहालय",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%B8%E0%A4%82%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%B9%E0%A4%BE%E0%A4%B2%E0%A4%AF",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "विकिपीडिया",
+      "title": "कला",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%95%E0%A4%B2%E0%A4%BE",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "विकिपीडिया",
+      "title": "कुंभार",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%95%E0%A5%81%E0%A4%82%E0%A4%AD%E0%A4%BE%E0%A4%B0",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "विकिपीडिया",
+      "title": "वास्तुकला",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%81%E0%A4%95%E0%A4%B2%E0%A4%BE",
+      "publishedAt": null
+    },
+    {
+      "topic": "books",
+      "source": "विकिपीडिया",
+      "title": "रामायण",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%BE%E0%A4%AF%E0%A4%A3",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3ddd97550b765b2938fae23e.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "विकिपीडिया",
+      "title": "महाभारत",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f73a243293d9dd25ae33bd76.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "विकिपीडिया",
+      "title": "विल्यम शेक्सपिअर",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%AF%E0%A4%AE_%E0%A4%B6%E0%A5%87%E0%A4%95%E0%A5%8D%E0%A4%B8%E0%A4%AA%E0%A4%BF%E0%A4%85%E0%A4%B0",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b41735d1ca926490b74dd882.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "विकिपीडिया",
+      "title": "ज्ञानकोश",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8%E0%A4%95%E0%A5%8B%E0%A4%B6",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "27b1539bf62ff5f0e00ec4f4.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "विकिपीडिया",
+      "title": "हॅम्लेट",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%B9%E0%A5%85%E0%A4%AE%E0%A5%8D%E0%A4%B2%E0%A5%87%E0%A4%9F",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3b3cb5e9e1ec01c1f7756db7.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "विकिपीडिया",
+      "title": "प्राइड अँड प्रेज्युडीस",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%87%E0%A4%A1_%E0%A4%85%E0%A4%81%E0%A4%A1_%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%9C%E0%A5%8D%E0%A4%AF%E0%A5%81%E0%A4%A1%E0%A5%80%E0%A4%B8",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f4bfb2c62e25b37945a62188.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "विकिपीडिया",
+      "title": "डॉन क्विक्झोट",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%A1%E0%A5%89%E0%A4%A8_%E0%A4%95%E0%A5%8D%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%9D%E0%A5%8B%E0%A4%9F",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "9d52096943433641f4ba528c.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "विकिपीडिया",
+      "title": "अरेबियन नाइट्स",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%85%E0%A4%B0%E0%A5%87%E0%A4%AC%E0%A4%BF%E0%A4%AF%E0%A4%A8_%E0%A4%A8%E0%A4%BE%E0%A4%87%E0%A4%9F%E0%A5%8D%E0%A4%B8",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "74df054fc50bb5f853966cda.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "विकिपीडिया",
+      "title": "क्रिकेट",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%95%E0%A5%87%E0%A4%9F",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "862914403f5159ffa7f10cd9.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "विकिपीडिया",
+      "title": "ऑलिंपिक",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%91%E0%A4%B2%E0%A4%BF%E0%A4%82%E0%A4%AA%E0%A4%BF%E0%A4%95",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "विकिपीडिया",
+      "title": "बास्केटबॉल",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%AC%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%87%E0%A4%9F%E0%A4%AC%E0%A5%89%E0%A4%B2",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "विकिपीडिया",
+      "title": "टेबल टेनिस",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%9F%E0%A5%87%E0%A4%AC%E0%A4%B2_%E0%A4%9F%E0%A5%87%E0%A4%A8%E0%A4%BF%E0%A4%B8",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "विकिपीडिया",
+      "title": "फुटबॉल",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%AB%E0%A5%81%E0%A4%9F%E0%A4%AC%E0%A5%89%E0%A4%B2",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "विकिपीडिया",
+      "title": "धावणे",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%A7%E0%A4%BE%E0%A4%B5%E0%A4%A3%E0%A5%87",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "विकिपीडिया",
+      "title": "तिरंदाजी",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%A4%E0%A4%BF%E0%A4%B0%E0%A4%82%E0%A4%A6%E0%A4%BE%E0%A4%9C%E0%A5%80",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "विकिपीडिया",
+      "title": "बेसबॉल",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%AC%E0%A5%87%E0%A4%B8%E0%A4%AC%E0%A5%89%E0%A4%B2",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "विकिपीडिया",
+      "title": "वाघ",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%B5%E0%A4%BE%E0%A4%98",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "38b5d82983fbe6ede074d747.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "विकिपीडिया",
+      "title": "प्रचंड पांडा",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%9A%E0%A4%82%E0%A4%A1_%E0%A4%AA%E0%A4%BE%E0%A4%82%E0%A4%A1%E0%A4%BE",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f925448a5bfce7c71a5b1a93.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "विकिपीडिया",
+      "title": "हत्ती",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%B9%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A5%80",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "9971150a608663fd95dc3516.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "विकिपीडिया",
+      "title": "ध्रुवीय अस्वल",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%A7%E0%A5%8D%E0%A4%B0%E0%A5%81%E0%A4%B5%E0%A5%80%E0%A4%AF_%E0%A4%85%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%B2",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e1b9a503a90c00f3dc19e01b.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "विकिपीडिया",
+      "title": "डॉल्फिन",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%A1%E0%A5%89%E0%A4%B2%E0%A5%8D%E0%A4%AB%E0%A4%BF%E0%A4%A8",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "2e381781c7a2642b2d83f2bb.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "विकिपीडिया",
+      "title": "फुलपाखरू",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%AB%E0%A5%81%E0%A4%B2%E0%A4%AA%E0%A4%BE%E0%A4%96%E0%A4%B0%E0%A5%82",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "विकिपीडिया",
+      "title": "प्रवाळ बेटे",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B5%E0%A4%BE%E0%A4%B3_%E0%A4%AC%E0%A5%87%E0%A4%9F%E0%A5%87",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "विकिपीडिया",
+      "title": "हिमबिबट्या",
+      "url": "https://mr.wikipedia.org/wiki/%E0%A4%B9%E0%A4%BF%E0%A4%AE%E0%A4%AC%E0%A4%BF%E0%A4%AC%E0%A4%9F%E0%A5%8D%E0%A4%AF%E0%A4%BE",
+      "publishedAt": null
+    }
+  ]
+}

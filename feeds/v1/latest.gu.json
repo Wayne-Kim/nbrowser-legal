@@ -1,0 +1,461 @@
+{
+  "version": 1,
+  "language": "gu",
+  "updatedAt": "2026-12-26T10:30:59Z",
+  "items": [
+    {
+      "topic": "technology",
+      "source": "વિકિપીડિયા",
+      "title": "સંગણક",
+      "url": "https://gu.wikipedia.org/wiki/%E0%AA%B8%E0%AA%82%E0%AA%97%E0%AA%A3%E0%AA%95",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c21d6aca97f74ff632ae9eee.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "વિકિપીડિયા",
+      "title": "ઇન્ટરનેટ",
+      "url": "https://gu.wikipedia.org/wiki/%E0%AA%87%E0%AA%A8%E0%AB%8D%E0%AA%9F%E0%AA%B0%E0%AA%A8%E0%AB%87%E0%AA%9F",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "વિકિપીડિયા",
+      "title": "વિદ્યુત મોટર",
+      "url": "https://gu.wikipedia.org/wiki/%E0%AA%B5%E0%AA%BF%E0%AA%A6%E0%AB%8D%E0%AA%AF%E0%AB%81%E0%AA%A4_%E0%AA%AE%E0%AB%8B%E0%AA%9F%E0%AA%B0",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "વિકિપીડિયા",
+      "title": "ખગોળીય દૂરબીન",
+      "url": "https://gu.wikipedia.org/wiki/%E0%AA%96%E0%AA%97%E0%AB%8B%E0%AA%B3%E0%AB%80%E0%AA%AF_%E0%AA%A6%E0%AB%82%E0%AA%B0%E0%AA%AC%E0%AB%80%E0%AA%A8",
+      "publishedAt": null
+    },
+    {
+      "topic": "science",
+      "source": "વિકિપીડિયા",
+      "title": "પૃથ્વી",
+      "url": "https://gu.wikipedia.org/wiki/%E0%AA%AA%E0%AB%83%E0%AA%A5%E0%AB%8D%E0%AA%B5%E0%AB%80",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "15f3bfa58311aea6b0e74065.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "વિકિપીડિયા",
+      "title": "સૂર્ય",
+      "url": "https://gu.wikipedia.org/wiki/%E0%AA%B8%E0%AB%82%E0%AA%B0%E0%AB%8D%E0%AA%AF",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ba870c8f867a67653b875819.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "વિકિપીડિયા",
+      "title": "ગુરુત્વાકર્ષણ",
+      "url": "https://gu.wikipedia.org/wiki/%E0%AA%97%E0%AB%81%E0%AA%B0%E0%AB%81%E0%AA%A4%E0%AB%8D%E0%AA%B5%E0%AA%BE%E0%AA%95%E0%AA%B0%E0%AB%8D%E0%AA%B7%E0%AA%A3",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a4ece9f58632ae1786ab724a.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "વિકિપીડિયા",
+      "title": "શનિ (ગ્રહ)",
+      "url": "https://gu.wikipedia.org/wiki/%E0%AA%B6%E0%AA%A8%E0%AA%BF_(%E0%AA%97%E0%AB%8D%E0%AA%B0%E0%AA%B9)",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3ebdbf512dd5dcf18a188b95.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "વિકિપીડિયા",
+      "title": "મંગળ (ગ્રહ)",
+      "url": "https://gu.wikipedia.org/wiki/%E0%AA%AE%E0%AA%82%E0%AA%97%E0%AA%B3_(%E0%AA%97%E0%AB%8D%E0%AA%B0%E0%AA%B9)",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "84cddf0126ec052a53de8800.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "વિકિપીડિયા",
+      "title": "સૂર્યમંડળ",
+      "url": "https://gu.wikipedia.org/wiki/%E0%AA%B8%E0%AB%82%E0%AA%B0%E0%AB%8D%E0%AA%AF%E0%AA%AE%E0%AA%82%E0%AA%A1%E0%AA%B3",
+      "publishedAt": null
+    },
+    {
+      "topic": "science",
+      "source": "વિકિપીડિયા",
+      "title": "ધૂમકેતુ",
+      "url": "https://gu.wikipedia.org/wiki/%E0%AA%A7%E0%AB%82%E0%AA%AE%E0%AA%95%E0%AB%87%E0%AA%A4%E0%AB%81",
+      "publishedAt": null
+    },
+    {
+      "topic": "science",
+      "source": "વિકિપીડિયા",
+      "title": "ગુરુ (ગ્રહ)",
+      "url": "https://gu.wikipedia.org/wiki/%E0%AA%97%E0%AB%81%E0%AA%B0%E0%AB%81_(%E0%AA%97%E0%AB%8D%E0%AA%B0%E0%AA%B9)",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "વિકિપીડિયા",
+      "title": "પત્તા",
+      "url": "https://gu.wikipedia.org/wiki/%E0%AA%AA%E0%AA%A4%E0%AB%8D%E0%AA%A4%E0%AA%BE",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "વિકિપીડિયા",
+      "title": "ચેસ",
+      "url": "https://gu.wikipedia.org/wiki/%E0%AA%9A%E0%AB%87%E0%AA%B8",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "વિકિપીડિયા",
+      "title": "સુડોકુ",
+      "url": "https://gu.wikipedia.org/wiki/%E0%AA%B8%E0%AB%81%E0%AA%A1%E0%AB%8B%E0%AA%95%E0%AB%81",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "વિકિપીડિયા",
+      "title": "રમકડું",
+      "url": "https://gu.wikipedia.org/wiki/%E0%AA%B0%E0%AA%AE%E0%AA%95%E0%AA%A1%E0%AB%81%E0%AA%82",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "વિકિપીડિયા",
+      "title": "અંગકોર વાટ",
+      "url": "https://gu.wikipedia.org/wiki/%E0%AA%85%E0%AA%82%E0%AA%97%E0%AA%95%E0%AB%8B%E0%AA%B0_%E0%AA%B5%E0%AA%BE%E0%AA%9F",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e1d78b8461eb2790a65890b4.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "વિકિપીડિયા",
+      "title": "માઉન્ટ એવરેસ્ટ",
+      "url": "https://gu.wikipedia.org/wiki/%E0%AA%AE%E0%AA%BE%E0%AA%89%E0%AA%A8%E0%AB%8D%E0%AA%9F_%E0%AA%8F%E0%AA%B5%E0%AA%B0%E0%AB%87%E0%AA%B8%E0%AB%8D%E0%AA%9F",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a3dc31b9941354bd53d60175.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "વિકિપીડિયા",
+      "title": "ઍફીલ ટાવર",
+      "url": "https://gu.wikipedia.org/wiki/%E0%AA%8D%E0%AA%AB%E0%AB%80%E0%AA%B2_%E0%AA%9F%E0%AA%BE%E0%AA%B5%E0%AA%B0",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "વિકિપીડિયા",
+      "title": "કોલોસીયમ",
+      "url": "https://gu.wikipedia.org/wiki/%E0%AA%95%E0%AB%8B%E0%AA%B2%E0%AB%8B%E0%AA%B8%E0%AB%80%E0%AA%AF%E0%AA%AE",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "વિકિપીડિયા",
+      "title": "તાજ મહેલ",
+      "url": "https://gu.wikipedia.org/wiki/%E0%AA%A4%E0%AA%BE%E0%AA%9C_%E0%AA%AE%E0%AA%B9%E0%AB%87%E0%AA%B2",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "વિકિપીડિયા",
+      "title": "ચીનની વિખ્યાત દીવાલ",
+      "url": "https://gu.wikipedia.org/wiki/%E0%AA%9A%E0%AB%80%E0%AA%A8%E0%AA%A8%E0%AB%80_%E0%AA%B5%E0%AA%BF%E0%AA%96%E0%AB%8D%E0%AA%AF%E0%AA%BE%E0%AA%A4_%E0%AA%A6%E0%AB%80%E0%AA%B5%E0%AA%BE%E0%AA%B2",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "વિકિપીડિયા",
+      "title": "હિમાલય",
+      "url": "https://gu.wikipedia.org/wiki/%E0%AA%B9%E0%AA%BF%E0%AA%AE%E0%AA%BE%E0%AA%B2%E0%AA%AF",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "વિકિપીડિયા",
+      "title": "ક્યોટો",
+      "url": "https://gu.wikipedia.org/wiki/%E0%AA%95%E0%AB%8D%E0%AA%AF%E0%AB%8B%E0%AA%9F%E0%AB%8B",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "વિકિપીડિયા",
+      "title": "કરી (મસાલેદાર રસાવાળી વાની)",
+      "url": "https://gu.wikipedia.org/wiki/%E0%AA%95%E0%AA%B0%E0%AB%80_(%E0%AA%AE%E0%AA%B8%E0%AA%BE%E0%AA%B2%E0%AB%87%E0%AA%A6%E0%AA%BE%E0%AA%B0_%E0%AA%B0%E0%AA%B8%E0%AA%BE%E0%AA%B5%E0%AA%BE%E0%AA%B3%E0%AB%80_%E0%AA%B5%E0%AA%BE%E0%AA%A8%E0%AB%80)",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3b3c5ff450734dcceae8d6d2.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "વિકિપીડિયા",
+      "title": "ચા",
+      "url": "https://gu.wikipedia.org/wiki/%E0%AA%9A%E0%AA%BE",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "વિકિપીડિયા",
+      "title": "સૂપ",
+      "url": "https://gu.wikipedia.org/wiki/%E0%AA%B8%E0%AB%82%E0%AA%AA",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "વિકિપીડિયા",
+      "title": "આઇસ્ક્રીમ",
+      "url": "https://gu.wikipedia.org/wiki/%E0%AA%86%E0%AA%87%E0%AA%B8%E0%AB%8D%E0%AA%95%E0%AB%8D%E0%AA%B0%E0%AB%80%E0%AA%AE",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "વિકિપીડિયા",
+      "title": "પાસ્તા",
+      "url": "https://gu.wikipedia.org/wiki/%E0%AA%AA%E0%AA%BE%E0%AA%B8%E0%AB%8D%E0%AA%A4%E0%AA%BE",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "વિકિપીડિયા",
+      "title": "દહીં",
+      "url": "https://gu.wikipedia.org/wiki/%E0%AA%A6%E0%AA%B9%E0%AB%80%E0%AA%82",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "વિકિપીડિયા",
+      "title": "ચીઝ",
+      "url": "https://gu.wikipedia.org/wiki/%E0%AA%9A%E0%AB%80%E0%AA%9D",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "વિકિપીડિયા",
+      "title": "પિયાનો",
+      "url": "https://gu.wikipedia.org/wiki/%E0%AA%AA%E0%AA%BF%E0%AA%AF%E0%AA%BE%E0%AA%A8%E0%AB%8B",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "5c2d11b9264bd31a2d78a429.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "વિકિપીડિયા",
+      "title": "માટીકામ",
+      "url": "https://gu.wikipedia.org/wiki/%E0%AA%AE%E0%AA%BE%E0%AA%9F%E0%AB%80%E0%AA%95%E0%AA%BE%E0%AA%AE",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "વિકિપીડિયા",
+      "title": "કલા",
+      "url": "https://gu.wikipedia.org/wiki/%E0%AA%95%E0%AA%B2%E0%AA%BE",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "વિકિપીડિયા",
+      "title": "સંગીત",
+      "url": "https://gu.wikipedia.org/wiki/%E0%AA%B8%E0%AA%82%E0%AA%97%E0%AB%80%E0%AA%A4",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "વિકિપીડિયા",
+      "title": "ચિત્રકલા",
+      "url": "https://gu.wikipedia.org/wiki/%E0%AA%9A%E0%AA%BF%E0%AA%A4%E0%AB%8D%E0%AA%B0%E0%AA%95%E0%AA%B2%E0%AA%BE",
+      "publishedAt": null
+    },
+    {
+      "topic": "books",
+      "source": "વિકિપીડિયા",
+      "title": "જ્ઞાનકોશ",
+      "url": "https://gu.wikipedia.org/wiki/%E0%AA%9C%E0%AB%8D%E0%AA%9E%E0%AA%BE%E0%AA%A8%E0%AA%95%E0%AB%8B%E0%AA%B6",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "27b1539bf62ff5f0e00ec4f4.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "વિકિપીડિયા",
+      "title": "મહાભારત",
+      "url": "https://gu.wikipedia.org/wiki/%E0%AA%AE%E0%AA%B9%E0%AA%BE%E0%AA%AD%E0%AA%BE%E0%AA%B0%E0%AA%A4",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f73a243293d9dd25ae33bd76.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "વિકિપીડિયા",
+      "title": "રામાયણ",
+      "url": "https://gu.wikipedia.org/wiki/%E0%AA%B0%E0%AA%BE%E0%AA%AE%E0%AA%BE%E0%AA%AF%E0%AA%A3",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ed36ab95b44c0342a961c650.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "વિકિપીડિયા",
+      "title": "હેમ્લેટ",
+      "url": "https://gu.wikipedia.org/wiki/%E0%AA%B9%E0%AB%87%E0%AA%AE%E0%AB%8D%E0%AA%B2%E0%AB%87%E0%AA%9F",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "624084e1c73a30fff2410545.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "વિકિપીડિયા",
+      "title": "ઇલિયડ",
+      "url": "https://gu.wikipedia.org/wiki/%E0%AA%87%E0%AA%B2%E0%AA%BF%E0%AA%AF%E0%AA%A1",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "4081e00f9aaceb4042b12c9e.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "વિકિપીડિયા",
+      "title": "પુસ્તકાલય",
+      "url": "https://gu.wikipedia.org/wiki/%E0%AA%AA%E0%AB%81%E0%AA%B8%E0%AB%8D%E0%AA%A4%E0%AA%95%E0%AA%BE%E0%AA%B2%E0%AA%AF",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "eb8d7b805a3b1898a0c0a502.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "વિકિપીડિયા",
+      "title": "ડોન કિહોટે",
+      "url": "https://gu.wikipedia.org/wiki/%E0%AA%A1%E0%AB%8B%E0%AA%A8_%E0%AA%95%E0%AA%BF%E0%AA%B9%E0%AB%8B%E0%AA%9F%E0%AB%87",
+      "publishedAt": null
+    },
+    {
+      "topic": "books",
+      "source": "વિકિપીડિયા",
+      "title": "નવલકથા",
+      "url": "https://gu.wikipedia.org/wiki/%E0%AA%A8%E0%AA%B5%E0%AA%B2%E0%AA%95%E0%AA%A5%E0%AA%BE",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "વિકિપીડિયા",
+      "title": "બેઝબોલ",
+      "url": "https://gu.wikipedia.org/wiki/%E0%AA%AC%E0%AB%87%E0%AA%9D%E0%AA%AC%E0%AB%8B%E0%AA%B2",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c046c43723cab94c596987d3.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "વિકિપીડિયા",
+      "title": "ક્રિકેટ",
+      "url": "https://gu.wikipedia.org/wiki/%E0%AA%95%E0%AB%8D%E0%AA%B0%E0%AA%BF%E0%AA%95%E0%AB%87%E0%AA%9F",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "વિકિપીડિયા",
+      "title": "અસોસિએશન ફુટબોલ",
+      "url": "https://gu.wikipedia.org/wiki/%E0%AA%85%E0%AA%B8%E0%AB%8B%E0%AA%B8%E0%AA%BF%E0%AA%8F%E0%AA%B6%E0%AA%A8_%E0%AA%AB%E0%AB%81%E0%AA%9F%E0%AA%AC%E0%AB%8B%E0%AA%B2",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "વિકિપીડિયા",
+      "title": "બાસ્કેટબોલ (રમત)",
+      "url": "https://gu.wikipedia.org/wiki/%E0%AA%AC%E0%AA%BE%E0%AA%B8%E0%AB%8D%E0%AA%95%E0%AB%87%E0%AA%9F%E0%AA%AC%E0%AB%8B%E0%AA%B2_(%E0%AA%B0%E0%AA%AE%E0%AA%A4)",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "વિકિપીડિયા",
+      "title": "ધ્રુવીય રીંછ",
+      "url": "https://gu.wikipedia.org/wiki/%E0%AA%A7%E0%AB%8D%E0%AA%B0%E0%AB%81%E0%AA%B5%E0%AB%80%E0%AA%AF_%E0%AA%B0%E0%AB%80%E0%AA%82%E0%AA%9B",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e1b9a503a90c00f3dc19e01b.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "વિકિપીડિયા",
+      "title": "વાઘ",
+      "url": "https://gu.wikipedia.org/wiki/%E0%AA%B5%E0%AA%BE%E0%AA%98",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "38b5d82983fbe6ede074d747.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "વિકિપીડિયા",
+      "title": "હાથી",
+      "url": "https://gu.wikipedia.org/wiki/%E0%AA%B9%E0%AA%BE%E0%AA%A5%E0%AB%80",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "વિકિપીડિયા",
+      "title": "ધોધ",
+      "url": "https://gu.wikipedia.org/wiki/%E0%AA%A7%E0%AB%8B%E0%AA%A7",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "વિકિપીડિયા",
+      "title": "ડોલ્ફિન",
+      "url": "https://gu.wikipedia.org/wiki/%E0%AA%A1%E0%AB%8B%E0%AA%B2%E0%AB%8D%E0%AA%AB%E0%AA%BF%E0%AA%A8",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "વિકિપીડિયા",
+      "title": "જિરાફ",
+      "url": "https://gu.wikipedia.org/wiki/%E0%AA%9C%E0%AA%BF%E0%AA%B0%E0%AA%BE%E0%AA%AB",
+      "publishedAt": null
+    }
+  ]
+}

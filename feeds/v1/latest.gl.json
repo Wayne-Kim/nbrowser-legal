@@ -1,0 +1,711 @@
+{
+  "version": 1,
+  "language": "gl",
+  "updatedAt": "2026-12-26T10:30:59Z",
+  "items": [
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Teléfono",
+      "url": "https://gl.wikipedia.org/wiki/Tel%C3%A9fono",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f1651b4c84c810060bf10384.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Aeronave",
+      "url": "https://gl.wikipedia.org/wiki/Aeronave",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "37d751e9d928f8b7402d08f2.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Motor eléctrico",
+      "url": "https://gl.wikipedia.org/wiki/Motor_el%C3%A9ctrico",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "324203935d3cf5d8556e756a.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Ferrocarril",
+      "url": "https://gl.wikipedia.org/wiki/Ferrocarril",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "53dd7dcc56d729f5c9674b17.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Cámara fotográfica",
+      "url": "https://gl.wikipedia.org/wiki/C%C3%A1mara_fotogr%C3%A1fica",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "62b818e752f60863cd8d0892.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Imprenta",
+      "url": "https://gl.wikipedia.org/wiki/Imprenta",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3323abc915cdbc7936332faa.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Teléfono intelixente",
+      "url": "https://gl.wikipedia.org/wiki/Tel%C3%A9fono_intelixente",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "01005bdc34418df6ffaa9d75.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Microscopio",
+      "url": "https://gl.wikipedia.org/wiki/Microscopio",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "52e0324a7f27f72dfe14eeb4.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Galaxia",
+      "url": "https://gl.wikipedia.org/wiki/Galaxia",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "060408907cbbf39021da20f0.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Sistema solar",
+      "url": "https://gl.wikipedia.org/wiki/Sistema_solar",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ad9bfb2e898d53a48d1d97df.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Sol",
+      "url": "https://gl.wikipedia.org/wiki/Sol",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "6df1b991d17a09f3e37a92ff.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Gravidade",
+      "url": "https://gl.wikipedia.org/wiki/Gravidade",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "39d51bfef853df0422916b4f.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Xúpiter",
+      "url": "https://gl.wikipedia.org/wiki/X%C3%BApiter",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "818a3e5d34b5ff952e721abf.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Terra",
+      "url": "https://gl.wikipedia.org/wiki/Terra",
+      "publishedAt": null
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Tornado",
+      "url": "https://gl.wikipedia.org/wiki/Tornado",
+      "publishedAt": null
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Lúa",
+      "url": "https://gl.wikipedia.org/wiki/L%C3%BAa",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Backgammon",
+      "url": "https://gl.wikipedia.org/wiki/Backgammon",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "6c20d18f05895c2cd886e290.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Papaventos",
+      "url": "https://gl.wikipedia.org/wiki/Papaventos",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c3dc00619cee1ca4a58952b3.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Xogo de taboleiro",
+      "url": "https://gl.wikipedia.org/wiki/Xogo_de_taboleiro",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "d3b837d34dd3fcb0b710a309.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Dado",
+      "url": "https://gl.wikipedia.org/wiki/Dado",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f15e4a8a0991a5095e2cd233.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Go",
+      "url": "https://gl.wikipedia.org/wiki/Go",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Videoxogo",
+      "url": "https://gl.wikipedia.org/wiki/Videoxogo",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Xadrez",
+      "url": "https://gl.wikipedia.org/wiki/Xadrez",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Xoguete",
+      "url": "https://gl.wikipedia.org/wiki/Xoguete",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Machu Picchu",
+      "url": "https://gl.wikipedia.org/wiki/Machu_Picchu",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "28cf4287cc305f0e923baa4d.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Himalaia",
+      "url": "https://gl.wikipedia.org/wiki/Himalaia",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "abf8e94495c86a711e154ce9.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Pirámides de Gizeh",
+      "url": "https://gl.wikipedia.org/wiki/Pir%C3%A1mides_de_Gizeh",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c8cb65840567c918c091dfde.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Gran Canón",
+      "url": "https://gl.wikipedia.org/wiki/Gran_Can%C3%B3n",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "0eb5d1fd569d547d6181f77d.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Angkor Wat",
+      "url": "https://gl.wikipedia.org/wiki/Angkor_Wat",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Torre Eiffel",
+      "url": "https://gl.wikipedia.org/wiki/Torre_Eiffel",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Coliseo de Roma",
+      "url": "https://gl.wikipedia.org/wiki/Coliseo_de_Roma",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Taj Mahal",
+      "url": "https://gl.wikipedia.org/wiki/Taj_Mahal",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Chocolate",
+      "url": "https://gl.wikipedia.org/wiki/Chocolate",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a12c12be5c8cdc1f2c410810.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Arroz",
+      "url": "https://gl.wikipedia.org/wiki/Arroz",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "31281de5c5082cab8e8019fe.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Café",
+      "url": "https://gl.wikipedia.org/wiki/Caf%C3%A9",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b8ac11f2452db8dc50348010.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Té",
+      "url": "https://gl.wikipedia.org/wiki/T%C3%A9",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "89fc1ec06e932c4e3e098366.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Mel",
+      "url": "https://gl.wikipedia.org/wiki/Mel",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "644ee54d9c226a6fb71ab85e.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Suxi",
+      "url": "https://gl.wikipedia.org/wiki/Suxi",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a668210fed3e8dba1b69aa18.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Pasta",
+      "url": "https://gl.wikipedia.org/wiki/Pasta",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a376a98082cb61064466cf49.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Sopa",
+      "url": "https://gl.wikipedia.org/wiki/Sopa",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "8785a6ba20a5eb8ea38258f9.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Arte",
+      "url": "https://gl.wikipedia.org/wiki/Arte",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c140dc64866dafe996195cfd.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Pintura",
+      "url": "https://gl.wikipedia.org/wiki/Pintura",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "7527038f73b90b930479c32f.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Teatro",
+      "url": "https://gl.wikipedia.org/wiki/Teatro",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "00720d1cf3b603e12c27296e.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Ópera",
+      "url": "https://gl.wikipedia.org/wiki/%C3%93pera",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c75b782a7aac4f0bc920a390.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Música",
+      "url": "https://gl.wikipedia.org/wiki/M%C3%BAsica",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Escultura",
+      "url": "https://gl.wikipedia.org/wiki/Escultura",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Arquitectura",
+      "url": "https://gl.wikipedia.org/wiki/Arquitectura",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Olaría",
+      "url": "https://gl.wikipedia.org/wiki/Olar%C3%ADa",
+      "publishedAt": null
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Biblioteca",
+      "url": "https://gl.wikipedia.org/wiki/Biblioteca",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "db1eb3052496dc9ed1a9697e.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "William Shakespeare",
+      "url": "https://gl.wikipedia.org/wiki/William_Shakespeare",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b41735d1ca926490b74dd882.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Mahabharata",
+      "url": "https://gl.wikipedia.org/wiki/Mahabharata",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f73a243293d9dd25ae33bd76.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "As mil e unha noites",
+      "url": "https://gl.wikipedia.org/wiki/As_mil_e_unha_noites",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "74df054fc50bb5f853966cda.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Odisea",
+      "url": "https://gl.wikipedia.org/wiki/Odisea",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e1caf020ca9a2d34b4210790.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "O Principiño",
+      "url": "https://gl.wikipedia.org/wiki/O_Principi%C3%B1o",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "6a7eacf6217f4c381ac23002.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Don Quixote da Mancha",
+      "url": "https://gl.wikipedia.org/wiki/Don_Quixote_da_Mancha",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "9d52096943433641f4ba528c.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Orgullo e prexuízo (novela)",
+      "url": "https://gl.wikipedia.org/wiki/Orgullo_e_prexu%C3%ADzo_(novela)",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f4bfb2c62e25b37945a62188.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Béisbol",
+      "url": "https://gl.wikipedia.org/wiki/B%C3%A9isbol",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "1729f85b3c18003e35f86969.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Tenis",
+      "url": "https://gl.wikipedia.org/wiki/Tenis",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a631f4590a35fdc5db48c370.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Ximnasia",
+      "url": "https://gl.wikipedia.org/wiki/Ximnasia",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "1bfbc632c15800c8a1275780.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Voleibol",
+      "url": "https://gl.wikipedia.org/wiki/Voleibol",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "6129a2d4ea608f9123c22314.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Crícket",
+      "url": "https://gl.wikipedia.org/wiki/Cr%C3%ADcket",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Fútbol",
+      "url": "https://gl.wikipedia.org/wiki/F%C3%BAtbol",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Xogos Olímpicos",
+      "url": "https://gl.wikipedia.org/wiki/Xogos_Ol%C3%ADmpicos",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Baloncesto",
+      "url": "https://gl.wikipedia.org/wiki/Baloncesto",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Colibrí",
+      "url": "https://gl.wikipedia.org/wiki/Colibr%C3%AD",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "cafcaf61c8c49a34c92808e2.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Oso polar",
+      "url": "https://gl.wikipedia.org/wiki/Oso_polar",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3bbb22fdde7125a10fbf13d8.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Sequoia",
+      "url": "https://gl.wikipedia.org/wiki/Sequoia",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e092abe4e87598608497a027.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Balea azul",
+      "url": "https://gl.wikipedia.org/wiki/Balea_azul",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "1b7717a937bd44ac4089a01e.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Oso panda",
+      "url": "https://gl.wikipedia.org/wiki/Oso_panda",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "0f957005f792802b38638405.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Elefante",
+      "url": "https://gl.wikipedia.org/wiki/Elefante",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Xirafa",
+      "url": "https://gl.wikipedia.org/wiki/Xirafa",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Orquídea",
+      "url": "https://gl.wikipedia.org/wiki/Orqu%C3%ADdea",
+      "publishedAt": null
+    }
+  ]
+}

@@ -1,0 +1,663 @@
+{
+  "version": 1,
+  "language": "lt",
+  "updatedAt": "2026-12-26T10:30:59Z",
+  "items": [
+    {
+      "topic": "technology",
+      "source": "Vikipedija",
+      "title": "Orlaivis",
+      "url": "https://lt.wikipedia.org/wiki/Orlaivis",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f48718a960a2f9a8381d5539.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Vikipedija",
+      "title": "Telefonas",
+      "url": "https://lt.wikipedia.org/wiki/Telefonas",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ac234af1aa4950890b6b712d.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Vikipedija",
+      "title": "Spausdinimo mašina",
+      "url": "https://lt.wikipedia.org/wiki/Spausdinimo_ma%C5%A1ina",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "dd057435df59833391b39821.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Vikipedija",
+      "title": "Saulės baterija",
+      "url": "https://lt.wikipedia.org/wiki/Saul%C4%97s_baterija",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "90faf040f702691ca94afc4a.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Vikipedija",
+      "title": "Išmanusis telefonas",
+      "url": "https://lt.wikipedia.org/wiki/I%C5%A1manusis_telefonas",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Vikipedija",
+      "title": "Erdvėlaivis",
+      "url": "https://lt.wikipedia.org/wiki/Erdv%C4%97laivis",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Vikipedija",
+      "title": "Internetas",
+      "url": "https://lt.wikipedia.org/wiki/Internetas",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Vikipedija",
+      "title": "Kompiuteris",
+      "url": "https://lt.wikipedia.org/wiki/Kompiuteris",
+      "publishedAt": null
+    },
+    {
+      "topic": "science",
+      "source": "Vikipedija",
+      "title": "Žemė",
+      "url": "https://lt.wikipedia.org/wiki/%C5%BDem%C4%97",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "15f3bfa58311aea6b0e74065.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Vikipedija",
+      "title": "Saturnas",
+      "url": "https://lt.wikipedia.org/wiki/Saturnas",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ade5aa0b4c2467eae4d2b228.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Vikipedija",
+      "title": "Jupiteris (planeta)",
+      "url": "https://lt.wikipedia.org/wiki/Jupiteris_(planeta)",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "94faf0a4dad34ce375a7bfab.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Vikipedija",
+      "title": "Poliarinė pašvaistė",
+      "url": "https://lt.wikipedia.org/wiki/Poliarin%C4%97_pa%C5%A1vaist%C4%97",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e136ac4c7b3b252bf54059a3.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Vikipedija",
+      "title": "Mėnulis",
+      "url": "https://lt.wikipedia.org/wiki/M%C4%97nulis",
+      "publishedAt": null
+    },
+    {
+      "topic": "science",
+      "source": "Vikipedija",
+      "title": "Paukščių Takas",
+      "url": "https://lt.wikipedia.org/wiki/Pauk%C5%A1%C4%8Di%C5%B3_Takas",
+      "publishedAt": null
+    },
+    {
+      "topic": "science",
+      "source": "Vikipedija",
+      "title": "Marsas (planeta)",
+      "url": "https://lt.wikipedia.org/wiki/Marsas_(planeta)",
+      "publishedAt": null
+    },
+    {
+      "topic": "science",
+      "source": "Vikipedija",
+      "title": "Saulės sistema",
+      "url": "https://lt.wikipedia.org/wiki/Saul%C4%97s_sistema",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Vikipedija",
+      "title": "Šachmatai",
+      "url": "https://lt.wikipedia.org/wiki/%C5%A0achmatai",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3766bc89a3b5cae50e80a18d.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Vikipedija",
+      "title": "Žaidimas",
+      "url": "https://lt.wikipedia.org/wiki/%C5%BDaidimas",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e33e168398e7fb77859b5b79.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Vikipedija",
+      "title": "Slėpynės",
+      "url": "https://lt.wikipedia.org/wiki/Sl%C4%97pyn%C4%97s",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "4f435b443615bef9a6ecc2b7.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Vikipedija",
+      "title": "Aitvaras",
+      "url": "https://lt.wikipedia.org/wiki/Aitvaras",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "d4fe5cf21680d02cc07f4309.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Vikipedija",
+      "title": "Kompiuterinis žaidimas",
+      "url": "https://lt.wikipedia.org/wiki/Kompiuterinis_%C5%BEaidimas",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Vikipedija",
+      "title": "Žaidimo korta",
+      "url": "https://lt.wikipedia.org/wiki/%C5%BDaidimo_korta",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Vikipedija",
+      "title": "Monopolis (žaidimas)",
+      "url": "https://lt.wikipedia.org/wiki/Monopolis_(%C5%BEaidimas)",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Vikipedija",
+      "title": "Solitaire (žaidimas)",
+      "url": "https://lt.wikipedia.org/wiki/Solitaire_(%C5%BEaidimas)",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "Vikipedija",
+      "title": "Džomolungma",
+      "url": "https://lt.wikipedia.org/wiki/D%C5%BEomolungma",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "387ba5ada1bd0743046c391a.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Vikipedija",
+      "title": "Stambulas",
+      "url": "https://lt.wikipedia.org/wiki/Stambulas",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f959f7eefb623d06d779377f.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Vikipedija",
+      "title": "Ankor Vatas",
+      "url": "https://lt.wikipedia.org/wiki/Ankor_Vatas",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e1d78b8461eb2790a65890b4.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Vikipedija",
+      "title": "Maču Pikču",
+      "url": "https://lt.wikipedia.org/wiki/Ma%C4%8Du_Pik%C4%8Du",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3d576e9a83890d2ca1e00ae4.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Vikipedija",
+      "title": "Tadžmahalas",
+      "url": "https://lt.wikipedia.org/wiki/Tad%C5%BEmahalas",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "2ab7360ee55ac05402063431.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Vikipedija",
+      "title": "Paryžius",
+      "url": "https://lt.wikipedia.org/wiki/Pary%C5%BEius",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "Vikipedija",
+      "title": "Koliziejus",
+      "url": "https://lt.wikipedia.org/wiki/Koliziejus",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "Vikipedija",
+      "title": "Himalajai",
+      "url": "https://lt.wikipedia.org/wiki/Himalajai",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "Vikipedija",
+      "title": "Duona",
+      "url": "https://lt.wikipedia.org/wiki/Duona",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "62a0446ea87afe4a22be73d6.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Vikipedija",
+      "title": "Kava",
+      "url": "https://lt.wikipedia.org/wiki/Kava",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b8ac11f2452db8dc50348010.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Vikipedija",
+      "title": "Karis (valgis)",
+      "url": "https://lt.wikipedia.org/wiki/Karis_(valgis)",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3b3c5ff450734dcceae8d6d2.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Vikipedija",
+      "title": "Arbata",
+      "url": "https://lt.wikipedia.org/wiki/Arbata",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "Vikipedija",
+      "title": "Medus",
+      "url": "https://lt.wikipedia.org/wiki/Medus",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "Vikipedija",
+      "title": "Sūris",
+      "url": "https://lt.wikipedia.org/wiki/S%C5%ABris",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "Vikipedija",
+      "title": "Pica",
+      "url": "https://lt.wikipedia.org/wiki/Pica",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "Vikipedija",
+      "title": "Jogurtas",
+      "url": "https://lt.wikipedia.org/wiki/Jogurtas",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Vikipedija",
+      "title": "Smuikas",
+      "url": "https://lt.wikipedia.org/wiki/Smuikas",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "aab79c58044f92faf19a6e26.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Vikipedija",
+      "title": "Puodininkystė",
+      "url": "https://lt.wikipedia.org/wiki/Puodininkyst%C4%97",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "4a35761f8177cdd814a23a3c.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Vikipedija",
+      "title": "Fortepijonas",
+      "url": "https://lt.wikipedia.org/wiki/Fortepijonas",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "5c2d11b9264bd31a2d78a429.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Vikipedija",
+      "title": "Kaligrafija",
+      "url": "https://lt.wikipedia.org/wiki/Kaligrafija",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e409fbd3e230d3cc0a896e02.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Vikipedija",
+      "title": "Muzika",
+      "url": "https://lt.wikipedia.org/wiki/Muzika",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Vikipedija",
+      "title": "Menas",
+      "url": "https://lt.wikipedia.org/wiki/Menas",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Vikipedija",
+      "title": "Muziejus",
+      "url": "https://lt.wikipedia.org/wiki/Muziejus",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Vikipedija",
+      "title": "Opera",
+      "url": "https://lt.wikipedia.org/wiki/Opera",
+      "publishedAt": null
+    },
+    {
+      "topic": "books",
+      "source": "Vikipedija",
+      "title": "Pasaka",
+      "url": "https://lt.wikipedia.org/wiki/Pasaka",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "d75d591d5aa44d4d62d34fd2.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Vikipedija",
+      "title": "Romanas",
+      "url": "https://lt.wikipedia.org/wiki/Romanas",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "9d52096943433641f4ba528c.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Vikipedija",
+      "title": "Hamletas",
+      "url": "https://lt.wikipedia.org/wiki/Hamletas",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "65e1dfcff3d62819487a13e5.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Vikipedija",
+      "title": "William Shakespeare",
+      "url": "https://lt.wikipedia.org/wiki/William_Shakespeare",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "6fcc852250923a6246ddc2c5.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Vikipedija",
+      "title": "Enciklopedija",
+      "url": "https://lt.wikipedia.org/wiki/Enciklopedija",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "27b1539bf62ff5f0e00ec4f4.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Vikipedija",
+      "title": "Don Kichotas",
+      "url": "https://lt.wikipedia.org/wiki/Don_Kichotas",
+      "publishedAt": null
+    },
+    {
+      "topic": "books",
+      "source": "Vikipedija",
+      "title": "Mahabharata",
+      "url": "https://lt.wikipedia.org/wiki/Mahabharata",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f73a243293d9dd25ae33bd76.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Vikipedija",
+      "title": "Iliada",
+      "url": "https://lt.wikipedia.org/wiki/Iliada",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "4081e00f9aaceb4042b12c9e.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Vikipedija",
+      "title": "Tinklinis",
+      "url": "https://lt.wikipedia.org/wiki/Tinklinis",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "2dccf4d1611166056812e0fe.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Vikipedija",
+      "title": "Stalo tenisas",
+      "url": "https://lt.wikipedia.org/wiki/Stalo_tenisas",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Vikipedija",
+      "title": "Beisbolas",
+      "url": "https://lt.wikipedia.org/wiki/Beisbolas",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Vikipedija",
+      "title": "Futbolas",
+      "url": "https://lt.wikipedia.org/wiki/Futbolas",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Vikipedija",
+      "title": "Olimpinės žaidynės",
+      "url": "https://lt.wikipedia.org/wiki/Olimpin%C4%97s_%C5%BEaidyn%C4%97s",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Vikipedija",
+      "title": "Krepšinis",
+      "url": "https://lt.wikipedia.org/wiki/Krep%C5%A1inis",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Vikipedija",
+      "title": "Važinėjimas dviračiu",
+      "url": "https://lt.wikipedia.org/wiki/Va%C5%BEin%C4%97jimas_dvira%C4%8Diu",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Vikipedija",
+      "title": "Šaudymas iš lanko",
+      "url": "https://lt.wikipedia.org/wiki/%C5%A0audymas_i%C5%A1_lanko",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Vikipedija",
+      "title": "Visžalė sekvoja",
+      "url": "https://lt.wikipedia.org/wiki/Vis%C5%BEal%C4%97_sekvoja",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "756ae4d0cf35b859c13b0eb1.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Vikipedija",
+      "title": "Baltasis lokys",
+      "url": "https://lt.wikipedia.org/wiki/Baltasis_lokys",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "cb64493949b82a7a3138a5ee.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Vikipedija",
+      "title": "Kolibriniai",
+      "url": "https://lt.wikipedia.org/wiki/Kolibriniai",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "45260083d22c2005643f555f.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Vikipedija",
+      "title": "Irbis",
+      "url": "https://lt.wikipedia.org/wiki/Irbis",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b79ad9b4a9b23f984d05329a.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Vikipedija",
+      "title": "Didžioji panda",
+      "url": "https://lt.wikipedia.org/wiki/Did%C5%BEioji_panda",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f925448a5bfce7c71a5b1a93.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Vikipedija",
+      "title": "Delfinai",
+      "url": "https://lt.wikipedia.org/wiki/Delfinai",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "2e381781c7a2642b2d83f2bb.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "Vikipedija",
+      "title": "Koralinis rifas",
+      "url": "https://lt.wikipedia.org/wiki/Koralinis_rifas",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Vikipedija",
+      "title": "Drambliai",
+      "url": "https://lt.wikipedia.org/wiki/Drambliai",
+      "publishedAt": null
+    }
+  ]
+}

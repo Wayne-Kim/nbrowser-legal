@@ -1,0 +1,699 @@
+{
+  "version": 1,
+  "language": "ka",
+  "updatedAt": "2026-12-26T10:30:59Z",
+  "items": [
+    {
+      "topic": "technology",
+      "source": "ვიკიპედია",
+      "title": "რკინიგზის ტრანსპორტი",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%A0%E1%83%99%E1%83%98%E1%83%9C%E1%83%98%E1%83%92%E1%83%96%E1%83%98%E1%83%A1_%E1%83%A2%E1%83%A0%E1%83%90%E1%83%9C%E1%83%A1%E1%83%9E%E1%83%9D%E1%83%A0%E1%83%A2%E1%83%98",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "9cdb5b9003eb15691cd5f5fe.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "ვიკიპედია",
+      "title": "ელექტროძრავა",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%94%E1%83%9A%E1%83%94%E1%83%A5%E1%83%A2%E1%83%A0%E1%83%9D%E1%83%AB%E1%83%A0%E1%83%90%E1%83%95%E1%83%90",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "05c2e99726ae258430e829c3.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "ვიკიპედია",
+      "title": "სმარტფონი",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%A1%E1%83%9B%E1%83%90%E1%83%A0%E1%83%A2%E1%83%A4%E1%83%9D%E1%83%9C%E1%83%98",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "ვიკიპედია",
+      "title": "ტელესკოპი",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%A2%E1%83%94%E1%83%9A%E1%83%94%E1%83%A1%E1%83%99%E1%83%9D%E1%83%9E%E1%83%98",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "ვიკიპედია",
+      "title": "ინტერნეტი",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%98%E1%83%9C%E1%83%A2%E1%83%94%E1%83%A0%E1%83%9C%E1%83%94%E1%83%A2%E1%83%98",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "ვიკიპედია",
+      "title": "ველოსიპედი",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%95%E1%83%94%E1%83%9A%E1%83%9D%E1%83%A1%E1%83%98%E1%83%9E%E1%83%94%E1%83%93%E1%83%98",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "ვიკიპედია",
+      "title": "მიკროსკოპი",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%9B%E1%83%98%E1%83%99%E1%83%A0%E1%83%9D%E1%83%A1%E1%83%99%E1%83%9D%E1%83%9E%E1%83%98",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "ვიკიპედია",
+      "title": "ფოტოელემენტი",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%A4%E1%83%9D%E1%83%A2%E1%83%9D%E1%83%94%E1%83%9A%E1%83%94%E1%83%9B%E1%83%94%E1%83%9C%E1%83%A2%E1%83%98",
+      "publishedAt": null
+    },
+    {
+      "topic": "science",
+      "source": "ვიკიპედია",
+      "title": "ირმის ნახტომი",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%98%E1%83%A0%E1%83%9B%E1%83%98%E1%83%A1_%E1%83%9C%E1%83%90%E1%83%AE%E1%83%A2%E1%83%9D%E1%83%9B%E1%83%98",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "695d294c9fad5d8e9d3b2b67.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "ვიკიპედია",
+      "title": "გალაქტიკა",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%92%E1%83%90%E1%83%9A%E1%83%90%E1%83%A5%E1%83%A2%E1%83%98%E1%83%99%E1%83%90",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "060408907cbbf39021da20f0.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "ვიკიპედია",
+      "title": "დედამიწა",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%93%E1%83%94%E1%83%93%E1%83%90%E1%83%9B%E1%83%98%E1%83%AC%E1%83%90",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "15f3bfa58311aea6b0e74065.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "ვიკიპედია",
+      "title": "მარსი",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%9B%E1%83%90%E1%83%A0%E1%83%A1%E1%83%98",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f8eab215aac4a69cefae567c.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "ვიკიპედია",
+      "title": "კომეტა",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%99%E1%83%9D%E1%83%9B%E1%83%94%E1%83%A2%E1%83%90",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b766753aa866fabff4c7fc7e.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "ვიკიპედია",
+      "title": "იუპიტერი",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%98%E1%83%A3%E1%83%9E%E1%83%98%E1%83%A2%E1%83%94%E1%83%A0%E1%83%98",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "94faf0a4dad34ce375a7bfab.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "ვიკიპედია",
+      "title": "სატურნი",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%A1%E1%83%90%E1%83%A2%E1%83%A3%E1%83%A0%E1%83%9C%E1%83%98",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ade5aa0b4c2467eae4d2b228.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "ვიკიპედია",
+      "title": "გრავიტაცია",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%92%E1%83%A0%E1%83%90%E1%83%95%E1%83%98%E1%83%A2%E1%83%90%E1%83%AA%E1%83%98%E1%83%90",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "39d51bfef853df0422916b4f.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "ვიკიპედია",
+      "title": "ჭადრაკი",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%AD%E1%83%90%E1%83%93%E1%83%A0%E1%83%90%E1%83%99%E1%83%98",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3766bc89a3b5cae50e80a18d.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "ვიკიპედია",
+      "title": "პაზლი",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%9E%E1%83%90%E1%83%96%E1%83%9A%E1%83%98",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "e9409fbd25b4dc8b0104e471.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "ვიკიპედია",
+      "title": "სათამაშო",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%A1%E1%83%90%E1%83%97%E1%83%90%E1%83%9B%E1%83%90%E1%83%A8%E1%83%9D",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "530a267eb636f691387031c0.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "ვიკიპედია",
+      "title": "თამაში",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%97%E1%83%90%E1%83%9B%E1%83%90%E1%83%A8%E1%83%98",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "44187b2b7dc97b368cab11ea.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "ვიკიპედია",
+      "title": "ვიდეო თამაში",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%95%E1%83%98%E1%83%93%E1%83%94%E1%83%9D_%E1%83%97%E1%83%90%E1%83%9B%E1%83%90%E1%83%A8%E1%83%98",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "ვიკიპედია",
+      "title": "რუბიკის კუბი",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%A0%E1%83%A3%E1%83%91%E1%83%98%E1%83%99%E1%83%98%E1%83%A1_%E1%83%99%E1%83%A3%E1%83%91%E1%83%98",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "ვიკიპედია",
+      "title": "ბანქო",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%91%E1%83%90%E1%83%9C%E1%83%A5%E1%83%9D",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "ვიკიპედია",
+      "title": "სამაგიდო თამაში",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%A1%E1%83%90%E1%83%9B%E1%83%90%E1%83%92%E1%83%98%E1%83%93%E1%83%9D_%E1%83%97%E1%83%90%E1%83%9B%E1%83%90%E1%83%A8%E1%83%98",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "ვიკიპედია",
+      "title": "მაჩუ-პიქჩუ",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%9B%E1%83%90%E1%83%A9%E1%83%A3-%E1%83%9E%E1%83%98%E1%83%A5%E1%83%A9%E1%83%A3",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ad97ad465ea73cc18d101e60.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "ვიკიპედია",
+      "title": "პარიზი",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%9E%E1%83%90%E1%83%A0%E1%83%98%E1%83%96%E1%83%98",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a41234a7f01677df74a1cd73.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "ვიკიპედია",
+      "title": "ჩინეთის დიდი კედელი",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%A9%E1%83%98%E1%83%9C%E1%83%94%E1%83%97%E1%83%98%E1%83%A1_%E1%83%93%E1%83%98%E1%83%93%E1%83%98_%E1%83%99%E1%83%94%E1%83%93%E1%83%94%E1%83%9A%E1%83%98",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "1b028f679ba90a7db9ddef8a.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "ვიკიპედია",
+      "title": "დიდი კანიონი",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%93%E1%83%98%E1%83%93%E1%83%98_%E1%83%99%E1%83%90%E1%83%9C%E1%83%98%E1%83%9D%E1%83%9C%E1%83%98",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "fec7d77b68f434103584e7b3.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "ვიკიპედია",
+      "title": "ფუძიამა",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%A4%E1%83%A3%E1%83%AB%E1%83%98%E1%83%90%E1%83%9B%E1%83%90",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "18620b6ba4912d5e8fff63f5.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "ვიკიპედია",
+      "title": "კიოტო",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%99%E1%83%98%E1%83%9D%E1%83%A2%E1%83%9D",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "18ed16cc76f8d325be40594c.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "ვიკიპედია",
+      "title": "სტამბოლი",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%9B%E1%83%91%E1%83%9D%E1%83%9A%E1%83%98",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "ვიკიპედია",
+      "title": "ვენეცია",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%95%E1%83%94%E1%83%9C%E1%83%94%E1%83%AA%E1%83%98%E1%83%90",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "ვიკიპედია",
+      "title": "შოკოლადი",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%A8%E1%83%9D%E1%83%99%E1%83%9D%E1%83%9A%E1%83%90%E1%83%93%E1%83%98",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "09c80ada6f20ae81dcb74e85.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "ვიკიპედია",
+      "title": "ნაყინი",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%9C%E1%83%90%E1%83%A7%E1%83%98%E1%83%9C%E1%83%98",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f1cc23441ca20ffde66aa3e5.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "ვიკიპედია",
+      "title": "მაკარონის ნაწარმი",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%9B%E1%83%90%E1%83%99%E1%83%90%E1%83%A0%E1%83%9D%E1%83%9C%E1%83%98%E1%83%A1_%E1%83%9C%E1%83%90%E1%83%AC%E1%83%90%E1%83%A0%E1%83%9B%E1%83%98",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a376a98082cb61064466cf49.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "ვიკიპედია",
+      "title": "თაფლი",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%97%E1%83%90%E1%83%A4%E1%83%9A%E1%83%98",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "644ee54d9c226a6fb71ab85e.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "ვიკიპედია",
+      "title": "ბრინჯი",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%91%E1%83%A0%E1%83%98%E1%83%9C%E1%83%AF%E1%83%98",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "96ba86306f69a312d3017e27.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "ვიკიპედია",
+      "title": "ყავა",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%A7%E1%83%90%E1%83%95%E1%83%90",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "a374cbd41e54b7849590132f.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "ვიკიპედია",
+      "title": "სუში",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%A1%E1%83%A3%E1%83%A8%E1%83%98",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "43e620f5abe6fcda82f59d1b.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "ვიკიპედია",
+      "title": "პური",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%9E%E1%83%A3%E1%83%A0%E1%83%98",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "ვიკიპედია",
+      "title": "ოპერა",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%9D%E1%83%9E%E1%83%94%E1%83%A0%E1%83%90",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "c75b782a7aac4f0bc920a390.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "ვიკიპედია",
+      "title": "თეატრი",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%97%E1%83%94%E1%83%90%E1%83%A2%E1%83%A0%E1%83%98",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "baf1fdabb389550a20a57e0f.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "ვიკიპედია",
+      "title": "ფერწერა",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%A4%E1%83%94%E1%83%A0%E1%83%AC%E1%83%94%E1%83%A0%E1%83%90",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "156db340bce6a220d7131fb4.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "ვიკიპედია",
+      "title": "ვიოლინო",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%95%E1%83%98%E1%83%9D%E1%83%9A%E1%83%98%E1%83%9C%E1%83%9D",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "aab79c58044f92faf19a6e26.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "ვიკიპედია",
+      "title": "ფორტეპიანო",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%A4%E1%83%9D%E1%83%A0%E1%83%A2%E1%83%94%E1%83%9E%E1%83%98%E1%83%90%E1%83%9C%E1%83%9D",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "5c2d11b9264bd31a2d78a429.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "ვიკიპედია",
+      "title": "ხელოვნება",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%AE%E1%83%94%E1%83%9A%E1%83%9D%E1%83%95%E1%83%9C%E1%83%94%E1%83%91%E1%83%90",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "ვიკიპედია",
+      "title": "კალიგრაფია",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%99%E1%83%90%E1%83%9A%E1%83%98%E1%83%92%E1%83%A0%E1%83%90%E1%83%A4%E1%83%98%E1%83%90",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "ვიკიპედია",
+      "title": "ცეკვა",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%AA%E1%83%94%E1%83%99%E1%83%95%E1%83%90",
+      "publishedAt": null
+    },
+    {
+      "topic": "books",
+      "source": "ვიკიპედია",
+      "title": "უილიამ შექსპირი",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%A3%E1%83%98%E1%83%9A%E1%83%98%E1%83%90%E1%83%9B_%E1%83%A8%E1%83%94%E1%83%A5%E1%83%A1%E1%83%9E%E1%83%98%E1%83%A0%E1%83%98",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "b41735d1ca926490b74dd882.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "ვიკიპედია",
+      "title": "სიამაყე და ცრურწმენა",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%A1%E1%83%98%E1%83%90%E1%83%9B%E1%83%90%E1%83%A7%E1%83%94_%E1%83%93%E1%83%90_%E1%83%AA%E1%83%A0%E1%83%A3%E1%83%A0%E1%83%AC%E1%83%9B%E1%83%94%E1%83%9C%E1%83%90",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f4bfb2c62e25b37945a62188.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "ვიკიპედია",
+      "title": "ენციკლოპედია",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%94%E1%83%9C%E1%83%AA%E1%83%98%E1%83%99%E1%83%9A%E1%83%9D%E1%83%9E%E1%83%94%E1%83%93%E1%83%98%E1%83%90",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "27b1539bf62ff5f0e00ec4f4.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "ვიკიპედია",
+      "title": "ჰამლეტი",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%B0%E1%83%90%E1%83%9B%E1%83%9A%E1%83%94%E1%83%A2%E1%83%98",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f4ce48eb89fa7c7b15045be7.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "ვიკიპედია",
+      "title": "რამაიანა",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%A0%E1%83%90%E1%83%9B%E1%83%90%E1%83%98%E1%83%90%E1%83%9C%E1%83%90",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "0f1540c04660aa9328af8936.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "ვიკიპედია",
+      "title": "ილიადა",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%98%E1%83%9A%E1%83%98%E1%83%90%E1%83%93%E1%83%90",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "959077172187bb65fdad7c90.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "ვიკიპედია",
+      "title": "მაჰაბჰარატა",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%9B%E1%83%90%E1%83%B0%E1%83%90%E1%83%91%E1%83%B0%E1%83%90%E1%83%A0%E1%83%90%E1%83%A2%E1%83%90",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f73a243293d9dd25ae33bd76.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "ვიკიპედია",
+      "title": "ეპოსი",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%94%E1%83%9E%E1%83%9D%E1%83%A1%E1%83%98",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "eabb2dc4a3dbd8e07a54b40f.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "ვიკიპედია",
+      "title": "მაგიდის ჩოგბურთი",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%9B%E1%83%90%E1%83%92%E1%83%98%E1%83%93%E1%83%98%E1%83%A1_%E1%83%A9%E1%83%9D%E1%83%92%E1%83%91%E1%83%A3%E1%83%A0%E1%83%97%E1%83%98",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "2591d05f914149b4baae06c1.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "ვიკიპედია",
+      "title": "კრიკეტი",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%99%E1%83%A0%E1%83%98%E1%83%99%E1%83%94%E1%83%A2%E1%83%98",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ec4f57a67c4bb992057fe4b8.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "ვიკიპედია",
+      "title": "ბეისბოლი",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%91%E1%83%94%E1%83%98%E1%83%A1%E1%83%91%E1%83%9D%E1%83%9A%E1%83%98",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3d386ed7d828b4744b61de78.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "ვიკიპედია",
+      "title": "ტანვარჯიში",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%A2%E1%83%90%E1%83%9C%E1%83%95%E1%83%90%E1%83%A0%E1%83%AF%E1%83%98%E1%83%A8%E1%83%98",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "1bfbc632c15800c8a1275780.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "ვიკიპედია",
+      "title": "ბადმინტონი",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%91%E1%83%90%E1%83%93%E1%83%9B%E1%83%98%E1%83%9C%E1%83%A2%E1%83%9D%E1%83%9C%E1%83%98",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "ვიკიპედია",
+      "title": "ფრენბურთი",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%A4%E1%83%A0%E1%83%94%E1%83%9C%E1%83%91%E1%83%A3%E1%83%A0%E1%83%97%E1%83%98",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "ვიკიპედია",
+      "title": "კალათბურთი",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%99%E1%83%90%E1%83%9A%E1%83%90%E1%83%97%E1%83%91%E1%83%A3%E1%83%A0%E1%83%97%E1%83%98",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "ვიკიპედია",
+      "title": "კრივი",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%99%E1%83%A0%E1%83%98%E1%83%95%E1%83%98",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "ვიკიპედია",
+      "title": "დიდი პანდა",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%93%E1%83%98%E1%83%93%E1%83%98_%E1%83%9E%E1%83%90%E1%83%9C%E1%83%93%E1%83%90",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "0f957005f792802b38638405.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "ვიკიპედია",
+      "title": "თეთრი დათვი",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%97%E1%83%94%E1%83%97%E1%83%A0%E1%83%98_%E1%83%93%E1%83%90%E1%83%97%E1%83%95%E1%83%98",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "3bbb22fdde7125a10fbf13d8.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "ვიკიპედია",
+      "title": "ლურჯი ვეშაპი",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%9A%E1%83%A3%E1%83%A0%E1%83%AF%E1%83%98_%E1%83%95%E1%83%94%E1%83%A8%E1%83%90%E1%83%9E%E1%83%98",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "dd4e4d145a7dd115cc57763d.jpg"
+      }
+    },
+    {
+      "topic": "nature",
+      "source": "ვიკიპედია",
+      "title": "ვეფხვი",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%95%E1%83%94%E1%83%A4%E1%83%AE%E1%83%95%E1%83%98",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "ვიკიპედია",
+      "title": "წვიმის ტყეები",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%AC%E1%83%95%E1%83%98%E1%83%9B%E1%83%98%E1%83%A1_%E1%83%A2%E1%83%A7%E1%83%94%E1%83%94%E1%83%91%E1%83%98",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "ვიკიპედია",
+      "title": "მარჯნის რიფი",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9C%E1%83%98%E1%83%A1_%E1%83%A0%E1%83%98%E1%83%A4%E1%83%98",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "ვიკიპედია",
+      "title": "ჩანჩქერი",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%A9%E1%83%90%E1%83%9C%E1%83%A9%E1%83%A5%E1%83%94%E1%83%A0%E1%83%98",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "ვიკიპედია",
+      "title": "ჯადვარისებრნი",
+      "url": "https://ka.wikipedia.org/wiki/%E1%83%AF%E1%83%90%E1%83%93%E1%83%95%E1%83%90%E1%83%A0%E1%83%98%E1%83%A1%E1%83%94%E1%83%91%E1%83%A0%E1%83%9C%E1%83%98",
+      "publishedAt": null
+    }
+  ]
+}
